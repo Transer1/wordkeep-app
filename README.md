@@ -1,2 +1,9 @@
-# wordkeep-app
-Downloads for the Wordkeep app
+# Wordkeep
+
+A translator and vocabulary trainer for Android. Translate a text, save the word, and learn it with a flashcard box and exercises, including Spanish and German verb forms.
+
+**[Download the newest version](../../releases/latest)**: get the `.apk` file on your phone and open it. After that, the app offers new versions by itself.
+
+**Made with AI.** This app was built with Claude, an AI model, and its translations come from machine translation. Both can contain mistakes, so check anything important.
+
+Verb forms come from Wiktionary through [UniMorph](https://unimorph.github.io), under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), with some gaps filled in by the app's maker.
