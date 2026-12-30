@@ -99,3 +99,9 @@ dialog.sheet { width: 100%; max-width: 640px; max-height: 92dvh; margin: auto au
 @media (prefers-reduced-motion: no-preference) { dialog[open] { animation: up .25s ease-out; } @keyframes up { from { transform: translateY(60px); opacity: 0; } } }
 .input:focus-within { outline: 3px solid var(--accent); } .input textarea:focus-visible { outline: 0; }
 .switches { border-block: 1px solid var(--line); } .switches .row { padding-inline: 0; }
+.meaning { display: grid; gap: 8px; padding: 12px 14px; border-radius: 14px; background: var(--tint); text-align: left; font-size: 15px; line-height: 1.4; }
+.meaning h3 { margin: 0; font-size: 13px; font-weight: 600; opacity: .75; }
+.meaning p { margin: 0; font-size: inherit; font-weight: 400; }
+.meaning i { opacity: .7; }
+.meaning span { display: block; opacity: .85; }
+.meaning button { justify-self: start; padding: 0; }
