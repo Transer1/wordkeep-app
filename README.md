@@ -2,7 +2,7 @@
 
 A translator and vocabulary trainer for Android. Translate a text, save the word, and learn it with a flashcard box and exercises, including Spanish and German verb forms.
 
-**[Download the newest version](https://github.com/Transer1/wordkeep-app/raw/main/wordkeep-13.apk)**: open this link on your phone, then open the file. After that, the app offers new versions by itself.
+**[Download the newest version](https://github.com/Transer1/wordkeep-app/raw/main/wordkeep-14.apk)**: open this link on your phone, then open the file. After that, the app offers new versions by itself.
 
 **iPhone:** open [transer1.github.io/wordkeep-app](https://transer1.github.io/wordkeep-app/) in Safari and add it to your home screen.
 
