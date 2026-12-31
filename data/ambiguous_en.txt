@@ -391,8 +391,6 @@ bending
 bends
 benefit
 bent
-bereaved
-bereft
 berry
 bet
 betting
@@ -940,7 +938,6 @@ clip
 clipped
 clipper
 clipping
-clive
 cloak
 cloaked
 clock
@@ -964,7 +961,6 @@ clotting
 cloud
 clouded
 clouding
-clove
 clown
 clowning
 club
@@ -2173,7 +2169,6 @@ gift
 gifted
 gig
 giggle
-gilded
 gill
 gimmick
 girl
@@ -2773,7 +2768,6 @@ kris
 lab
 label
 labeled
-labelled
 labour
 laced
 lack
@@ -4423,7 +4417,6 @@ sharpened
 shattered
 shattering
 shaved
-shaven
 shaving
 shear
 shears
@@ -4492,7 +4485,6 @@ shrine
 shrinking
 shriveled
 shrug
-shrunken
 shucks
 shuddering
 shuffling
@@ -4520,7 +4512,6 @@ silenced
 silhouette
 silk
 silks
-silo
 simplified
 simulated
 sin
@@ -4643,7 +4634,6 @@ sneeze
 sneezing
 snipe
 snitch
-sniveling
 snoring
 snorkel
 snorting
