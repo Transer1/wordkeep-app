@@ -105,3 +105,4 @@ dialog.sheet { width: 100%; max-width: 640px; max-height: 92dvh; margin: auto au
 .meaning i { opacity: .7; }
 .meaning span { display: block; opacity: .85; }
 .meaning button { justify-self: start; padding: 0; }
+.code { font-variant-numeric: tabular-nums; letter-spacing: .04em; user-select: text; }
