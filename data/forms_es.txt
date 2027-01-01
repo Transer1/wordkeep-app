@@ -70,7 +70,7 @@ de|#8|feminine|de|des
 para|#8|masculine|para|paras
 bien|#8|masculine|bien|bienes
 bien|#9||bien|bien|bienes|bienes
-bueno|#9||bueno|buena|buenos|buenas||mejor/más bueno|buenísimo
+bueno|#9||bueno|buena|buenos|buenas|buen|mejor/más bueno|buenísimo
 ser|#8|masculine|ser|seres
 vez|#8|feminine|vez|veces
 era|#8|feminine|era|eras
@@ -168,7 +168,7 @@ ayuda|#8|feminine|ayuda|ayudas
 historia|#8|feminine|historia|historias
 nueva|#8|feminine|nueva|nuevas
 puerta|#8|feminine|puerta|puertas
-primero|#9||primero|primera|primeros|primeras
+primero|#9||primero|primera|primeros|primeras|primer
 primero|#8|masculine|primero|primeros
 semana|#8|feminine|semana|semanas
 año|#8|masculine|año|años
@@ -207,7 +207,7 @@ suficiente|#9||suficiente|suficiente|suficientes|suficientes
 punto|#8|masculine|punto|puntos
 haya|#8|feminine|haya|hayas
 equipo|#8|masculine|equipo|equipos
-grande|#9||grande|grande|grandes|grandes|||grandísimo/mayor
+grande|#9||grande|grande|grandes|grandes|gran||grandísimo/mayor
 grande|#8|masculine or feminine|grande|grandes
 incluso|#9||incluso|inclusa|inclusos|inclusas
 doctor|#8|masculine|doctor|doctores|doctora|doctoras
@@ -246,7 +246,7 @@ fuerte|#8|masculine|fuerte|fuertes
 fuerte|#9||fuerte|fuerte|fuertes|fuertes|||fortísimo/fuertísimo
 habla|#8|feminine|habla|hablas
 pregunta|#8|feminine|pregunta|preguntas
-malo|#9||malo|mala|malos|malas||peor/más malo|malísimo
+malo|#9||malo|mala|malos|malas|mal|peor/más malo|malísimo
 malo|#8|masculine|malo|malos|mala|malas
 capitán|#8|masculine|capitán|capitanes|capitana|capitanas
 bebé|#8|masculine or feminine|bebé|bebés
@@ -2245,7 +2245,7 @@ jugada|#8|feminine|jugada|jugadas
 documento|#8|masculine|documento|documentos
 descripción|#8|feminine|descripción|descripciones
 tercero|#8|masculine|tercero|terceros
-tercero|#9||tercero|tercera|terceros|terceras
+tercero|#9||tercero|tercera|terceros|terceras|tercer
 estructura|#8|feminine|estructura|estructuras
 horno|#8|masculine|horno|hornos
 préstamo|#8|masculine|préstamo|préstamos

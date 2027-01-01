@@ -20415,3 +20415,10 @@ zurrir	v|to whir|make a soft swishing sound
 único	adj|only; single; sole|being the only one; single and isolated from others	adj|unique, one-of-a-kind|radically distinctive and without equal	adj|solitary, alone, only one(s)|
 útero	n|uterus; womb|a hollow muscular organ in the pelvic cavity of females; contains the developing fetus
 útil	adj|useful|being of use or service
+hay	v|there is, there are|
+muy	adv|very|
+sólo	adv|only, just|
+gran	>grande	adj|big, great|
+buen	>bueno	adj|good|
+primer	>primero	adj|first|
+tercer	>tercero	adj|third|
