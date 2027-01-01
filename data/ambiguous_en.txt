@@ -113,7 +113,6 @@ altered
 altering
 alternate
 alternating
-am
 amazed
 amazing
 ambition
@@ -172,7 +171,6 @@ arch
 architect
 archive
 archives
-are
 arguing
 arm
 armed
@@ -194,7 +192,6 @@ articulate
 ascending
 ash
 ashtray
-asking
 aspect
 aspiring
 assassinated
@@ -719,7 +716,6 @@ calculating
 calendar
 calibrated
 call
-calling
 calm
 calming
 cam
@@ -819,7 +815,6 @@ champ
 champion
 chance
 change
-changed
 changing
 channel
 channels
@@ -1017,7 +1012,6 @@ comfort
 comforted
 comforting
 comforts
-coming
 command
 commanding
 comment
@@ -1260,7 +1254,6 @@ crushing
 crust
 crutch
 cry
-crying
 cub
 cube
 cuddling
@@ -1339,7 +1332,6 @@ debriefing
 decapitated
 decay
 decayed
-decided
 deciding
 deciphered
 decision
@@ -1563,7 +1555,6 @@ dominated
 dominating
 domino
 dominoes
-done
 dong
 doodle
 doom
@@ -1884,7 +1875,6 @@ fee
 feed
 feeding
 feeling
-felt
 fence
 fencing
 ferret
@@ -1927,7 +1917,6 @@ finger
 fingered
 fingering
 fingerprint
-finished
 finishing
 fire
 fireball
@@ -2052,7 +2041,6 @@ forwarding
 forwards
 foul
 fouled
-found
 founder
 fountain
 fox
@@ -2163,7 +2151,6 @@ general
 genre
 germ
 gesture
-getting
 ghost
 gift
 gifted
@@ -2173,8 +2160,6 @@ gill
 gimmick
 girl
 girlfriend
-given
-giving
 gladiator
 glance
 glare
@@ -2202,11 +2187,9 @@ goal
 goat
 gob
 god
-going
 gold
 golf
 golfing
-gone
 goodbye
 gook
 goon
@@ -2352,7 +2335,6 @@ handwritten
 hanging
 hank
 hanks
-happening
 harassed
 harbor
 harbour
@@ -2394,7 +2376,6 @@ healed
 healing
 heap
 heaps
-heard
 hearing
 heart
 hearts
@@ -2725,7 +2706,6 @@ keg
 ken
 kennel
 kent
-kept
 kernel
 kettle
 key
@@ -2760,7 +2740,6 @@ knocking
 knot
 knotted
 knowing
-known
 knuckle
 knuckles
 kraut
@@ -2831,7 +2810,6 @@ learning
 lease
 leased
 leather
-leaving
 lecture
 lecturing
 ledger
@@ -2922,7 +2900,6 @@ logging
 lollipop
 loo
 look
-looking
 loom
 loop
 loophole
@@ -2934,12 +2911,10 @@ looted
 looting
 lord
 lorry
-lost
 lot
 lotion
 lots
 love
-loved
 loving
 low
 lowered
@@ -2960,7 +2935,6 @@ machete
 machine
 mad
 maddening
-made
 maggot
 magnified
 maid
@@ -2972,7 +2946,6 @@ main
 maintained
 major
 majors
-making
 malfunction
 malfunctioning
 mall
@@ -3195,7 +3168,6 @@ mounting
 mourning
 mouth
 moved
-moving
 muddle
 muddled
 muffin
@@ -3240,7 +3212,6 @@ neck
 necking
 necklace
 need
-needed
 needle
 needs
 negative
@@ -3402,7 +3373,6 @@ padlock
 page
 pageant
 paging
-paid
 pain
 pained
 pains
@@ -3610,7 +3580,6 @@ plating
 platoon
 play
 played
-playing
 plea
 pleading
 pleased
@@ -4218,7 +4187,6 @@ safe
 safeguard
 sage
 sagging
-said
 sail
 sailing
 saint
@@ -4247,7 +4215,6 @@ sausage
 savage
 saved
 saving
-saying
 scaffold
 scaffolding
 scale
@@ -4350,7 +4317,6 @@ secure
 sedate
 sediment
 seed
-seeing
 seeking
 seeming
 seeping
@@ -4364,7 +4330,6 @@ sending
 sense
 sensed
 sensing
-sent
 sentence
 sentinel
 separate
@@ -4527,7 +4492,6 @@ siren
 sissy
 sister
 site
-sitting
 size
 sized
 sizzling
@@ -4703,7 +4667,6 @@ sparring
 spasm
 spat
 spawn
-speaking
 spear
 spec
 special
@@ -5084,11 +5047,8 @@ tailoring
 tails
 taint
 tainted
-taken
-taking
 talisman
 talk
-talking
 talks
 tally
 tame
@@ -5142,7 +5102,6 @@ teething
 telegram
 telephone
 television
-telling
 temp
 temper
 tempered
@@ -5180,7 +5139,6 @@ thieving
 thin
 thing
 things
-thinking
 thinning
 third
 thorn
@@ -5351,7 +5309,6 @@ triangle
 tribe
 tribute
 trick
-tried
 trifle
 trifling
 trigger
@@ -5388,7 +5345,6 @@ trusted
 trustee
 trusting
 truth
-trying
 tub
 tube
 tubing
@@ -5402,7 +5358,6 @@ tuning
 tunnel
 turd
 turn
-turned
 turning
 turnip
 turtle
@@ -5468,8 +5423,6 @@ urge
 urging
 urn
 use
-used
-using
 utilized
 utter
 uttered
@@ -5556,7 +5509,6 @@ wagon
 wail
 wailing
 waiter
-waiting
 wake
 waking
 walk
@@ -5567,7 +5519,6 @@ wand
 wandering
 waning
 wank
-wanted
 wanting
 war
 ward
@@ -5590,7 +5541,6 @@ wasted
 wasting
 watch
 watchdog
-watching
 water
 watered
 waterfall
@@ -5605,7 +5555,6 @@ waxing
 weakened
 weakening
 weapon
-wearing
 weasel
 weather
 weathered
@@ -5769,3 +5718,7 @@ zero
 zipper
 zone
 zoning
+would
+could
+should
+sighs

@@ -28,7 +28,7 @@ este|#3|this|este|este|esta|esto|estos|estas
 ese|#3|that|ese|ese|esa|eso|esos|esas
 aquel|#3|that, far away|aquel|aquel|aquella|aquello|aquellos|aquellas
 alguno|#3|some, any|alguno|algún|alguna|algo|algunos|algunas
-ninguno|#3|none, no|ninguno|ningún|ninguna|nada|ningunos|ningunas
+ninguno|#3|none, no|ninguno|ningún|ninguna||ningunos|ningunas
 uno|#3|one|uno|un|una||unos|unas
 todo|#3|all, every|todo|todo|toda|todo|todos|todas
 mucho|#3|much, many|mucho|mucho|mucha|mucho|muchos|muchas
