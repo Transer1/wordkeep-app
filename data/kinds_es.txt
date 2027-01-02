@@ -1,0 +1,10654 @@
+de	n
+no	adv|not|nein, nicht	n|no|Nein
+a	n
+la	n
+lo	adv
+por	adv
+qué	adv
+te	n
+mi	n
+pero	n
+sí	n
+si	n
+bien	adv|well|wohl, richtig	n|good|das Wohl, der Besitz
+yo	n
+como	adv
+aquí	adv
+más	adv
+esto	n
+todo	adj||ganz	adv|all|	n|all|
+ya	adv
+ahora	adv
+muy	adv
+así	adv
+algo	adv
+bueno	adj
+cuando	adv
+tú	n
+nada	n
+cómo	adv|how|wie	n|how|
+este	n
+o	n
+he	adv|behold|	n|he|
+ser	v|to be|sein	n|being|Sein, das Wesen
+hacer	v|to make, to do, to perform|machen, tun	n|task, action|Tun
+gracias	n
+vez	n
+era	n
+sólo	adv
+porque	adv
+son	n
+ese	n
+entonces	adv
+solo	adj|single, lonely, alone|allein, einsam, einzig	adv|only, alone|
+verdad	n
+casa	n
+tan	adv
+tiempo	n
+dos	n
+nunca	adv
+dónde	adv|where|wo	n|where|
+favor	n
+mucho	adv
+Señor	n
+señor	n|mister, sir, master|der Herr, Mister	adj|whopping, free|
+mejor	adj|better, best|besser	adv|better|
+decir	v|to say, to tell|sagen	n|saying|das Gerede, die Redensart
+también	adv
+sobre	n
+Dios	n
+dios	n
+ver	v
+hombre	n
+vida	n
+cosas	n
+siempre	adv
+hasta	adv
+ahí	adv
+ir	v
+años	n
+antes	adv
+estar	v
+ni	adv||weder	n|nu|
+poco	adv|little, bit|wenig	n|little|
+día	n
+uno	n
+noche	n
+hecho	adj|done, completed, made|gar, hergestellt	n|fact, act, deed|die Tatsache, der Fakt
+otra	n
+acuerdo	n
+trabajo	n
+parece	n
+gente	n
+padre	n
+mira	n
+mismo	adj|same|gleich, derselbe, dieselbe	adv|right, exactly, immediately|
+nadie	n
+hablar	v
+tal	adj
+pasa	n|raisin|	adj|dried|
+fuera	adv
+después	adv
+dinero	n
+mundo	n
+claro	adj|clear, light, bright|hell, sauber, klar	adv|certainly, naturally|	n|clearing, clearance|
+momento	n
+tener	v
+Estado	n
+estado	n
+otro	adv||anders	n|other|	adj|other|
+mañana	adv|tomorrow, soon|morgen	n|morning, tomorrow|der Morgen, der Vormittag
+madre	n
+vale	n
+lugar	n
+donde	adv
+seguro	adj|secure, safe, sure|sicher, gewandt, geborgen	n|insurance, safety|die Versicherung
+espera	n
+nuevo	adj
+cosa	n
+hijo	n
+allí	adv
+menos	adv
+tipo	n
+amigo	n
+gran	adj
+mujer	n
+mamá	n
+luego	adv
+papá	n
+días	n
+hoy	adv
+tres	n
+buena	adj|good|	n|inheritance|
+dije	n
+haber	v|to have, to exist|haben	n|history, asset|Haben, das Guthaben
+parte	n
+buen	adj
+nombre	n
+mal	adv|badly, ill|	n|evil, disease|Böses, das Weh
+realmente	adv
+aún	adv
+hacerlo	adv
+cada	adv
+visto	adj
+razón	n
+tanto	adv|somewhat, long, hard|	n|copy, counter|
+saber	v|to know, to taste, to understand|können, wissen	n|knowledge|Können
+veces	n
+serio	adj
+idea	n
+tarde	adv|late|spät	n|afternoon|der Nachmittag, der Abend
+problema	n
+hora	n
+cierto	adj
+dicho	adj|said, mentioned|	n|saying, expression|der Spruch
+demasiado	adj|excessive|	adv|too, excessively|allzu
+amor	n
+ve	n
+pasado	adj|past, last, former|vergangen	n|past|die Vergangenheit
+familia	n
+policía	n
+chica	n|girl|das Mädchen	adj|small|
+cuenta	n
+todavía	adv
+salir	v
+vaya	n
+unos	adv
+hermano	n
+cabeza	n
+cariño	n
+van	n
+hombres	n
+forma	n
+mientras	adv
+lado	n
+caso	n
+primera	adj|first, top, chief|	n|former|der Anhieb
+genial	adj|great, pleasant|genial, geil, dufte	adv|great|toll
+chico	adj|small|	n|boy, lad, kid|der Junge, der Knirps, Knabe
+supuesto	adj|supposed, alleged|angeblich	n|assumption, hypothesis, positive|
+adiós	n
+señora	n|lady|die Dame, die Madame, die Frau	adj|whopping, free|
+volver	v
+quizá	adv
+contra	n|con|	adv|counter, opposite, facing|
+camino	n
+manera	n
+muerto	adj|dead|tot, gestorben	n|dummy, deceased|der Tote
+persona	n
+rápido	adj|quick, fast, rapid|schnell	adv|rapidly, quickly, fast|dalli	n|rapid|
+cuál	adj
+ayuda	n
+historia	n
+nueva	adj|new, fresh|	n|news, novelty|
+dentro	adv
+casi	adv
+puerta	n
+pasar	v
+primero	n|former, first|	adj|prime, first, top|
+semana	n
+hacia	adv
+quizás	adv
+juntos	adv||miteinander	adj||gemeinsam
+año	n
+pronto	adv|soon, early|gleich, bald, demnächst	adj|prompt, ready|prompt
+tío	n
+suerte	n
+ciudad	n
+siquiera	adv
+feliz	adj
+venir	v
+hija	n
+minutos	n
+Muerte	n
+muerte	n
+dejar	v
+realidad	n
+deja	n
+problemas	n
+importante	adj
+corazón	n
+miedo	n
+jefe	n
+agua	n
+justo	adv|right, just, exactly|gleich, just	adj|just, fair|gerecht, fair, passend
+poder	v|can|können	n|power, proxy|die Vollmacht, die Macht, die Gewalt
+esposa	n
+adelante	adv
+encontrar	v
+mano	n
+cinco	n
+niño	n
+otros	n
+cara	adj|dear, expensive|	n|face, heads|das Gesicht
+cuidado	n
+bajo	adj|low, short|nieder, klein, tief	adv|low|leise, tief
+cerca	adv|near, close, nearby|	n|fence|der Zaun
+viejo	adj|old|alt	n||der Greis, das Alter, der Opa
+bastante	adj|enough, sufficient, abundant|ziemlich, genügend, ausreichend	adv|quite, pretty, enough|
+fin	n
+tomar	v
+único	adj
+escucha	n
+suficiente	adj
+punto	n
+cuándo	adv
+haya	n
+equipo	n
+Grande	adj
+grande	adj|big, large, grand|groß	n||die Größe
+llegar	v
+incluso	adj|enclosed, included|	adv|even|
+doctor	n
+difícil	adj
+primer	adj
+coche	n
+clase	n
+cuatro	n
+mas	adv
+pequeño	adj
+llama	n
+toma	n
+allá	adv
+última	adj
+arriba	adv
+Tierra	n
+tierra	n
+guerra	n
+pensar	v
+igual	adj|equal|egal, gleich	n|equal|	adv||nichtsdestotrotz
+loco	adj|crazy, nuts, insane|verrückt, irre, wahnsinnig	n|fruit, nut, madman|der Irre
+sangre	n
+vuelta	n
+trabajar	v
+juego	n
+cuerpo	n
+e	n
+entrar	v
+oportunidad	n
+teléfono	n
+final	adj|final|final, endgültig	n|final, end|das Ende, das Finale, der Abschluss
+listo	adj
+fiesta	n
+auto	n
+dar	v
+vivir	v|to live|leben, wohnen	n|life, lifestyle|
+posible	adj
+hermana	n
+número	n
+exactamente	adv
+culpa	n
+abajo	adv
+escuela	n
+ido	adj
+fuerte	adj|strong, loud|fest, laut, stark	adv|hard|	n|fort, strength, forte|die Festung
+habla	n
+ello	n
+pregunta	n
+unas	adv
+atrás	adv
+malo	adj|bad, mean, evil|schlecht, mies, böse	n|devil|
+capitán	n
+bebé	n
+segundo	adj|second|	n|second|die Sekunde, der Zweite
+mayor	adj|elder, adult|größer, älter	n|major|Erwachsene, Major
+comida	n
+morir	v
+fácil	adj|easy|einfach, leicht, reibungslos	adv|easily|
+comer	v|to eat|essen, fressen	n|eating, food|
+vino	n
+lista	n|list, roll, stripe|die Liste	adj|clever, smart|
+probablemente	adv
+padres	n
+habitación	n
+creer	v
+trata	n
+tampoco	adv
+amo	n
+joven	adj|young, youthful|jung	n|youth|der Bursche, der Junge, der Jugendliche
+par	adj|even|paar, gerade	n|pair, couple|das Paar
+seguir	v
+simplemente	adv
+medio	adj|half, middle, average|	adv|half|teils, teilweise
+sentido	adj|heartfelt|	n|sense|der Sinn, das Gefühl, die Bedeutung
+esperar	v
+lejos	adv
+arma	n
+alto	adj|tall, high, loud|hoch, groß	n|height, alto|die Höhe, der Halt, der Alt	adv|up, high, highly|oben, laut
+seis	n
+seguridad	n
+palabra	n
+queda	n|curfew|	adj|quiet, still|
+oficina	n
+matar	v
+cama	n
+además	adv
+último	adj
+oído	n
+recuerdo	n
+luz	n
+correcto	adj
+demonios	adv
+dormir	v
+sitio	n
+ayudar	v
+conseguir	v
+marido	n
+paz	n
+idiota	adj|idiotic|	n|idiot, moron|das Tor, der Idiot, die Idiotin
+plan	n
+dado	n
+cuanto	n
+peor	adj|worst, worse|	adv|worst, worse|
+pueblo	n
+vivo	adj
+basta	adj
+paso	n|step, pace|der Übergang, der Schritt, der Steig	adj|dried|
+música	n|music|die Musik, der Musiker	adj|musical|
+minuto	n
+llamar	v
+país	n
+rey	n
+perdón	n
+falta	n|lack, shortage, absence|der Fehler, das Fehlen, der Mangel	adj|lacking, deficient|
+pienso	n
+diablos	adv
+perdido	adj
+niña	n
+Señorita	n
+señorita	n
+diez	n
+lleva	n
+hospital	n
+maldito	adj
+llamado	n|call|	adj|called|
+llevar	v
+fuego	n
+poner	v
+calle	n
+prueba	n
+increíble	adj
+real	adj|real, regal|real, eigentlich, königlich	n|real|
+libro	n
+orden	n
+especial	adj|special|besondere, speziell, sonderlich	n|special|
+café	adj|brown|	n|coffee|der Kaffee, das Café, das Kaffeehaus
+duro	adj|hard|hart, fest, knallhart	n|hardball|
+empezar	v
+afuera	adv
+perro	n|dog|der Hund	adj|awful, wicked, mean|
+Cielo	n
+cielo	n
+puesto	n|position, place, job|die Stelle, das Amt	adj|put, placed, set|
+viaje	n
+detrás	adv
+cuarto	adj|fourth|	n|fourth, quarter|das Zimmer, das Viertel, der Raum
+querida	n|darling, mistress, dear|Geliebte, der Liebling, Liebhaberin	adj|dear|
+querido	adj|dear|lieb, geliebt	n|sweetheart, lover|Geliebte, der Liebhaber, der Liebling
+libre	adj
+buscar	v
+cual	adv
+jugar	v
+cambio	n
+película	n
+llamada	n|call|der Anruf	adj|called|
+resto	n
+extraño	adj|strange, foreign, odd|seltsam, merkwürdig, sonderbar	n|stranger, foreigner|
+mala	n|suitcase, mail|	adj|bad|
+presidente	n
+ropa	n
+perder	v
+agente	n
+información	n
+raro	adj
+éste	n
+general	adj|general|allgemein, generell	n|general|der General
+trato	n
+usar	v
+perfecto	adj
+derecho	adj|straight, right|gerade, rechts, direkt	n|right, law|das Recht, das Anrecht
+modo	n
+ayer	adv|yesterday|gestern	n|yesterday|
+demás	adj
+noticias	n
+asesino	adj|murderous, homicidal|mörderisch	n|murderer, assassin, killer|der Mörder
+encontrado	adj
+control	n
+odio	n
+frente	n
+sexo	n
+divertido	adj
+armas	n
+amiga	n
+grupo	n
+asunto	n
+mensaje	n
+encima	adv
+atención	n
+diferente	adj|different|verschieden, unterschiedlich	adv|differently|anders
+daño	n
+cambiar	v
+siguiente	adj
+sino	n
+médico	n|physician, doctor|der Arzt, der Mediziner, die Person	adj|medical|medizinisch
+boca	n
+error	n
+jamás	adv
+largo	adj|long|lang	n|length, pitch|die Länge
+pena	n
+voz	n
+futuro	adj|future|zukünftig, künftig	n|future|die Zukunft
+secreto	adj|secret|heimlich, still	n|secret, secrecy|das Geheimnis
+baño	n
+mil	n
+novia	n
+sueño	n
+haz	n
+fuerza	n
+ambos	adj
+ay	n
+vuelto	n
+dolor	n
+edad	n
+pie	n
+negro	n|black|das Schwarz, Neger	adj|black|schwarz
+ganar	v
+aire	n
+lamento	n
+asesinato	n
+adónde	adv
+llegado	adj
+cita	n
+sistema	n
+gusto	n
+pobre	adj|poor|arm, armselig, dürftig	n|pauper|
+negocio	n
+mente	n
+campo	n
+situación	n
+hotel	n
+foto	n
+abogado	n
+loca	n|madwoman, slut|	adj|crazy, insane, mad|
+propio	adj
+alrededor	n|surroundings|	adv|around, about|rundum
+próxima	n
+terminado	adj
+pagar	v
+personal	adj|personal|persönlich	n|personnel, staff|das Personal, die Belegschaft
+mitad	n
+pelo	n
+oficial	adj|official|offiziell	n|officer, official|der Offizier, der Beamte, Geselle
+compañía	n
+relación	n
+pase	n
+montón	n
+mejores	adv
+cena	n
+sentir	v|to feel|fühlen, empfinden, spüren	n|feeling, mood, opinion|das Gefühl, Empfindung, die Einstellung
+través	n
+accidente	n
+i	n
+caja	n
+tranquilo	adj
+bonito	adj|pretty, cute|hübsch	n|tuna|
+vista	adj|seen, obvious, clear|	n|sight, vision, eyesight|die Schau, die Sicht, die Aussicht
+estúpido	adj
+línea	n
+dan	n
+tienda	n
+comprar	v
+entendido	adj|knowledgeable, expert|	n|expert|
+centro	n
+salvo	adj|safe|	adv|except|
+mes	n
+sol	n
+tonto	adj|foolish, stupid, silly|dumm, blöd, dämlich	n|fool|der Narr, der Depp, der Vollidiot
+hambre	n
+mesa	n
+respuesta	n
+completamente	adv
+carta	n
+totalmente	adv
+imposible	adj
+novio	n
+normal	adj|normal|normal	adv|normally|	n|normal|
+traje	n
+dirección	n
+siete	n
+placer	n
+barco	n
+blanco	adj|white|weiß	n|white, target|das Weiß, der Weißer, das Ziel
+profesor	n
+servicio	n
+muchacho	n
+reunión	n
+dejado	adj
+ley	n
+programa	n
+carrera	n
+cumpleaños	n
+culo	n
+canción	n
+universidad	n
+boda	n
+cualquiera	n
+sala	n
+decisión	n
+don	n
+necesario	adj
+sal	n
+prisa	n
+carajo	n
+embargo	n
+interesante	adj
+escuchar	v
+abuela	n
+detective	n
+horrible	adj
+suelo	n
+cárcel	n
+acá	adv
+maldición	n
+silencio	n
+muerta	n
+capaz	adj|able, capable|fähig, tüchtig	adv|perhaps, maybe|vielleicht, imstande
+club	n
+terminar	v
+broma	n
+gobierno	n
+cámara	n
+media	n|mean, half, stocking|das Mittel, der Durchschnitt, der Strumpf	adj|half|
+terrible	adj
+regalo	n
+amable	adj
+dulce	adj|sweet, fresh|süß	n|candy, sweet, dessert|
+ataque	n
+DAS	n
+Navidad	n
+navidad	n
+ocho	n
+avión	n
+investigación	n
+juro	n
+mantener	v
+ejército	n
+papel	n
+partes	n
+gracioso	adj|funny, cute, amusing|komisch, anmutig	n|joker|der Narr
+principio	n
+delante	adv
+teniente	n
+deseo	n
+nave	n
+sale	n
+basura	n
+contacto	n
+esposo	n
+tren	n
+verdadero	adj
+alma	n
+disculpa	n
+junto	adj|together, joined|	adv|together|zusammen, gemeinsam, miteinander
+matrimonio	n
+locura	n
+oro	n
+permiso	n
+director	n
+peligro	n
+libertad	n
+baja	n|casualty, loss, drop|Tote	adj|short|
+derecha	adj|straight, right|	n|right|die Rechte
+segunda	n|second|Zweite	adj|second|
+maravilloso	adj
+espacio	n
+rato	n
+abuelo	n
+salud	n
+sorpresa	n
+triste	adj
+aun	adv
+maestro	n|master|der Meister, Meisterin, Lehrer	adj|master, expert|
+según	adv
+infierno	n
+tía	n
+crimen	n
+conocido	adj|known, famous|bekannt	n|acquaintance, friend|der Bekannte
+consejo	n
+ante	n
+iglesia	n
+intento	n
+mayoría	n
+escena	n
+piso	n
+señal	n
+honor	n
+cerebro	n
+veras	n
+cocina	n
+vestido	adj|dressed|angezogen	n|dress|das Kleid
+inteligente	adj
+vieja	n|hag, wife|	adj|old|
+caballo	n
+bar	n
+corte	n
+adentro	adv
+enseguida	adv
+busca	n
+agradable	adj
+carne	n
+departamento	n
+lindo	adj
+mar	n
+duda	n
+edificio	n
+conocer	v
+cargo	n
+víctima	n
+luna	n
+energía	n
+frío	adj|cold|kalt	n|cold, coldness|der Kühlschrank, die Kälte
+baile	n
+misión	n
+izquierda	n|left|	adj|left|
+beber	v|to drink|trinken, saufen	n|drinking|
+deje	n
+finalmente	adv
+simple	adj|simple|einfach	n|simple|der Einfaltspinsel
+regresar	v
+entender	v|to understand|verstehen, begreifen, mitkommen	n|understanding, opinion|
+mirar	v
+sacar	v
+cambiado	adj
+hermoso	adj
+opinión	n
+apenas	adv
+cerveza	n
+oír	v
+hablado	adj|spoken|	n|speech|
+Reina	n
+reina	n
+temprano	adj|early|früh, zeitig, frühzeitig	adv|early|
+tema	n
+prisión	n
+porqué	n
+público	adj|public|staatlich, öffentlich	n|public, audience|das Publikum, die Öffentlichkeit, die Allgemeinheit
+salvar	v
+partido	adj|split, broken, departed|gespalten	n|party, match, game|die Partei, das Match
+joder	v
+causa	n
+caliente	adj
+sargento	n
+cenar	v
+compañero	n
+banco	n
+zona	n
+destino	n
+base	n
+cliente	n
+perra	n|whore, prostitute, slut|die Hündin	adj|awful|
+encuentro	n
+pelea	n
+san	n
+norte	adj|north, northern|	n|north|der Norden
+coronel	n
+apuesto	adj
+peligroso	adj
+viva	n
+té	n
+juicio	n
+llave	n
+equivocado	adj
+posición	n
+trasero	adj|back, posterior|	n|butt, posterior, behind|der Hintern
+espalda	n
+excelente	adj
+éxito	n
+modos	n
+ventana	n
+especie	n
+diferencia	n
+pedir	v
+ejemplo	n
+radio	n
+calma	n|calm|die Ruhe, die Gelassenheit, die Flaute	adj|calm|
+hogar	n
+fondo	n
+humano	adj|human, humane|menschlich	n|human|
+planeta	n
+verme	n
+respecto	n
+regreso	n
+debido	adj
+leer	v
+parar	v
+lleno	adj
+respeto	n
+debajo	adv
+escribir	v
+estación	n
+alta	adj|tall, high, loud|	n||die Entlassung
+pista	n
+estrella	n
+enfermo	adj|ill, sick|übel, krank	n|patient, degenerate|der Kranke
+miles	n
+ocupado	adj
+nivel	n
+experiencia	n
+salida	n
+confiar	v
+hermanos	n
+color	n
+vistazo	n
+nena	n
+tratar	v
+parecer	v|to seem|aussehen, gleichen, scheinen	n|opinion|die Einschätzung
+juez	n
+próximo	adj
+paciente	adj|patient|geduldig	n|patient|der Patient, die Patientin
+bolsa	n
+arte	n
+bailar	v
+diablo	n
+sur	n
+banda	n|band, gang|der Gang, die Bahn, der Streifen	adv|much, lot|
+aprender	v
+precio	n
+completo	adj
+santo	adj|holy|heilig	n|saint|der Heilige
+culpable	adj|guilty, culpable|schuldig	n|culprit|Schuldiger
+ganas	n
+libros	n
+ojo	n
+matado	adj
+azul	adj|blue|blau	n|blue|das Blau
+comandante	n
+acción	n
+obra	n
+esperanza	n
+cuestión	n
+informe	n
+río	n
+bienvenido	adj
+abrir	v
+tocar	v
+bob	n
+contar	v
+interior	adj|inner, interior|licht	n|interior|
+apartamento	n
+principal	adj|main|hauptsächlich, grundsätzlich	n|chief, boss|
+ojalá	adv
+golpe	n
+acabado	adj|finished|fertig	n|finish|
+estilo	n
+nueve	n
+definitivamente	adv
+quedar	v
+bomba	n
+guardia	n
+pistola	n
+probar	v
+majestad	n
+traer	v
+marcha	n
+común	adj|common|gemein, gemeinsam, gewöhnlich	n|toilet, town|
+aquel	n
+vuelo	n
+nota	n
+humanos	n
+valor	n
+objetivo	adj|objective|objektiv, sachlich, nüchtern	n|objective, aim, target|das Ziel, die Absicht
+repente	n
+rojo	adj|red|rot	n|red|das Rot
+entrada	n|entrance, entry|der Eintritt, der Eingang, das Betreten	adj|into|
+doble	adj|double|doppelt	n|double|der Doppelgänger, das Double
+evitar	v
+máquina	n
+cuello	n
+acaso	adv
+pareja	n|couple, pair, partner|das Paar	adj|level, uniform, even|
+verano	n
+ama	n
+mentira	n
+tarjeta	n
+correr	v|to run, to shoo|rücken, eilen, laufen	n|course, passing|
+traído	adj
+llegue	n
+preparado	adj|prepared|bereit	n|preparation|Präparat
+intentar	v
+flores	n
+opción	n
+isla	n
+piel	n
+enemigo	adj|adverse, hostile|	n|enemy|der Feind
+dejo	n
+exacto	adj|exact|genau, akkurat, exakt	adv|exactly, exact|
+imbécil	adj|dumb|schwachsinnig	n|moron, asshole, imbecile|der Idiot
+pedido	n
+justicia	n
+obviamente	adv
+calor	n
+batalla	n
+fantástico	adj
+brazo	n
+absolutamente	adv
+recordar	v
+escapar	v
+bosque	n
+gay	adj|gay|schwul	n|gay|
+señores	n
+piernas	n
+visita	n
+ganado	adj|earned, beaten, gained|	n|cattle, livestock|das Vieh, das Rindvieh
+movimiento	n
+blanca	n|white|der Koks	adj|white|
+rico	adj
+inocente	adj|innocent|unschuldig	n||Unschuldige
+pesar	v|to weigh|wiegen, lasten	n|regret, grief|
+absoluto	adj
+vacaciones	n
+tomado	adj
+planes	n
+cine	n
+toca	n
+brillante	adj|brilliant, bright, shiny|glänzend, brillant, satt	n|diamond|
+confianza	n
+especialmente	adv
+embarazada	adj
+pantalones	n
+defensa	n
+estupendo	adj
+presión	n
+inmediatamente	adv
+testigo	n
+olvidado	adj
+soldados	n
+resulta	n
+motivo	n
+inglés	adj|English|englisch	n|English|der Engländer, Englisch
+estudio	n
+acabar	v
+sentimientos	n
+propósito	n
+noticia	n
+partir	v
+santa	n|saint|Heilige	adj|holy, godly|
+ridículo	adj|ridiculous|	n|ridicule|
+damas	n
+operación	n
+empresa	n
+laboratorio	n
+elección	n
+menudo	adj
+beso	n
+copa	n
+conversación	n
+espíritu	n
+cansado	adj
+casado	adj
+enorme	adj
+fe	n
+muestra	n
+trampa	n
+ray	n
+memoria	n
+contrario	adj
+soldado	n
+subir	v
+turno	n
+preocupado	adj
+restaurante	n
+escrito	adj|written|geschrieben, schriftlich	n|writing|das Anschreiben
+bienvenida	n|welcome|das Willkommen	adj|welcome|
+caer	v
+leche	n
+red	n
+solamente	adv
+cuentas	n
+taxi	n
+anillo	n
+preguntar	v
+victoria	n
+héroe	n
+decidido	adj
+responsable	adj|responsible, answerable|verantwortlich	n|responsible|
+trago	n
+árbol	n
+encantado	adj
+camión	n
+vender	v
+luchar	v
+cabo	n
+ruido	n
+lucha	n
+reloj	n
+gato	n
+averiguar	v
+volar	v
+colegio	n
+sonido	n
+caballero	n
+pasada	adj|past, former, last|	n|crossing, transit|der Schnitt
+código	n
+imagen	n
+riesgo	n
+pan	n
+millón	n
+dama	n
+hielo	n
+coño	n|pussy, twat, vagina|die Möse, die Muschi, die Fotze	adj|stingy|
+prensa	n
+querer	v|to want, to love, to desire|mögen, wollen, lieben	n|love, affection, fondness|der Wille
+caminar	v
+televisión	n
+coger	v
+posibilidad	n
+asiento	n
+herido	adj
+maría	n
+seguramente	adv
+proyecto	n
+pared	n
+sospechoso	adj|suspicious, suspect, fishy|suspekt, verdächtig, argwöhnisch	n|suspect|der Verdächtige
+naturaleza	n
+silla	n
+arreglar	v
+sentado	adj
+papi	n
+obtener	v
+señoría	n
+cantidad	n
+bebe	n
+Papa	n
+papa	n
+llorar	v
+familiar	adj|familiar, familial, family|vertraut, gewohnt, häuslich	n|relative|
+desastre	n
+política	n|politics, policy|die Politik	adj|political|
+enfermedad	n
+colega	n
+príncipe	n|prince|der Prinz, der Fürst	adj|first|
+verde	adj|green|grün	n|green|das Grün
+bajar	v
+nervioso	adj
+inspector	n
+playa	n
+cantar	v
+velocidad	n
+total	adj|total, complete|total, vollständig, völlig	n|total|
+cabello	n
+suficientemente	adv
+unidad	n
+cuchillo	n
+gana	n
+tonterías	n
+emergencia	n
+show	n
+robo	n
+parque	n
+roto	adj|broken|zerbrochen, kaputt	n|tear|
+serie	n
+evidencia	n
+estúpida	n
+botella	n
+viento	n
+mando	n
+extraña	n|foreigner, stranger|	adj|strange, unusual, odd|
+aquella	n
+apoyo	n
+bala	n
+tiro	n
+época	n
+puente	n
+distancia	n
+pelear	v
+pierna	n
+echar	v
+descanso	n
+área	n
+orgulloso	adj
+datos	n
+espectáculo	n
+magia	n
+nacional	adj
+universo	n
+necesitar	v
+nariz	n
+clases	n
+vergüenza	n
+monstruo	n
+princesa	n
+autobús	n
+cuidar	v
+huevos	n
+paseo	n
+detalles	n
+belleza	n
+abierto	adj|open|offen, frei, geöffnet	n|open|Open, der Riss, die Lichtung
+ministro	n
+conducir	v
+aceptar	v
+borracho	adj|drunk, inebriated|betrunken, blau, voll	n|drunk, drunkard|Trunkenbold, der Säufer, der Trinker
+animal	adj|animal|tierisch	n|animal|das Tier
+contrato	n
+viernes	n
+ex	adj
+hechos	n
+sociedad	n
+carga	n
+puto	adj|goddamn, fucking|	adv|fucking|	n|faggot, asshole, fucker|der Stricher
+presente	adj|present|anwesend, gegenwärtig	n|present|die Gegenwart
+uso	n
+oferta	n
+proteger	v
+recibir	v
+robar	v
+enamorado	adj|enamored, smitten, infatuated|verliebt	n|lover|der Verehrer
+oeste	n
+herida	n|wound|Verletzte, die Wunde, Verwundete	adj|hurt, injured|
+despacio	adv
+directamente	adv
+inmediato	adj
+profesional	adj|professional|professionell, beruflich	n|professional|der Profi
+oscuro	adj
+mercado	n
+cerdo	adj|dirty|	n|pig, pork, hog|das Schwein
+líder	n
+grave	adj
+jurado	adj|sworn|	n|juror, jury, judge|
+desaparecido	adj|disappeared, missing|verschwunden, verschollen	n|missing|
+últimamente	adv
+piedra	n
+paga	n
+digamos	adv
+intención	n
+humor	n
+leo	adj|Leo|	n|Leo|
+cerrar	v
+conseguido	adj
+peso	n
+asesinado	adj
+humana	n|human|	adj|human, humane|
+directo	adj
+central	adj|central|zentral, wesentlich	n|center, headquarter|die Zentrale, das Kraftwerk
+contento	adj|content, glad, happy|froh	n|contentment|
+oscuridad	n
+actuar	v
+privado	adj
+mirada	n
+demonio	n
+abierta	adj|open|	n|opening|
+m	n
+romper	v
+fiscal	adj|fiscal, prosecuting|	n||der Staatsanwalt, der Ankläger, die Staatsanwältin
+jardín	n
+natural	adj|natural|natürlich	n|native, local|
+gratis	adj|free|kostenlos	adv|free|umsonst, gratis
+cuesta	n
+amenaza	n
+pon	n
+marca	n
+comenzar	v
+medicina	n
+sexual	adj
+acceso	n
+necesidad	n
+dueño	n
+fantasma	n
+pollo	n
+varios	adj
+efecto	n
+felicidad	n
+espada	n
+relaciones	n
+resultado	n
+sombrero	n
+menor	adj|underage, minor, little|gering, minderjährig	n|minor, kid, child|
+recibido	adj
+negra	n|black|	adj|black|
+limpio	adj
+china	n|pebble, china|die Chinesin, Kindermädchen	adj|Chinese|
+correo	n
+video	n
+perfectamente	adv
+teatro	n
+dormido	adj
+local	adj|local|	n|premises, rooms|das Lokal
+lástima	n
+responsabilidad	n
+búsqueda	n
+dedo	n
+tonta	n
+razones	n
+elegir	v
+almuerzo	n
+tantos	n
+pago	n
+normalmente	adv
+pastel	n
+bastardo	adj|bastard|	n|bastard|der Bastard
+cinta	n
+costa	n
+cerrado	adj
+interés	n
+enfermera	n
+comienzo	n
+militar	adj|military|militärisch	n|soldier|das Militär	v|to soldier|
+polvo	n
+quedo	adj|quiet, still|leise	adv|quietly|
+voluntad	n
+teoría	n
+roja	n|Red, communist|	adj|red|
+cuento	n
+escenario	n
+diario	adj|daily|täglich, tagtäglich, alltäglich	n|diary, daily, newspaper|die Zeitung, das Tagebuch
+propiedad	n
+agujero	n
+aspecto	n
+campamento	n
+descansar	v
+metido	adj
+ángel	n
+enviar	v
+impresionante	adj
+proceso	n
+fuente	n
+alcalde	n
+ocurrido	adj
+carretera	n
+desayuno	n
+débil	adj
+sabido	adj
+miembro	n
+resultados	n
+mata	n
+valiente	adj
+deber	v|to owe, must, should|sollen, müssen, schulden	n|duty, obligation|die Pflicht, die Verpflichtung
+pecho	n
+periódico	adj|periodic|	n|newspaper|die Zeitung
+mami	n
+tv	n
+limpiar	v
+crear	v
+explicar	v
+robado	adj
+resolver	v
+guapo	n|beauty, cutie|	adj|handsome, pretty|hübsch, gutaussehend
+continuar	v
+sheriff	n
+funcionar	v
+extra	adj|extra, additional, superior|	n|extra|
+primo	n|cousin|der Cousin, Vetter	adj|prime, first|
+manejar	v
+acto	n
+premio	n
+internet	n
+inútil	adj|useless|sinnlos, nutzlos, zwecklos	n|useless, loafer|der Nichtsnutz
+domingo	n
+sensación	n
+alcohol	n
+tercera	n|third|	adj|third|
+antiguo	adj
+guapa	n|cutie|	adj|handsome|
+asustado	adj
+sexy	adj
+genio	n
+recuperar	v
+lengua	n
+ladrón	n
+examen	n
+deprisa	adv
+montaña	n
+disparar	v
+entrenador	n
+queso	n
+entero	adj
+papeles	n
+modelo	n
+fútbol	n
+detener	v
+sábado	n
+pongo	n
+talento	n
+descubrir	v
+gordo	adj|fat|dick, fettig, fett	n|honey, fatso, feces|
+tribunal	n
+toque	n
+dispuesto	adj
+tamaño	adj|small|	n|size|der Umfang
+invitado	adj|invited|	n|guest|der Gast
+declaración	n
+claramente	adv
+pérdida	n
+profundo	adj
+gas	n
+aeropuerto	n
+olvidar	v
+gloria	n
+pete	n
+instituto	n
+disparo	n
+enviado	n
+cadáver	n
+gracia	n
+doctora	n
+amante	adj|loving, beloved, dear|	n|lover|Geliebte
+temporada	n
+francés	adj|French|französisch	n|French, Frenchman|Französisch, der Franzose
+techo	n
+protección	n
+lisa	adj|smooth, plain, flat|	n|mullet|
+venganza	n
+discutir	v
+camisa	n
+superior	adj|superior, upper|überlegen	n|boss, superior|der Vorgesetzte
+criminal	adj|criminal|kriminell	n|criminal|der Verbrecher
+bote	n
+recoger	v
+truco	n
+original	adj
+rosa	n|rose, pink|die Rose	adj|pink, rose|rosa, rosig
+mama	n
+sobrevivir	v
+rostro	n
+crédito	n
+compartir	v
+saca	n
+registro	n
+grandioso	adj
+esquina	n
+contado	adj
+tormenta	n
+chocolate	n
+pedazo	n
+tomo	n
+olor	n
+ciencia	n
+conexión	n
+salón	n
+sucio	adj|dirty, filthy|schmutzig	adv|dirty|
+firma	n
+bebida	n|beverage|das Getränk	adj|drunk|
+tercer	adj
+lluvia	n
+recién	adv
+complicado	adj
+visión	n
+americano	adj|American|amerikanisch	n|American|der Amerikaner
+diversión	n
+curso	n
+disco	n
+probable	adj
+precioso	adj
+tenia	n
+lago	n
+parecido	adj|similar|gleich, ähnlich	n|resemblance|die Ähnlichkeit
+material	adj|material|körperlich	n|material|das Material
+discurso	n
+corta	adj|short, cut|	n|cutting|
+lunes	n
+efectivo	adj|effective, real, true|	n|forces, cash|das Bargeld
+cura	n|cure, priest|der Priester, die Kur, die Heilung	adj|of|
+Cáncer	n
+cáncer	n
+funeral	adj|funeral|	n|funeral|die Beerdigung, die Beisetzung
+jodido	adj
+artista	n
+favorito	adj|favourite, favorite|	n|favourite, favorite|der Favorit
+entrevista	n
+pintura	n
+quieto	adj
+falso	adj
+india	n
+corto	adj|short|kurz, knapp	n|short|
+inteligencia	n
+destruir	v
+helado	adj|icy, frozen, shocked|gefroren	n|popsicle|das Eis, die Eiscreme
+camioneta	n
+aparte	adj|separate, apart, unique|	adv|apart, separately, aside|außerdem, auseinander
+rock	n
+tumba	n
+mapa	n
+tarea	n
+móvil	adj|mobile|	n|mobile, cellular|das Handy, das Motiv
+responder	v
+vacío	adj|empty|leer	n|void, vacuum|das Vakuum, die Lücke
+computadora	n|computer|der Rechner, der Computer	adj|computing|
+estudiante	n
+construir	v
+clara	adj|clear, light, pale|	n|white|Klar, das Eiweiß
+solución	n
+mundial	adj
+plato	n
+famoso	adj|famous, well-known|berühmt, großartig, famos	n|celebrity|der Promi
+tecnología	n
+notas	n
+cabrón	n
+condiciones	n
+rápidamente	adv
+bordo	n
+nieve	n
+fecha	n
+violencia	n
+n	adj
+sujeto	adj|held, attached, grasped|	n|subject|das Subjekt
+acciones	n
+fría	n|beer|	adj|cold, cool|
+droga	n
+siglo	n
+molesto	adj
+cortar	v
+fortuna	n
+imaginar	v
+presencia	n
+aventura	n
+gira	n
+social	adj
+comunidad	n
+cero	n
+ocupada	adj
+convertido	adj
+pieza	n
+estómago	n
+legal	adj
+rara	adj
+reino	n
+alegría	n
+barrio	n
+granja	n
+esfuerzo	n
+tesoro	n
+empleo	n
+cirugía	n
+clave	n|key, code|der Schlüssel	adj|key|
+aparentemente	adv
+bravo	adj
+controlar	v
+mostrar	v
+piloto	n
+bolso	n
+respirar	v
+campaña	n
+amistad	n
+corriente	adj|running, current, flowing|laufend, durchschnittlich	n|current|der Strom
+planta	n
+ritmo	n
+socio	n
+caído	adj
+motor	adj|moving|	n|motor, engine|der Motor
+mono	n
+página	n
+poquito	adv
+u	n
+ruego	n
+aburrido	adj
+paquete	n
+casada	adj
+combate	n
+útil	adj
+castillo	n
+bola	n
+asistente	n
+tirar	v
+honesto	adj
+carro	n
+limpia	n|cleaning, cleansing|	adj|clean|
+venta	n
+huir	v
+compromiso	n
+ira	n
+promesa	n
+compras	n
+importancia	n
+lección	n
+personalmente	adv
+bolsillo	n
+enojado	adj
+desgracia	n
+artículo	n
+labios	n
+cola	n
+whisky	n
+taza	n
+pelota	n
+andar	v|to walk, to ride, to go|gehen	n|walk, gait, walking|
+chaqueta	n
+interesado	adj
+atrapado	adj
+obvio	adj
+entrenamiento	n
+pescado	n
+pobres	n
+vueltas	n
+abrigo	n
+okay	n
+estudiar	v
+sonrisa	n
+cobarde	adj|yellow, cowardly, craven|feige	n|coward, chicken|der Feigling
+secundaria	adj
+descubierto	adj
+charla	n
+bruja	n
+c	n|st|	adv|ea|
+celular	adj
+veinte	n
+encargo	n
+palacio	n
+firme	adj
+milagro	n
+soportar	v
+moda	n
+despacho	n
+vaso	n
+explosión	n
+regla	n
+copia	n
+viajar	v
+cadena	n
+fábrica	n
+meter	v
+educación	n
+fumar	v
+encantador	adj|charming, lovely, enchanting|reizend, charmant, anmutig	n|charmer|
+homicidio	n
+madera	n
+mayores	n
+grado	n
+tratamiento	n
+lord	n
+anterior	adj
+comisario	n
+pizza	n
+tira	n
+cumplir	v
+plata	n
+decidir	v
+lío	n
+agencia	n
+humanidad	n
+usado	adj
+parada	adj|stopped, halted, standing|	n|stop|der Halt, der Stopp, die Haltestelle
+salvaje	adj|savage, wild|wild	n|savage, lout|
+pasos	n
+ambulancia	n
+traducción	n
+trabajado	adj
+básicamente	adv
+tratado	n
+parado	adj|standing, stopped, unemployed|arbeitslos	n||Arbeitsloser
+mentiroso	adj|dishonest|	n|liar|der Lügner
+servicios	n
+medios	n
+compra	n
+conocimiento	n
+armario	n
+Lobo	n
+lobo	n
+ciertamente	adv
+permitir	v
+tráfico	n
+uniforme	adj|uniform, even|uniform	n|uniform|die Uniform, die Tracht
+suave	adj
+balas	n
+asqueroso	adj
+ciento	n
+invierno	n
+consigo	adv
+conductor	n
+arena	n
+licencia	n
+espejo	n
+marina	n|navy|die Marine	adj|marine, nautical|
+fiestas	n
+mover	v
+coincidencia	n
+análisis	n
+azúcar	n
+casar	v
+sótano	n
+ocasión	n
+cheque	n
+revisar	v
+suceder	v
+acusado	adj|accused, marked|	n|accused, defendant|der Angeklagte
+conciencia	n
+pesadilla	n
+sopa	n
+saltar	v
+suicidio	n
+elegido	n
+divorcio	n
+recibí	n
+miel	n
+hermanas	n
+alemán	adj|German|deutsch	n|German|Deutsch, Deutsche, der Deutsche
+lady	n
+particular	adj|particular, specific, strange|privat, besondere, individuell	n|individual|der Einzelne
+frontera	n
+ventaja	n
+alerta	adj|alert|aufmerksam	n|alarm, vigilance, alert|
+piscina	n
+comportamiento	n
+revista	n
+hecha	n|deed|	adj|done, completed, made|
+imágenes	n
+canal	n
+paciencia	n
+echo	n
+crisis	n
+anteriormente	adv
+vigilancia	n
+desierto	adj|desert, empty|öde, einsam	n|desert|die Wüste
+cuerda	n|string, cord, rope|das Seil, die Sehne	adj|sane|
+míos	n
+seguido	adv|often|	adj|consecutive|
+pene	n
+despierto	adj
+gobernador	n|governor|der Gouverneur, der Statthalter	adj|governing|
+sección	n
+oso	n
+curiosidad	n
+impresión	n
+pez	n
+torre	n
+mentir	v
+pasillo	n
+arresto	n
+sencillo	adj|plain, simple, straightforward|schlicht, simpel	n|single|
+ruta	n
+enamorada	n
+apuesta	n|bet|die Wette	adj|handsome|
+perdida	adv
+virus	n
+servir	v
+alarma	n
+identidad	n
+iguales	n
+aviso	n
+caza	n
+muchacha	n
+permanecer	v
+orgullo	n
+enfadado	adj
+altura	n
+archivo	n
+fácilmente	adv
+criatura	n
+saco	n
+precisamente	adv
+máximo	adj|maximum, greatest|maximal	n|maximum|das Maximum, die Spitze
+ilegal	adj
+versión	n
+incendio	n
+gritar	v
+concierto	n
+casualidad	n
+excusa	n
+cruz	n
+dulces	n
+zorra	n|slut|der Mensch, die Hure, das Schlitzohr	adj|clever, crafty, sly|
+cómodo	adj
+cruel	adj
+sofá	n
+encantadora	n
+sombra	n
+firmar	v
+escritorio	n
+muñeca	n
+rastro	n
+gigante	adj|gigantic, giant|	n|giant, juggernaut|der Riese
+pájaro	n
+ducha	n|shower|die Dusche	adj|experienced, skilled|
+condición	n
+recompensa	n
+doce	n
+actor	n
+actitud	n
+salsa	n
+personaje	n
+vivido	adj
+entrega	n
+comercial	adj|commercial|	n|commercial|
+tribu	n
+voto	n
+amar	v
+poderoso	adj
+fresco	adj|fresh, cool|frisch, dreist, kühl	n|fresco|die Frische, der Schlaumeier
+privada	adj
+guarda	n
+jefa	n
+senador	n
+campeón	n
+adorable	adj
+ciego	n|blind|Blinddarm, der Blinde	adj|blind|blind
+bestia	n
+Alteza	n
+alteza	n
+episodio	n
+celda	n
+jueves	n
+medianoche	n
+garganta	n
+sesión	n
+coma	n
+identificación	n
+circunstancias	n
+veneno	n
+primavera	n
+súper	adj
+aquello	n
+martes	n
+feo	adj
+cristo	n
+virgen	adj|virgin|	n|virgin|
+distrito	n
+reputación	n
+socorro	n
+castigo	n
+límite	n
+junta	n|board, joint, meeting|die Sitzung, die Versammlung, der Ausschuss	adj|together|
+audiencia	n
+mato	n
+jugador	n
+humo	n
+popular	adj
+nación	n
+tropas	n
+explicación	n
+presentar	v
+celebrar	v
+competencia	n
+biblioteca	n
+fila	n
+misterio	n
+ganador	adj|winning|	n|winner|Gewinner
+puerto	n
+vehículo	n
+julio	n
+lograr	v
+desaparecer	v
+favorita	n
+patio	n
+tontería	n
+miss	n
+pecado	n
+comité	n
+comprado	n
+emocionante	adj
+rescate	n
+título	n
+pánico	adj|panic|	n|panic|die Panik
+exterior	adj|outer, external|äußerlich	n|outside|
+Pasión	n
+pasión	n
+preparar	v
+guau	n
+demostrar	v
+elegante	adj
+visitar	v
+abra	n
+ambiente	n
+conde	n
+urgente	adj
+distinto	adj|distinct|verschieden, ausgeprägt	adv|distinctly|anders
+ron	n
+adecuado	adj
+abandonar	v
+volando	adj
+detenido	adj|arrested, stopped, careful|	n|detainee|der Häftling
+curioso	adj|curious, inquisitive|merkwürdig, neugierig, komisch	n|bystander|
+tetas	n
+caro	adj|dear, expensive|teuer, kostspielig	adv|costly|
+asco	n
+océano	n
+bolas	n
+nuevamente	adv
+pagado	adj
+federal	adj
+cuán	adv
+escalera	n
+terapia	n
+terreno	adj|ground, land, earth|	n|grounds, land, ground|das Gelände, der Boden, das Grundstück
+autoridad	n
+roca	n
+superficie	n
+cubierta	n|cover|das Deck, die Decke, Abdeckung	adj|covered|
+hierba	n
+prometido	adj|engaged, promised|versprochen	n|fiance, fiancé|der Verlobte
+crecer	v
+mental	adj
+extranjero	adj|foreign|fremd	n|foreigner, abroad|das Ausland, der Ausländer
+madame	n
+lento	adj
+chino	adj|Chinese, curly|	n|Chinese|der Chinese, Chinesisch
+meta	n
+suelta	adj|free, loose, undone|	n|release|
+despedida	n|farewell|der Abschied, die Verabschiedung	adj|dismissed|
+pasta	n
+cristal	n
+pare	n
+guardar	v
+literalmente	adv
+aprecio	n
+fotografía	n
+patrón	n
+esposas	n
+desafío	n
+asombroso	adj
+pedazos	n
+clínica	adj|clinical|	n|clinic|die Klinik
+atrapar	v
+experto	adj|expert|	n|expert|der Experte, der Gutachter
+medida	n
+tele	n
+desagradable	adj
+custodia	n
+nacido	adj|born, alive, natural|	n|growth, tumour|
+anuncio	n
+física	n|physics|die Physik	adj|physical|
+ma	n
+fiebre	n
+compañera	n
+desgraciado	adj|unfortunate|	n|wretch, creep|
+organización	n
+mina	n
+honestamente	adv
+deuda	n
+transporte	n
+cocinar	v
+delicioso	adj
+sentimiento	n
+golpes	n
+nadar	v
+admitir	v
+templo	n
+maravilla	n
+quita	adj
+mate	adj|matte|matt	n|checkmate, mate|Mate, das Matt
+piano	n
+pantalla	n
+amén	adv||amen	n||das Amen
+civil	adj
+gasolina	n
+tripulación	n
+arrestado	adj
+canta	n
+flor	n
+cruzar	v
+guía	n
+enseñar	v
+conferencia	n
+delito	n
+atacar	v
+objeto	n
+museo	n
+recientemente	adv
+huevo	n
+violación	n
+sufrir	v
+tina	n
+disponible	adj
+rica	adj
+habilidad	n
+práctica	n|practice, internship|die Praxis, die Erfahrung, das Praktikum	adj|practical|
+amado	adj
+maestra	n|teacher|	adj|master, expert|
+cable	n
+nacimiento	n
+consciente	adj
+alcance	n
+evento	n
+alquiler	n
+ordenador	n
+incidente	n
+pensamiento	n
+maleta	n
+condado	n
+Metro	n
+metro	n
+español	adj|Spanish|spanisch	n|Spaniard|Spanisch, der Spanier
+renunciar	v
+actuación	n
+refugio	n
+harto	adj|tired, stuffed, many|satt	adv|extremely, lot|
+reacción	n
+paliza	n
+chef	n
+entrado	adj
+quitar	v
+amanecer	v|to dawn|tagen	n|dawn|der Tagesanbruch, das Morgengrauen
+corazones	n
+rumores	n
+celoso	adj
+utilizar	v
+territorio	n
+prácticamente	adv
+disfrutar	v
+vecino	n|neighbour|der Nachbar	adj|neighboring, adjacent|
+collar	n
+golf	n
+marco	n
+cercano	adj
+fondos	n
+montar	v
+salvado	n
+moto	n
+instrucciones	n
+treinta	n
+adonde	adv
+emperador	n
+cigarrillo	n
+do	n
+mortal	adj
+ronda	n
+metal	n
+puro	adj|pure, sheer, clear|sauber, bloß, bar	adv|only, merely|	n|cigar|die Zigarre
+cierre	n
+Eva	n
+botón	n
+tono	n
+espía	n
+empleados	n
+detalle	n
+crema	n|cream|die Sahne, die Creme	adj|cream, creamy|
+contesta	n
+manda	n
+flota	n
+cometido	n
+golpear	v
+igualmente	adv
+ayudante	adj|auxiliary|	n|helper, assistant|der Adjutant, der Gehilfe
+cultura	n
+revolución	n
+hombro	n
+adoro	n
+Biblia	n
+biblia	n
+saludos	n
+serpiente	n
+romántico	adj
+posiblemente	adv
+adivinar	v
+enfrente	adv
+restos	n
+capacidad	n
+aliento	n
+placa	n
+rata	n|rat|die Ratte	adj|rat, stingy, jerk|
+cuadro	n
+afortunado	adj
+Japón	n
+japón	adj
+división	n
+subtítulos	n
+bicicleta	n
+pesado	adj|annoying, stressful, boring|schwer, lästig, langweilig	n|pest|der Langweiler, die Nervensäge
+espacial	adj
+mejorar	v
+concurso	n
+comisaría	n
+sincero	adj
+naturalmente	adv
+esperado	adj
+ocurrir	v
+raza	n
+imaginación	n
+ceremonia	n
+almacén	n
+sabor	n
+unión	n
+reserva	n
+encanto	n
+calidad	n
+escondido	adj
+aceite	n
+punta	n|tip, point, end|die Spitze, das Stift	adj|peak|
+cinturón	n
+chiste	n
+consecuencias	n
+sinceramente	adv
+vaca	n
+prisionero	n
+investigar	v
+apellido	n
+actual	adj|current, present, actual|aktuell, momentan, gegenwärtig	n|present, year, etc|
+despertar	v|to wake, to awaken|aufwachen, wecken	n|awakening|Aufwachen, Erwachen
+instante	n
+sentada	adj|seated, settled, established|	n|sitting|
+dormitorio	n
+pulso	n
+frase	n
+partida	n|departure, game, match|Start, die Abfahrt, die Partie	adj|broken|
+excelencia	n
+despedido	adj
+moral	adj|moral|moralisch	n|standard, morals, morale|
+asalto	n
+decente	adj
+poca	n
+médica	n
+combustible	adj|combustible|	n|fuel|der Brennstoff
+discusión	n
+pata	n
+jean	n
+antiguos	n
+cogido	adj|taken|	n|fold|
+comunicación	n
+manzana	n
+sed	n
+joyas	n
+cojones	n
+noble	adj
+traidor	adj|traitorous, unpredictable|	n|traitor|der Verräter
+letra	n
+vía	n
+sacerdote	n
+efectos	n
+resistencia	n
+arroz	n
+arreglado	adj
+desconocido	adj|unknown, undisclosed, unbeknownst|fremd, unbekannt	n|unknown, stranger|der Fremde, Unbekanntes
+mínimo	adj|minimal, least, smallest|	n|minimum|das Minimum, der Tiefpunkt
+bandera	n
+plaza	n
+planeado	adj
+imperio	n
+levantar	v
+cartera	n
+importar	v
+depósito	n
+periodista	n
+comprobar	v
+forense	adj|forensic|gerichtlich	n|coroner|
+tensión	n
+involucrado	adj
+abandonado	adj
+vídeo	n
+ruso	adj|Russian|russisch	n|Russian|Russisch, der Russe
+círculo	n
+judío	adj|Jewish|jüdisch	n|Jew|der Jude
+cole	n
+pinta	adj|spotted, pinto, clever|	n|look, appearance|Pint, das Kreuz
+ascensor	n
+aparecer	v
+helicóptero	n
+entregar	v
+escape	n
+limpieza	n
+hueso	n
+magnífico	adj
+trabajadores	n
+caída	adj|fallen, collapsed, down|	n|fall|der Fall, der Sturz
+temperatura	n
+ejercicio	n
+lealtad	n
+alas	n
+invitación	n
+diamantes	n
+leyenda	n
+gilipollas	adj|stupid|	n|dumbass|der Blödmann
+paraíso	n
+costumbre	n
+cabaña	n
+secretaria	n
+lentamente	adv
+ensayo	n
+gimnasio	n
+negativo	adj|negative|negativ	n|negative|
+lenguaje	n
+garaje	n
+palo	n
+león	n
+científico	adj|scientific|wissenschaftlich	n|scientist|der Wissenschaftler, der Gelehrte
+pelotas	n
+actividad	n
+dragón	n
+aguantar	v
+primeras	n
+generación	n
+capital	adj|capital|kapital	n|capital|die Hauptstadt, das Kapital
+máquinas	n
+barato	adj
+fingir	v
+miércoles	n
+escritor	n
+solitario	adj|lonely|einsam	n|solitaire|der Waschbär, der Einzelgänger
+recibo	n
+salto	n
+sonar	v|to ring, to sound, to play|anhören, klingeln, klingen	n|sonar|
+publicidad	n
+temporal	adj|temporal, temporary|vorübergehend	n|storm|der Sturm, das Unwetter
+antecedentes	n
+probado	adj
+atractivo	adj|attractive|attraktiv	n|appeal|der Reiz, die Anziehungskraft
+barra	n
+aniversario	n
+niñera	n
+quince	n
+muro	n
+prima	n|cousin, bonus, premium|die Cousine, die Base	adj|first|
+cubierto	adj|covered|überdacht, trüb	n|cutlery, silverware|
+reír	v
+producto	n
+abrazo	n
+gafas	n
+sobrino	n
+man	n
+demanda	n
+elecciones	n
+construcción	n
+buscado	adj
+internacional	adj
+perfil	n
+trozo	n
+actriz	n
+vecindario	n
+razonable	adj
+gerente	n
+sensible	adj
+izquierdo	adj
+personalidad	n
+secretario	n
+rueda	n
+sorprendido	adj
+profundamente	adv
+grano	n
+pagaré	n
+moneda	n
+super	adj
+piedad	n
+tocado	adj|off, tainted|	n|headdress|
+creado	adj
+encerrado	adj
+empiezo	n
+borde	n|edge, border, rim|die Kante, der Rand, das Bord	adj|bastard|
+profesora	n
+expresión	n
+escándalo	n
+nervios	n
+emoción	n
+oficialmente	adv
+perdedor	adj|losing|	n|loser|Verlierer, der Loser
+rumbo	n
+valle	n
+juventud	n
+preocupación	n
+desnudo	adj
+mayo	n
+tirado	adj
+heroína	n
+contestar	v
+caos	n
+alternativa	n|alternative, option|die Alternative	adj|alternative|
+estupidez	n
+sorprendente	adj
+egoísta	adj|selfish|egoistisch, selbstsüchtig	n||der Egoist
+verdaderamente	adv
+enhorabuena	n
+ánimo	n
+lujo	n
+religión	n
+despejado	adj
+miserable	adj
+hierro	n
+corona	n
+dispositivo	adj|regulatory|	n|device, equipment, presence|die Anlage, die Vorrichtung
+mencionar	v
+inmunidad	n
+grabación	n
+producción	n
+nuclear	adj|nuclear|	v|to unite|
+clima	n
+puesta	adj|put, placed, set|	n|clutch, sunset, tie|
+carácter	n
+prostituta	n
+máscara	n
+alegre	adj
+comprender	v
+alianza	n
+positivo	adj
+desafortunadamente	adv
+guitarra	n
+estrategia	n
+frecuencia	n
+poli	n
+prohibido	adj
+arruinar	v
+masa	n
+existencia	n
+túnel	n
+bromas	n
+industria	n
+trasera	n
+colección	n
+empleado	adj|employed|	n|employee|der Mitarbeiter, der Angestellte, der Beschäftigte
+fatal	adj|fatal, terrible|mies	adv|terribly|
+expediente	n
+putas	adv
+petición	n
+presentación	n
+vendido	n
+cerebral	adj
+coraje	n
+adulto	adj|adult|erwachsen, groß	n|adult|der Erwachsene
+rubia	n|blonde|Blonde	adj|blond|
+mandar	v
+almorzar	v
+caridad	n
+Oscar	n
+llegada	n|arrival|die Ankunft, der Aufzug	adj|arrived, received, delivered|
+capítulo	n
+gastos	n
+tarta	n
+jersey	n
+breve	adj
+obras	n
+acero	n
+camarada	n
+confesión	n
+coartada	n
+payaso	n
+rayo	n
+guay	adj
+americana	n|American|die Amerikanerin	adj|American|
+político	adj|political|politisch	n|politician|der Politiker
+diseño	n
+condenado	adj|convicted, tired, doomed|verflucht, verurteilt	n|convict|
+convencido	adj
+Italiano	adj
+italiano	adj|Italian|	n|Italian|Italienisch, der Italiener
+camiseta	n
+impacto	n
+equipaje	n
+sufrimiento	n
+sabiendo	adv
+adolescente	adj|adolescent|	n|adolescent, teenager|der Teenager, der Jugendliche, Jugendliche
+soltero	adj|single, unmarried|alleinstehend, ledig, unverheiratet	n|single|der Junggeselle
+influencia	n
+oxígeno	n
+experimento	n
+absurdo	adj|absurd|sinnlos, lächerlich, absurd	n|absurdity|der Unsinn
+empiece	n
+devolver	v
+propuesta	n
+cantante	adj|singing|	n|singer|der Sänger, die Sängerin
+traición	n
+cementerio	n
+pozo	n
+patrulla	n
+tragedia	n
+autoridades	n
+procedimiento	n
+fantasía	n
+secuestro	n
+prestado	adj
+béisbol	n
+conejo	n
+billete	n
+significado	adj|significant, important, well-known|	n|significance, meaning|die Bedeutung
+web	n
+apropiado	adj
+robot	n
+considerado	adj
+alcanzar	v
+continuación	n
+tradición	n
+ocultar	v
+electricidad	n
+reto	n
+aldea	n
+aguas	n
+permitido	adj
+cima	n
+risa	n
+cumplido	adj|polite, thoughtful|	n|compliment|der Umstand
+once	n
+terrorista	adj|terrorist|	n|terrorist|der Terrorist, die Terroristin
+términos	n
+revés	n
+explotar	v
+nubes	n
+circo	n
+tanque	n
+agradecido	adj
+terror	n
+sacrificio	n
+destrucción	n
+texto	n
+liga	n
+ana	n
+porno	n
+oscura	adj
+olvido	n
+colina	n
+sano	adj
+únicos	adj
+musical	adj|musical|	n|musical|das Musical
+pastor	n
+naranja	adj|orange|orange	n|orange|die Orange
+batería	n
+figura	n
+callejón	n
+técnica	n|technique|die Technik	adj|technical|
+maquillaje	n
+lanzar	v
+cubrir	v
+fase	n
+armada	n|navy|	adj|armed|
+fea	n
+porquería	n
+superar	v
+sueldo	n
+testimonio	n
+incómodo	adj
+costado	n
+considerando	n
+bolsas	n
+diana	n
+pasaporte	n
+infancia	n
+reverendo	adj
+mediodía	n
+golpeado	adj
+destruido	adj
+plástico	adj|plastic|	n|plastic|das Plastik, Kunststoff, der Gummi
+barba	n
+mago	adj|magician|	n|magician, sorcerer|Zauberer
+hallar	v
+mantequilla	n
+lidiar	v
+sentencia	n
+ideal	adj|ideal|ideal	n|ideal|das Ideal
+residencia	n
+francamente	adv
+guerrero	adj|warlike|	n|warrior|Kämpfer, der Krieger
+engañar	v
+hoja	n
+recepción	n
+logrado	adj
+comisión	n
+vampiro	n
+sufrido	adj
+cometer	v
+docena	n
+lanza	n
+lanzamiento	n
+falla	n
+técnicamente	adv
+medias	n
+físico	adj|physical|physisch, körperlich	n|physique, physicist|das Aussehen, der Physiker, Körperbau
+multitud	n
+potencial	adj|potential|potenziell	n|potential|das Potenzial
+rutina	n
+progreso	n
+fascinante	adj
+ensalada	n
+cómoda	n|dresser, commode|die Kommode	adj|comfortable, convenient, lazy|
+tubo	n
+letras	n
+interrumpir	v
+novela	n
+apostar	v
+septiembre	n
+vestidos	n
+festival	n
+gustar	v
+auxilio	n
+fracaso	n
+berlín	n
+cañón	n
+votar	v
+infantil	adj
+estacionamiento	n
+asesina	n|murderess|die Mörderin	adj|murderous, homicidal|
+grita	n
+ofrecer	v
+academia	n
+viuda	n|widow, dowager|	adj|widowed, dowager|
+reporte	n
+advertencia	n
+jugo	n
+pico	n
+rota	n
+amarillo	adj|yellow|gelb	n|yellow|das Gelb
+encargado	adj|responsible, requested, entrusted|	n|watchman, representative|Sachbearbeiter
+as	n
+drama	n
+confundido	adj
+inconsciente	adj
+asegurar	v
+estadounidense	adj|American|	n|American|der Amerikaner
+informado	adj
+resuelto	adj
+cueva	n
+patético	adj
+abril	n
+matemáticas	n
+eliminar	v
+causar	v
+función	n
+solar	n|ground, land, house|das Grundstück, das Herrenhaus	v|to pave, to sole|	adj|solar|
+dólar	n
+H	adv
+lectura	n
+camarero	n
+cabina	n
+deporte	n
+fuga	n
+ala	n
+champán	n
+formar	v
+obligado	adj
+Testamento	n
+testamento	n
+extremadamente	adv
+materia	n
+casco	n
+agenda	n
+rosas	n
+aceptado	adj
+bello	adj
+fabuloso	adj
+arruinado	adj
+enterado	adj
+junio	n
+realizar	v
+hechizo	adj|fake, artificial|	n|spell|
+respiración	n
+extremo	adj|extreme|krass, extrem	n|end, extreme|
+historial	n
+extraordinario	adj
+tigre	n
+fianza	n
+auténtico	adj
+romance	adj|Romance|	n|romance, novel|die Romanze
+miente	n
+indio	adj|Indian|indisch	n|Indian|der Indianer, der Inder
+increíblemente	adv
+seco	adj
+sagrado	adj
+monte	n
+escapado	adj|runaway|	n|runaway|
+debilidad	n
+corbata	n
+cuartel	n
+cazar	v
+convencer	v
+rollo	n
+pescar	v
+mezcla	n
+condicional	adj|conditional|bedingt	n|conditional|
+giro	n
+molestar	v
+gris	adj|gray, grey|grau	n|gray|
+colgar	v
+arreglo	n
+plazo	n
+convertir	v
+retiro	n
+gravedad	n
+importe	n
+lata	n
+símbolo	n
+reconocimiento	n
+típico	adj
+conducta	n
+participar	v
+lana	n
+vendedor	n
+estrés	n
+César	n
+césar	n
+soltera	n|bachelorette|	adj|single, unmarried|ledig, alleinstehend
+horario	adj|hour, time, hourly|stündlich	n|schedule, timetable|der Fahrplan, der Stundenplan
+identificar	v
+alfombra	n
+preciso	adj
+fan	n
+anciano	adj|elderly|	n|elder, senior|der Greis
+petróleo	n
+francesa	n||die Französin	adj|French|
+rango	n
+malvado	adj
+defender	v
+suba	n
+jaula	n
+comentarios	n
+dosis	n
+cartel	n
+cargar	v
+aproximadamente	adv
+postre	n
+escala	n
+pavo	n
+origen	n
+considerar	v
+fiel	adj
+embajador	n
+tatuaje	n
+población	n
+dormida	adj|asleep, sleeping, numb|	n|sleep|
+niveles	adj
+pandilla	n
+onda	n
+duque	n
+trono	n
+canto	n
+aumento	n
+esconder	v
+taller	n
+practicar	v
+armado	adj
+atender	v
+we	n
+juzgado	n
+bebido	adj
+gallina	n
+octubre	n
+besar	v
+lavar	v
+emocional	adj
+prometida	adj|engaged, promised|	n|fiancée|Verlobte
+molestia	n
+huella	n
+condena	n
+cafetería	n
+medidas	n
+instinto	n
+emocionado	adj
+juguete	n
+villa	n
+conocida	n
+centavo	adj|hundredth|	n|hundredth, cent|der Cent
+potencia	n
+unido	adj
+receta	n
+cocaína	n
+marihuana	n
+congreso	n
+capa	n
+mágico	adj
+período	n
+corredor	n|corridor, hall, pass|der Rennfahrer, der Flur, der Gang	adj|running|
+cortado	adj
+nieto	n
+fraude	n
+zapato	n
+sector	n
+furgoneta	n
+beneficio	n
+graduación	n
+alejado	adj
+junior	adj|junior|junior	n|junior|
+complejo	adj|complex|komplex	n|complex|
+patas	n
+columna	n
+bienes	n
+clásico	adj|classic, classical|zeitlos	n|classic|der Klassiker
+saque	n
+hígado	n
+muebles	n
+presa	n|dam, reservoir, prey|die Beute, der Fang, der Staudamm	adj|imprisoned|
+llenar	v
+go	n
+motel	n
+mentido	adj
+house	n
+alimentos	n
+presupuesto	adj|estimated|	n|budget, estimate|der Haushalt, das Budget, die Kasse
+ubicación	n
+etapa	n
+idioma	n
+fruta	n
+bendición	n
+luis	n
+compasión	n
+reconocer	v
+desarrollo	n
+vomitar	v
+cazador	adj|hunting|	n|hunter|der Jäger
+pesca	n
+arco	n
+abogada	n
+fama	n
+plano	adj|plane, flat, level|eben, plan, platt	n|plane, plan|die Ebene
+maíz	n
+remedio	n
+acostumbrado	adj
+green	n
+disfraz	n
+química	n|chemistry|die Chemie	adj|chemical|
+vela	n
+muelle	adj|soft|	n|spring, wharf, quay|der Kai, der Pier, Mole
+tiroteo	n
+dirigir	v
+enterrado	adj
+acento	n
+psiquiatra	n
+escoger	v
+deudas	n
+bla	n
+desayunar	v
+ingeniero	n
+cráneo	n
+desesperado	adj
+baby	n
+queja	n
+jugada	n|play, move, turn|der Schachzug, der Spielzug	adj|experienced|
+documento	n
+descripción	n
+tercero	adj|third|	n|mediator, third|Dritter
+estructura	n
+bomberos	n
+horno	n
+préstamo	n
+autopsia	n
+penny	n
+propietario	adj|proprietary, owning|	n|proprietor, owner|Besitzer, der Eigentümer, der Inhaber
+profesión	n
+británico	adj|British|britisch	n||der Brite
+agosto	n
+marchar	v
+crecido	adj
+representante	n
+vodka	n
+re	n
+infeliz	adj
+generoso	adj
+brindis	n
+directa	adj
+actualmente	adv
+rifle	n
+casino	n
+logro	n
+celos	n
+estable	adj
+escuadrón	n
+ciudadano	adj|city, citizen|	n|citizen|der Bürger, der Staatsbürger
+sospecha	n
+violento	adj
+engañado	n
+relacionado	adj
+chaval	n
+macho	adj|male|	n|male|das Männchen, Rüde
+constantemente	adv
+directora	n
+borracha	n|drunk|	adj|drunk, inebriated|
+alivio	n
+trauma	n
+exposición	n
+negociar	v
+región	n
+lógica	n|logic|die Logik	adj|logical|
+jefes	n
+traducido	adj
+narices	adv
+deberes	n
+grito	n
+engaño	n
+acusación	n
+cirujano	n
+retraso	n
+asesinar	v
+solicitud	n
+mona	n
+prioridad	n
+rumor	n
+dibujo	n
+almirante	n
+gastar	v
+conjunto	adj|joint|gemeinsam	n|outfit, set, squad|die Menge, die Einheit
+informar	v
+maya	adj|Mayan|	n|Maya|Maya, das Gänseblümchen
+apagar	v
+noviembre	n
+invisible	adj
+economía	n
+combinación	n
+conectado	adj
+asumir	v
+rusa	n|Russian|die Russin	adj|Russian|
+habitual	adj|habitual|üblich	n|beans|
+posesión	n
+ministerio	n
+saludable	adj
+firmado	adj
+oreja	n
+liberar	v
+toro	n
+pintar	v
+eternidad	n
+similar	adj
+sobrina	n
+tortura	n
+máxima	n|maxim|die Maxime	adj|maximum, greatest|
+franco	n|franc|der Franke	adj|frank, candid|aufrichtig
+nene	n
+ratón	n
+eléctrica	adj
+productor	adj|producing|	n|producer|Erzeuger
+demuestra	n
+reciente	adj|recent|frisch	n|yeast|
+enfrentar	v
+apariencia	n
+radiación	n
+quemado	adj
+juzgar	v
+quemar	v
+marzo	n
+cuarta	n|fourth, quarter|	adj|fourth|
+gatillo	n
+azar	n
+soledad	n
+vera	n
+método	n
+alfa	n
+alguacil	n
+jugado	adj
+excepción	n
+dignidad	n
+pasear	v
+autorización	n
+concepto	n
+enseñado	adj
+pato	n
+padrino	n
+generalmente	adv
+bebo	n
+contratar	v
+administración	n
+inusual	adj
+feria	n
+mancha	n
+leal	adj
+transmisión	n
+asociación	n
+parto	n
+pegado	adj
+mafia	n
+poesía	n
+intercambio	n
+constante	adj|constant|stetig, ständig, beständig	n|constant|die Konstante
+selva	n
+gane	n
+presentimiento	n
+raíces	n
+perspectiva	n
+escolar	adj|school, scholar|	n|student, schoolboy, schoolgirl|	v|to squeeze|
+digno	adj
+shock	n
+quinto	adj|fifth|	n|fifth|
+campana	n
+juramento	n
+ilusión	n
+vencer	v
+rezar	v
+hoyo	n
+tristeza	n
+Dolores	n
+doloroso	adj
+medicamentos	n
+protocolo	n
+otoño	n
+estatal	adj
+candidato	n
+vencido	adj
+autor	n
+polla	n
+huelga	n
+rabia	n
+jovencita	n
+callado	adj
+encender	v
+grosero	adj
+rancho	n
+conflicto	n
+conspiración	n
+comando	n
+gota	n
+colonia	n
+medalla	n
+contactar	v
+cabra	n
+creído	adj
+dieta	n
+correctamente	adv
+suelto	adj|loose, free|locker, los	n||das Kleingeld
+japonés	adj|Japanese|japanisch	n|Japanese|Japanisch, der Japaner
+elementos	n
+diciembre	n
+permanente	adj|permanent|stetig, ständig, permanent	n|permanent, perm|
+comercio	n
+amada	n
+jodidamente	adv
+grasa	n
+infección	n
+satisfecho	adj
+presidenta	n
+envío	n
+desfile	n
+suma	n|sum, addition|die Summe, der Betrag	adj|highest, greatest|
+conclusión	n
+atrapada	adj|caught, captured, trapped|	n|catch|
+cajón	n
+ejecución	n
+misterioso	adj
+sándwich	n
+fortaleza	n
+furioso	adj
+hamburguesa	n
+salario	n
+plena	n|plain|	adj|full|
+cuero	n
+quema	n
+temor	n
+comedor	n
+aclarar	v
+ji	n
+valioso	adj
+aguja	n
+objetivos	n
+desaparición	n
+sello	n
+tiburón	n
+nube	n
+formación	n
+decepcionado	adj
+autopista	n
+evidente	adj
+global	adj
+esclavo	n
+confirmar	v
+pendiente	adj|pending, hanging, outstanding|	n|pendant, earring, slope|der Ohrring, der Anhänger, der Anstieg
+toalla	n
+construido	adj
+creación	n
+novios	n
+be	n
+gusano	n
+atmósfera	n
+reunir	v
+espiritual	adj|spiritual|spirituell	n|spiritual|
+pensión	n
+marica	n
+república	n
+sabio	adj|wise, learned|weise	n|sage|der Weise, der Gelehrte
+embajada	n
+poema	n
+tenis	n
+civilización	n
+patada	n
+pluma	n
+fallo	n
+iris	n
+rodilla	n
+tirador	n
+aparato	n
+modales	n
+horror	n
+pavos	n
+estatua	n
+mandado	n
+siesta	n
+ausencia	n
+cuentos	n
+maletín	n
+perfume	n
+grabar	v
+duelo	n
+organizar	v
+pervertido	adj
+radar	n
+seriamente	adv
+capullo	n
+hall	n
+micrófono	n
+margen	n
+gesto	n
+embarazo	n
+consuelo	n
+sabiduría	n
+mágica	n|magic|	adj|magic, magical, wonderful|
+terriblemente	adv
+susto	n
+vidrio	n
+término	n
+desorden	n
+alimentar	v
+boleto	n
+lavado	n
+confusión	n
+ave	n
+temer	v
+facultad	n
+mochila	n
+satélite	n
+independiente	adj
+enero	n
+diosa	n
+barón	n
+nocturno	adj
+timbre	n
+establecer	v
+araña	n
+correos	n
+martillo	n
+eterna	adj
+comentario	n
+inicio	n
+impresionado	adj
+estelar	adj
+álbum	n
+Jueces	n
+ola	n
+retrato	n
+justa	n|tournament, joust, jousting|	adj|just|
+repugnante	adj
+mentirosa	n
+confesar	v
+repetir	v
+respiro	n
+ganancias	n
+comedia	n
+chip	n
+inversión	n
+gemelos	n
+seda	n
+malentendido	n
+diamante	n
+cojo	adj
+avergonzado	adj
+agarrar	v
+cobrar	v
+dificultades	n
+lápiz	n
+tara	n
+avenida	n
+seca	n
+bruno	adj
+oculto	adj
+salva	n|salvo, volley|die Salve	adj|safe|
+ataúd	n
+cancelar	v
+emergencias	n
+encendido	adj|on, burning|	n|ignition|
+coro	n
+urgencias	n
+manual	adj|manual|	n|manual|das Handbuch, die Anleitung
+privacidad	n
+recuperación	n
+cuartos	n
+semejante	adj
+sobra	n
+oler	v
+presentado	adj
+basado	adj
+paro	n
+nido	n
+plataforma	n
+afortunadamente	adv
+objeción	n
+clan	n
+chance	n
+vital	adj
+pañuelo	n
+preso	adj|imprisoned|	n|prisoner|der Häftling, der Sträfling, der Gefangene
+durar	v
+saludar	v
+Halloween	n
+niebla	n
+psicópata	n
+invitar	v
+cal	n
+colgado	adj
+goma	n
+talla	n
+oración	n
+cómplice	adj|complicit, knowing|	n|accomplice|der Komplize, der Mittäter
+cercana	adj
+licor	n
+ídolo	n
+sindicato	n
+fallado	adj
+globo	n
+audición	n
+vigilar	v
+almohada	n
+rehabilitación	n
+galaxia	n
+curar	v
+elefante	n
+guardián	n
+tejido	n
+vagina	n
+levantado	adj
+tabla	n
+escudo	n
+bañera	n
+pop	n|pop|der Pop	adj|pop|
+interrogatorio	n
+brasil	n
+asistencia	n
+novato	adj|newbie|	n|rookie, beginner, newbie|der Neuling, der Grünschnabel
+avisar	v
+hemorragia	n
+perrito	n
+fenómeno	n
+coca	n
+lotería	n
+certificado	adj|certified|	n|certificate|Zertifikat, die Urkunde, Bescheinigung
+bigote	n
+bondad	n
+aterrizar	v
+avance	n
+tumor	n
+camarera	n
+herencia	n
+vaquero	adj|cowboy|	n|cowboy, jeans|der Cowboy
+patria	n
+apagado	adj
+rastrear	v
+campeonato	n
+técnico	adj|technical|technisch	n|technician|der Fachmann, der Techniker
+injusto	adj
+activo	adj|active|aktiv, tätig, rege	n|asset|
+galería	n
+enseña	n
+editor	n
+liberación	n
+quinta	adj|fifth|	n|villa|
+levante	n
+pesa	n
+lance	n
+resistir	v
+arriesgado	adj
+agallas	n
+volumen	n
+bailarina	n|dancer|die Ballerina	adj|dancing|
+edición	n
+debate	n
+poeta	n
+doña	n
+manta	n
+competir	v
+dentista	n
+menú	n
+necesariamente	adv
+descubrimiento	n
+organizado	adj
+apetito	n
+visual	adj
+acostado	adj
+ángulo	n
+inferior	adj
+incapaz	adj
+volante	adj|flying, loose|	n|flyer, ruffle, circular|das Steuer, der Flyer, das Lenkrad
+sierra	n
+abuso	n
+celebración	n
+diente	n
+humilde	adj
+gene	n
+disposición	n
+lámpara	n
+determinar	v
+condesa	n
+ópera	n
+medicinas	n
+mansión	n
+equilibrio	n
+culpar	v
+certeza	n
+observar	v
+supervivencia	n
+nacer	v
+p	n
+can	n
+aterrizaje	n
+girar	v
+danza	n
+hambriento	adj|hungry|	n|hungry|
+mates	n
+ordenado	adj
+confuso	adj
+moderno	adj
+tabaco	n
+registrado	adj
+balón	n
+top	n|top|das Top	adj|top|
+lentes	n
+consejero	n
+guerras	n
+vergonzoso	adj
+mensajero	n
+test	n
+cortesía	n
+campus	n
+bingo	n
+impulso	n
+contratado	n
+chan	n
+signo	n
+ajedrez	n
+crítica	n|criticism|die Kritik	adj|critical, judgmental|
+ciega	n|blind|	adj|blind|blind
+cordero	n
+democracia	n
+papeleo	n
+cubo	n
+judicial	adj
+masaje	n
+beca	n
+miseria	n
+contenido	n
+ritual	adj|ritual|	n|ritual, rite|
+orina	n
+ofender	v
+hilo	n
+subido	adj
+enfermería	n
+matrícula	n
+raya	n
+mascota	n
+ascenso	n
+delicado	adj
+atado	adj|tied, confused, timid|	n|bundle|
+telegrama	n
+soñar	v
+interna	adj
+avanzar	v
+mercancía	n
+localizar	v
+choque	n
+Águila	n
+águila	n
+troy	adj
+líquido	adj|liquid|flüssig	n|liquid|die Flüssigkeit
+carbón	n
+secuestrado	adj
+cocinero	n
+medicación	n
+ácido	adj|acidic, sharp, tart|sauer	n|acid|die Säure
+agresión	n
+consulta	n
+barro	n
+jazz	n
+cretino	adj|stupid|	n|jerk, idiot|
+multa	n
+trabajador	adj|hard-working|fleißig	n|worker|Arbeiter, der Mitarbeiter, der Handwerker
+quirófano	n
+aéreo	adj
+misa	n
+riqueza	n
+separado	adj
+criada	n
+ida	adj|absent-minded, nuts, cuckoo|	n|going, march|
+observación	n
+asistir	v
+voluntario	adj|voluntary|freiwillig, ehrenamtlich	n|volunteer|
+puñado	n
+profundidad	n
+ligero	adj
+pega	n
+añadir	v
+depresión	n
+afueras	n
+confirmado	adj
+sordo	adj|deaf, dull|taub	n||die Person
+vano	adj|vain|eitel	n|span|
+brigada	n
+perdonar	v
+pila	n
+bahía	n
+lesbiana	n
+ayuntamiento	n
+acceder	v
+comprometido	adj|committed, engaged|	n|fiancé, betrothed|
+sentar	v
+ansioso	adj
+interno	adj|internal|innerlich	n|patient, prisoner|
+pacífico	adj
+obligación	n
+comunista	adj|communist, Communist|	n|communist, Communist|der Kommunist, Kommunistin
+espectacular	adj
+filosofía	n
+simpático	adj
+contraseña	n
+pillado	adj
+supuestamente	adv
+veredicto	n
+jabón	n
+concentración	n
+factura	n
+cargado	adj
+submarino	adj|submarine, undersea|	n|submarine|
+afecto	adj|affected, prone|anhänglich	n|affection, fondness|die Zuneigung
+sonreír	v
+desconocida	n|unknown, alien|die Fremde	adj|unknown, undisclosed, unbeknownst|
+cristiano	adj|Christian|christlich	n|Christian|der Christ, der Bruder
+víctor	n
+invasión	n
+maricón	n
+botones	n
+criado	n
+solucionar	v
+Oriente	n
+oriente	n
+especialista	n|specialist|der Fachmann, der Spezialist	adj|specialist|
+tapa	n
+votación	n
+heredero	n
+atravesar	v
+arrogante	adj
+excitante	adj
+entrenar	v
+liberado	adj
+brillo	n
+romántica	n
+retirado	adj
+anciana	n
+astuto	adj
+hueco	adj|hollow, empty|hohl	n|hole, gap|das Loch
+pariente	n
+coja	adj
+complicada	adj
+acercarse	adv
+oficio	n
+tejado	n
+dorado	adj|golden|gold, golden	n||das Paradies
+marinero	adj|sailor, seaman|	n|sailor, seaman|der Matrose, der Seemann, der Seefahrer
+torneo	n
+kit	n
+hacha	n
+despedir	v
+destrozado	adj
+burro	n
+etiqueta	n
+referencia	n
+polo	n
+maldad	n
+costo	n
+recorrido	n
+retrasado	adj|retarded, delayed|	n|moron, retard|
+núcleo	n
+controlado	adj
+grabado	adj|recorded, engraved|	n|engraving|Gravur, der Stich
+cadenas	n
+reducir	v
+bajos	n
+honorable	adj
+bodega	n
+traficante	adj|dealing|	n|trafficker, dealer|
+renta	n
+toco	n
+tímido	adj
+conveniente	adj
+identificado	adj
+inocencia	n
+estadio	n
+elemento	n
+marrón	adj|brown|braun	n|brown|
+individuo	adj|individual|	n|individual|das Individuum, der Einzelne
+adicto	adj|addicted|süchtig	n|addict, junkie|Süchtiger
+terapeuta	n
+derrota	n
+orilla	n
+chimenea	n
+febrero	n
+inglesa	n||Engländerin	adj|English|
+confidencial	adj
+suite	n
+reparar	v
+rehén	n
+cicatriz	n
+borrar	v
+fundación	n
+iniciar	v
+reservado	adj
+justamente	adv
+adelantado	adj|advanced, early|	n|commander|
+argumento	n
+flash	n
+enseño	n
+cruzado	adj|crossed|	n|crusader|der Kreuzritter, der Kreuzer
+tradicional	adj
+cobertura	n
+pillo	adj|clever|	n|sneak, sneaker, scoundrel|der Schurke, der Racker, der Gauner
+Escritura	n
+escritura	n
+billetera	n
+vapor	n
+cosecha	n
+cuñado	n
+tranquilidad	n
+gatito	n
+periodo	n
+furia	n
+tortuga	n
+ficción	n
+pis	n
+andas	n
+granero	n
+lógico	adj
+disciplina	n
+Salvador	n
+salvador	n
+privilegio	n
+secuencia	n
+aprovechar	v
+falda	n
+circuito	n
+aprobación	n
+novedad	n
+impedir	v
+ego	n
+protegido	adj
+pirata	n|pirate|der Pirat	adj|pirate, pirated|
+mantenido	adj
+inspiración	n
+aterrador	adj
+norma	n
+mecánico	adj|mechanical|mechanisch	n|mechanic|der Mechaniker
+reconocido	adj
+gripe	n
+existir	v
+bus	n
+precios	n
+inevitable	adj
+cuba	n
+lastimado	adj
+espantoso	adj
+postal	adj|postal|	n|postcard|die Postkarte
+claridad	n
+demostrado	adj
+bicho	n
+chofer	n
+físicamente	adv
+occidental	adj
+ejecutivo	adj|executive|	n|executive|
+escondite	n
+aumentar	v
+entregado	adj
+torpe	adj|awkward, clumsy|ungeschickt	n|dumbass|
+enano	adj|dwarf, pygmy|	n|dwarf, midget|der Zwerg
+delgado	adj
+denuncia	n
+apoyar	v
+obsesionado	adj
+retirar	v
+detención	n
+perímetro	n
+bloqueo	n
+intenso	adj
+principalmente	adv
+portátil	adj|portable|	n|laptop, notebook|
+vagabundo	adj|roaming, stray|	n|vagabond, vagrant|der Penner, der Vagabund, der Landstreicher
+investigador	adj|investigating, researching|	n|researcher, investigator|Forscher
+suministros	n
+conversar	v
+hockey	n
+vicepresidente	n
+transferencia	n
+garantía	n
+torta	n
+tremendo	adj
+barata	n|cockroach|	adj|cheap, inexpensive|
+pegar	v
+comprobado	adj
+dulzura	n
+lastimar	v
+pasaje	n
+negar	v
+vulnerable	adj
+quite	n
+portal	n|portal, porch|das Portal	adj|portal|
+linterna	n
+alemana	adj
+zorro	n|fox|der Fuchs	adj|clever, crafty, sly|
+vestuario	n
+criar	v
+colocar	v
+pendejo	n|twerp, dick, git|der Trottel	adj|stupid|
+ordenar	v
+alimento	n
+amiguito	n
+gorra	n
+revisión	n
+dong	n
+vehículos	n
+evidentemente	adv
+senado	n
+caramelos	n
+salvación	n
+cobra	n
+baloncesto	n
+pacto	n
+vientre	n
+Yang	n
+callar	v
+rubio	adj|blond|blond	n|blond|
+tomate	n
+césped	n
+inicial	adj|initial|	n|initial|
+aplauso	n
+ingresos	n
+declarar	v
+canalla	n
+respetar	v
+filmar	v
+rana	n
+mosca	n
+vecina	n
+ansiedad	n
+puño	n
+rama	n
+retirada	n|withdrawal|der Abzug, Rückzug	adj|removed, retired, withdrawn|
+curva	n
+ofrecido	adj
+romano	adj|Roman|	n|Roman|der Römer
+portero	n
+bobo	adj|silly, stupid|dumm, blöd, albern	n|fool|der Dummkopf, der Schnuller, Blödian
+algodón	n
+sexto	adj|sixth|	n|sixth|
+crítico	adj|critical, judgmental|kritisch	n|critic|der Kritiker
+eterno	adj
+entusiasmo	n
+instalaciones	n
+manejo	n
+saludo	n
+castigado	adj
+cohete	n
+extrañar	v
+nazi	n|Nazi|der Nazi	adj|Nazi|
+sostén	n
+fórmula	n
+limón	n
+jamón	n
+boom	n
+esencia	n
+instrumento	n
+renuncia	n
+fusión	n
+suicida	adj|suicidal|	n|suicide|der Selbstmörder
+rebelde	adj|rebellious, stubborn, rebel|	n|rebel|der Rebell
+vago	adj|lazy, vague|vage, undeutlich	n|bum, slacker, wanderer|Faultier
+camaradas	n
+revelar	v
+sugerencia	n
+caca	n
+legalmente	adv
+won	n
+promedio	n
+tela	n
+ardiendo	adj
+alturas	n
+preferido	adj|preferred, favorite, popular|	n|favorite|
+arrestar	v
+especialidad	n
+griego	adj|Greek|	n|Greek|der Grieche, Griechisch
+conservar	v
+crucero	n
+esencial	adj
+pendientes	n
+cerradura	n
+récord	n
+atascado	adj
+distracción	n
+supermercado	n
+caramelo	n
+manada	n
+bienestar	n
+galleta	n
+encantar	v
+fiscalía	n
+reunido	adj
+lola	n
+expresar	v
+tierno	adj
+ginebra	n
+agotado	adj
+científica	n
+herir	v
+competición	n
+brutal	adj
+guardaespaldas	n
+inyección	n
+flecha	n
+armadura	n
+cortinas	n
+cruce	n
+músico	adj|musical|	n|musician|der Musiker
+escoria	n
+coco	n
+marta	n
+nevera	n
+usualmente	adv
+cigarro	n
+honrado	adj
+farmacia	n
+obispo	n
+agradecer	v
+maletero	n
+lamentablemente	adv
+específico	adj
+salchicha	n
+previsto	adj
+electrónico	adj
+delincuente	adj|delinquent, criminal|	n|delinquent, felon, criminal|
+fotógrafo	n
+crecimiento	n
+fracasado	adj|failed|	n|loser, failure|der Versager
+serena	n
+mantenimiento	n
+ardiente	adj
+protector	adj|protective|	n|protector|
+portada	n
+expulsado	adj
+comprendido	adv
+bandeja	n
+envidia	n
+marcado	adj
+ballet	n
+literatura	n
+bajado	adj
+década	n
+órbita	n
+eventualmente	adv
+flujo	n
+jungla	n
+destinado	adj
+triple	adj|triple|	n|triple|
+pantano	n
+misericordia	n
+cometa	n
+particularmente	adv
+morgue	n
+set	n
+drogado	adj
+granjero	n
+femenino	adj|feminine|weiblich, feminin	n|feminine|
+dueña	n
+niñita	n
+basada	n|cradle|	adj|based|
+operar	v
+pausa	n
+asilo	n
+grey	n
+invitada	n
+bárbara	n
+queriendo	adv
+sentimental	adj
+alienígena	adj|alien, extraterrestrial|	n|alien|das Alien, der Außerirdische
+gentil	adj|kind, gentile, nice|artig	n|gentile|
+tardar	v
+cuna	n
+cuidadosamente	adv
+diagnóstico	adj|diagnostic|	n|diagnosis|die Diagnose
+enlace	n
+completar	v
+síndrome	n
+normalidad	n
+legado	n
+testificar	v
+ingeniería	n
+rincón	n
+milord	n
+chaleco	n
+subasta	n
+talvez	adv
+corrección	n
+soltar	v
+marcar	v
+educado	adj
+guardado	n
+tobillo	n
+categoría	n
+dimensión	n
+domingos	adv
+bloque	n
+producir	v
+aplausos	n
+vaqueros	n
+ciclo	n
+enterrar	v
+charlar	v
+bata	n
+aparecido	adj|appeared|	n|ghost, revenant|
+descuento	n
+cardíaco	adj
+recto	adj|straight, upright, right|gerade	n|rectum|die Gerade
+unir	v
+infarto	n
+escrita	n|skate|	adj|written|
+refrigerador	adj|cooling, refrigerated|	n|refrigerator|
+SIDA	n
+magnífica	adj
+sobrio	adj
+obsesión	n
+calendario	n
+deprimido	adj
+rudo	adj
+cuidadoso	adj
+supervisor	n
+fijo	adj
+servidor	n
+estimado	adj
+bendito	adj|blessed|gebenedeit	n|nincompoop|
+altar	n
+luchador	adj|fighting, feisty|	n|fighter, wrestler|Kämpfer, der Ringer
+alboroto	n
+formal	adj
+hermandad	n
+arriesgar	v
+vestíbulo	n
+racista	adj|racist|	n|racist|
+cuadra	n
+significar	v
+láser	n
+tribal	adj
+dedicado	adj
+divino	adj
+pobreza	n
+ebrio	adj
+ambición	n
+visitantes	n
+rival	adj|rival, adverse|	n|rival|der Gegner, der Rivale
+comisionado	n
+out	n
+captura	n
+persecución	n
+específicamente	adv
+agradecimiento	n
+bici	n
+frágil	adj
+mejora	adj|better|	n|improvement, betterment, upgrade|die Besserung, die Verbesserung
+tinta	n
+nieta	n
+inventado	adj
+ruptura	n
+cepillo	n
+velada	n
+propina	n
+caravana	n
+atracción	n
+reportero	n
+explorar	v
+perfección	n
+consentimiento	n
+chad	n
+gil	adj|innocent, dumb, naive|	n|person, asshole, dude|
+postura	n
+concreto	adj
+gastado	adj
+apertura	n
+hurra	n
+ahorrar	v
+autorizado	adj
+regular	v|to regulate, to control|regeln	adj|regular|regelmäßig
+homosexual	adj|homosexual|schwul	n|homosexual|
+mutuamente	adv
+film	n
+bate	n
+lunar	adj|lunar|	n|birthmark, mole|das Muttermal
+delta	n
+vestir	v
+evaluación	n
+reservas	n
+capturar	v
+marino	adj|marine|marin	n|sailor, seaman|
+lejano	adj
+altamente	adv
+vulgar	adj
+estafa	n
+describir	v
+escopeta	n
+orquesta	n
+cool	adj
+like	n
+hábito	n
+integridad	n
+orinar	v
+rodar	v
+cardenal	n
+sospecho	n
+entretenimiento	n
+escriba	n
+hembra	n
+primaria	n|primary|	adj|first, primary, main|
+convención	n
+ignorar	v
+picante	adj
+árabe	adj|Arabic|arabisch	n|Arab, Arabic|Arabisch, der Araber
+contrabando	n
+boxeo	n
+pintor	n
+delantera	n|lead|der Sturm	adj|front, forward|
+yoga	n
+disfrute	n
+fallar	v
+raíz	n
+marea	n
+buzón	n
+eliminado	adj
+rechazado	adj
+comparado	adj
+lesiones	n
+desear	v
+estallar	v
+atraer	v
+mear	v
+anunciar	v
+eléctrico	adj
+judía	n|bean|die Bohne, die Jüdin	adj|Jewish|
+acoso	n
+remoto	adj
+conectar	v
+enojar	v
+cuelga	n
+cuernos	adv
+gallo	n
+mojado	adj
+entrenado	adj
+vínculo	n
+básico	adj
+municiones	n
+evolución	n
+convincente	adj
+pelotón	n
+comprometida	adj|committed, engaged|	n|fiancée|
+irlandés	adj|Irish|irisch	n|Irish, Irishman|der Ire, Irisch
+sudor	n
+desesperación	n
+hada	n
+mito	n
+rencor	n
+trágico	adj
+brandy	n
+desgraciadamente	adv
+practicando	n
+generador	adj|generating|	n|generator|
+amelia	n
+riñón	n
+navaja	n|razor|das Rasiermesser, das Taschenmesser	adj|Navajo|
+muñeco	n
+protesta	n
+ruina	n
+gratitud	n
+plaga	n
+sobredosis	n
+revólver	n
+independencia	n
+exceso	n
+santuario	n
+estrado	n
+sirena	n
+frito	adj|fried|frittiert	n|fry|
+barrera	n
+estándar	adj|standard|	n|standard|der Standard, das Maß
+perseguir	v
+cuan	adv
+supremo	adj
+lavandería	n
+farsa	n
+automático	adj
+terminal	adj|final, last, terminal|	n|terminal|der Terminal, die Endstation
+adulta	n
+ocupar	v
+tijeras	n
+calibre	n
+dominio	n
+demostración	n
+rompecabezas	n
+separación	n
+sostener	v
+esperma	n
+alias	adv|alias|alias	n|alias|
+atento	adj
+inesperado	adj
+indicado	adj
+movido	adj
+carnicero	n
+triunfo	n
+ballena	n
+corrupción	n
+extraterrestre	adj|extraterrestrial|außerirdisch	n|extraterrestrial|der Außerirdische
+terremoto	n
+aparcamiento	n
+resumen	n
+chiflado	adj|crazy, nuts, nutty|meschugge	n|crackpot, nut, kook|
+ahorros	n
+demente	adj
+automóvil	n|automobile|das Auto, das Automobil	adj|automobile|
+doler	v
+contenedor	adj|containing|	n|container, skip, dumpster|der Container, der Behälter
+barril	n
+adopción	n
+satisfacción	n
+huésped	n
+inmortal	adj|immortal|unsterblich	n|immortal|Unsterblicher
+varón	n
+cooperación	n
+patear	v
+combatir	v
+accidentalmente	adv
+insoportable	adj
+tour	n
+iniciativa	n
+regimiento	n
+orfanato	n
+anual	adj
+declarado	adj
+encubierto	adj
+aborto	n
+sospechosa	n
+diseñado	adj
+facil	n
+venda	n
+cacería	n
+selección	n
+honestidad	n
+culto	adj|cultured, learned, educated|gebildet, gehoben	n|worship|der Kult, der Gottesdienst
+amabilidad	n
+notar	v
+inestable	adj
+manga	n
+lava	n
+congelado	adj
+ruinas	n
+madrugada	n
+suponer	v
+champagne	n
+derrotar	v
+cavar	v
+sólido	adj|solid|fest	n|solid|
+mariposa	n
+provocar	v
+provisiones	n
+ferrocarril	n
+asustar	v
+trofeo	n
+espeluznante	adj
+prácticas	n
+cachorro	n
+fractura	n
+guante	n
+confiado	adj
+acordado	adj
+apuro	n
+tomada	n|taking|	adj|drunk|
+incluido	adj
+opuesto	adj
+pito	n
+balcón	n
+camilla	n
+paloma	n
+ático	n|penthouse, attic, loft|der Dachboden	adj|Attic|
+homicida	adj|murderous, homicidal|	n|murderer|der Mörder, die Mörderin
+dañado	adj
+sinvergüenza	adj|shameless, brazen|	n|scoundrel|der Lump
+trozos	n
+granada	n
+baúl	n
+inventar	v
+llover	v
+sirviente	n
+rechazar	v
+instalación	n
+verificar	v
+abuelos	n
+bruto	adj|uncouth, clumsy, stupid|	n|brute|das Scheusal
+separar	v
+crío	n
+publicar	v
+afectado	adj
+prestar	v
+acondicionado	adj
+verduras	n
+digital	adj
+imperial	adj
+emboscada	n
+recta	n|straight|die Gerade, die Strecke	adj|straight, honest|
+soga	n
+mudo	adj|mute, speechless, dumb|stumm	n|mute|
+apodo	n
+intelectual	adj
+paisaje	n
+excepcional	adj
+pub	n
+lesión	n
+empujar	v
+fuma	n
+entorno	n
+bastón	n
+armar	v
+preparación	n
+participación	n
+verga	n|yard, rod, pole|	adv|nothing, anything|
+estudiado	adj
+cha	n
+escondida	adj
+pleno	n|strike|	adj|full|voll
+lamentable	adj
+promoción	n
+televisor	n
+masacre	n
+jet	n
+desperdicio	n
+margarita	n
+peluca	n
+inspección	n
+cosquillas	n
+factor	n
+trece	n
+violín	n
+navegar	v
+picnic	n
+examinar	v
+chantaje	n
+alquilar	v
+negativa	n|refusal|die Abfuhr	adj|negative|
+futura	adj|future|	n|inheritance|
+melodía	n
+entierro	n
+fijado	adj
+urgencia	n
+milla	n
+plomo	n
+únicamente	adv
+bufete	n
+localización	n
+envuelto	adj
+dinamita	n
+constitución	n
+cuñada	n
+arturo	n
+tronco	n
+aplicación	n
+todopoderoso	adj
+monja	n
+campesinos	n
+herramienta	n
+zoológico	n
+Creador	n
+creador	n
+monje	n
+parlamento	n
+clavo	n
+alumno	n
+informante	n
+down	adj
+artificial	adj
+terrorismo	n
+arrancar	v
+masculino	adj
+crack	n
+soporte	n
+pólvora	n
+documental	n
+lazo	n
+gol	n
+dificultad	n
+institución	n
+intimidad	n
+rescatar	v
+avanzada	n|outpost|	adj|advanced|
+incorrecto	adj
+invertir	v
+costar	v
+morfina	n
+banquete	n
+enfoque	n
+joya	n
+gancho	n
+deseado	adj
+intervención	n
+conquistar	v
+valía	n
+colorado	adj
+post	n
+capilla	n
+espléndido	adj
+reflejo	n
+suavemente	adv
+avanzado	adj
+contador	n
+sexualmente	adv
+carruaje	n
+lote	n
+champaña	n
+registrar	v
+agresivo	adj
+mariscal	n
+zumo	n
+velo	n
+virtud	n
+soda	n
+matón	n
+continente	n
+congresista	n
+financiero	adj
+colocado	adj
+eco	n
+oriental	adj|eastern|östlich	n||Asiatin
+quito	adj
+karma	n
+probabilidad	n
+fraternidad	n
+dirigido	adj
+expedición	n
+explicaciones	n
+industrial	adj
+napoleón	n
+dudar	v
+cómico	adj|funny, comical, comedic|komisch	n|comedian|der Komiker
+chicle	n
+tocino	n
+respetable	adj
+federación	n
+descarga	n
+leña	n
+bond	adj
+religiosa	n
+analizar	v
+conocimientos	n
+estreno	n
+peste	n
+software	n
+pasajero	adj|passing, transient|vorübergehend	n|passenger|der Passagier, der Fahrgast, der Insasse
+experimentar	v
+paja	n
+caballería	n
+cortina	n
+puñetazo	n
+odiar	v
+hostia	n
+psicología	n
+calzoncillos	n
+definición	n
+difunto	adj
+fugitivo	adj
+violenta	adj
+asegurado	adj
+artillería	n
+panel	n
+desarrollar	v
+asesor	n
+séptimo	adj|seventh|	n|seventh|
+bando	n
+resfriado	n
+tablero	n
+sesos	n
+ética	n|ethics, ethic|die Ethik	adj|ethical|
+munición	n
+táctica	n|tactic, tactics|die Taktik	adj|tactical|
+millonario	adj|millionaire|	n|millionaire|
+fumo	n
+establecido	adj
+estupideces	n
+cruza	n
+provecho	n
+perras	n
+botín	n
+rechazo	n
+donante	adj|donating|	n|donor|der Spender
+avisado	adj
+exhibición	n
+candidatos	n
+genética	n|genetics|die Genetik	adj|genetic|
+Venecia	n
+paranoico	adj|paranoid|	n|paranoid|
+silencioso	adj
+insignificante	adj
+consecuencia	n
+doncella	n
+conserje	n
+letal	adj
+escolta	n
+laurel	n
+valla	n
+mayordomo	n
+deportivo	adj
+arquitecto	n
+establo	n
+religioso	adj
+suministro	n
+aislamiento	n
+cargamento	n
+alrededores	n
+corporal	adj|corporal, body|körperlich	n|corporal|
+realista	adj|realistic|realistisch, sachlich	n|realist|
+italiana	n
+embarazoso	adj
+incumbencia	n
+monta	n
+admirador	adj|admiring|	n|admirer|der Verehrer
+montado	adj
+prudente	adj
+fenomenal	adj
+barbacoa	n
+célula	n
+decepción	n
+representación	n
+carbono	n
+semestre	n
+hacienda	n
+género	n
+refresco	n
+interruptor	adj|interrupting|	n|switch|der Schalter
+halcón	n
+codo	n
+valentía	n
+pipa	n
+sustancia	n
+posterior	adj
+brisa	n
+reparto	n
+taberna	n
+Aleluya	n
+aleluya	n
+comunicado	n
+seguimiento	n
+discreción	n
+pulgar	n
+comprensión	n
+retroceder	v
+frasco	n
+tequila	n
+planear	v
+convento	n
+insulto	n
+coña	adj|stingy|	n|joke, joking, kidding|
+vigilante	adj|alert, watchful|	n|guard|
+metida	n
+cálido	adj
+gabinete	n
+excursión	n
+filete	n
+mecanismo	n
+invento	n
+dorada	adj
+exitoso	adj
+alterado	adj
+pulmón	n
+mostrador	n
+precisión	n
+manicomio	n
+freno	n
+hondo	adj|deep|tief, tiefsinnig	adv|deeply|zutiefst
+basurero	n
+mini	adj
+infiel	adj|unfaithful|untreu	n|infidel|Ungläubige
+comprador	adj|buying|	n|buyer|Käufer, der Abnehmer
+domicilio	n
+obedecer	v
+juntar	v
+bóveda	n
+gimnasia	n
+conclusiones	n
+confirmación	n
+residente	adj|living, residing, resident|	n|resident|der Anwohner
+dibujar	v
+emocionalmente	adv
+violar	v
+cangrejo	n
+burbuja	n
+ignorante	adj|ignorant|ahnungslos, ignorant	n|ignoramus|der Ignorant
+comparación	n
+ligeramente	adv
+ejecutar	v
+parcial	adj|partial|befangen	n|set, midterm|
+empacar	v
+católica	n
+mocoso	adj
+semilla	n
+ring	n
+chatarra	n
+Pascua	n
+pascua	n
+dicha	adj|mentioned, said, aforementioned|	n|bliss, luck|
+hostil	adj
+calvo	adj
+cintura	n
+sincronización	n
+barriga	n
+suprema	adj
+despegar	v
+monitor	n
+vagón	n
+régimen	n
+huracán	n
+cera	n
+aroma	n
+curado	adj|cured, mature, healed|getrocknet	n|seasoning|
+interpretar	v
+paraguas	n
+bloqueado	adj
+misil	n
+irónico	adj
+paradero	n
+Esther	n
+aprobado	adj
+desesperadamente	adv
+cocinera	n
+Führer	n
+renuncio	n
+apretado	adj
+escogido	adj
+acompañante	adj|accompanying|	n|escort, esquire|der Begleiter, Begleiterin, der Beifahrer
+liderazgo	n
+sensacional	adj
+olla	n
+ocupación	n
+bragas	n
+obstáculo	n
+inodoro	n
+terraza	n
+eternamente	adv
+estancia	n
+molestias	n
+desarrollado	adj
+éxtasis	n
+tranquilamente	adv
+colchón	n
+formulario	adj|formal|	n|form|das Formular
+profeta	n
+realizado	adj
+espuma	n
+huido	n
+cuarentena	n
+pala	n
+acusada	n
+recorrer	v
+interpretación	n
+impaciente	adj
+precaución	n
+pastilla	n
+viajado	adj
+administrador	n
+bum	n
+latín	n
+francotirador	n
+interferir	v
+garantizar	v
+cuchara	n
+casero	adj|household, homemade, domestic|häuslich	n|landlord, regular, customer|
+NASA	n
+nasa	n
+billar	n
+desprecio	n
+peinado	n
+mola	n
+juvenil	adj
+masiva	adj
+derribar	v
+anfitrión	n
+tutor	n
+iniciales	n
+fino	adj
+kilo	n
+Venus	n
+bolos	n
+ingenioso	adj
+cuaderno	n
+medicamento	n
+oveja	n
+resultar	v
+impresionar	v
+asado	adj|roast, grilled|gebraten	n|roast, barbecue|der Braten
+data	n
+resaca	n
+cadera	n
+mérito	n
+santidad	n
+cancelado	adj
+ninja	n
+deprimente	adj
+blues	n
+defensor	adj|defending|	n|defender|der Rechtsanwalt, der Strafverteidiger
+villano	adj|villainous, rude, peasant|	n|villain|
+universitario	adj|university|	n||der Akademiker
+capitan	n
+optimista	adj|optimistic, upbeat|optimistisch, zuversichtlich	n|optimist|der Optimist
+protesto	n
+mejorado	adj
+palma	n
+experimentado	adj
+reemplazar	v
+basa	n
+anteojos	n
+yate	n
+estropeado	adj
+cobre	n
+mejilla	n
+proceder	v|to proceed|vorgehen	n|demeanor, behavior|
+pica	n
+palanca	n
+merecido	adj|deserved|	n|desert|die Quittung
+cooperar	v
+esclava	n
+enterar	v
+look	n
+referencias	n
+atrevido	adj
+práctico	adj
+forzado	adj|forced|	n|convict|
+consideración	n
+cebolla	n
+experta	n
+efectivamente	adv
+limusina	n
+superficial	adj
+rebelión	n
+motocicleta	n
+sede	n
+ava	n
+póquer	n
+exclusiva	adj
+cría	n
+mudar	v
+torno	n
+tentación	n
+sermón	n
+dramático	adj
+sutil	adj
+localizado	adj
+fanático	adj|fanatical|	n|fanatic, fan|der Fanatiker
+cuerno	n
+sillón	n
+Libra	n
+libra	n
+confiable	adj
+cantidades	adv
+estrictamente	adv
+surf	n
+trigo	n
+recomendación	n
+escáner	n
+nudo	n|knot|der Knoten, der Knast	adj|nude|
+concejal	n
+dental	adj
+suspendido	adj
+suéter	n
+entrenando	n
+perpetua	adj
+punk	n
+mexicano	adj|Mexican|mexikanisch	n|Mexican|der Mexikaner
+arroyo	n
+abuelita	n
+evacuación	n
+suero	n
+tenso	adj
+ofendido	adj
+posada	n
+Fernando	n
+píldora	n
+country	n
+creativo	adj
+sacrificar	v
+escocés	adj|Scottish|	n|Scotsman, Scots|der Schotte
+casamiento	n
+bandido	n
+crucial	adj
+filme	n
+dominar	v
+infinito	adj|infinite, unlimited|unendlich, endlos	adv|immensely, hugely, infinitely|	n|infinity|
+culpabilidad	n
+marqués	n
+astronauta	n
+pimienta	n
+mandíbula	n
+langosta	n
+notable	adj
+cultural	adj
+previamente	adv
+relevante	adj
+químico	adj|chemical|chemisch	n|chemist|der Chemiker
+oponente	n|opponent|der Gegner	adj|opposing|
+hércules	n
+decano	n
+hipócrita	adj|hypocritical|scheinheilig	n|hypocrite|der Heuchler
+bailarín	adj|dancing|	n|dancer|Tänzer, die Person
+apretar	v
+ancho	adj|wide, broad, proud|breit	n|width, breadth, span|die Weite
+natal	adj
+ajo	n
+angustia	n
+amenazado	adj
+relleno	adj|stuffed|	n|filling, stuffing|Nachfüllen, Auffüllen, die Fülle
+pedo	n
+documentación	n
+zombi	n
+quiebra	n
+fundamental	adj
+hood	n
+universal	adj
+terrestre	adj
+hipoteca	n
+jardinero	n
+condón	n
+facilidad	n
+harina	n
+batallón	n
+histórico	adj
+baba	n
+pajarito	n
+prevenir	v
+despido	n
+padrastro	n
+blusa	n
+inmigración	n
+colapso	n
+menta	n
+internado	n
+lanzado	adj
+ganadora	n
+japonesa	n
+cápsula	n
+bombero	n
+Buda	n
+buda	n
+lodo	n
+sospechar	v
+aislado	adj
+calmado	adj
+libremente	adv
+tránsito	n
+viviente	adj
+prometer	v
+funcionamiento	n
+adjunto	adj|attached, assistant|	adv|attached, enclosed|
+demora	n
+joda	n
+aficionado	adj|fond, amateur|	n|fan|der Fan, der Amateur, der Liebhaber
+investigado	adj
+desafortunado	adj
+burla	n
+pésimo	adj
+toc	n
+mateo	adj|geeky|	n|geek, nerd|der Nerd
+gorila	n
+facial	adj
+sushi	n
+jeep	n
+calabaza	n
+autógrafo	adj|handwritten|	n|autograph|das Autogramm
+topo	n
+financiera	adj
+penal	adj|penal|strafrechtlich	n|penalty|die Miese
+atentamente	adv
+violador	adj|violating|	n|rapist|der Vergewaltiger
+respaldo	n
+ofensiva	n|offensive|die Offensive	adj|offensive|
+inconveniente	adj|inconvenient|unbequem	n|inconvenient, drawback, problem|der Nachteil
+legítimo	adj
+calabozo	n
+corporación	n
+chispa	n
+grandeza	n
+envenenado	adj
+Satanás	n
+satanás	n
+salvavidas	adj|emergency|	n|lifeguard, lifeboat, lifesaver|Rettungsschwimmer
+retorno	n
+abeja	n
+fallecido	adj|deceased, departed|verstorben, tot	n|deceased, departed|Verschiedene, die Verstorbene
+programado	adj
+aliado	adj|allied|	n|supporter, friend, ally|der Verbündete
+sirvienta	n
+asignado	adj
+gasolinera	n
+nevada	n|snowfall|	adj|snowy|
+tasa	n
+eminencia	n
+helada	n|frost, freezing|der Frost	adj|frozen, shocked, icy|
+plana	adj|plane, level, flat|	n|face, side, page|
+cortada	adj|choppy, disconnected, chopped|	n|slice|die Abkürzung
+volado	adj
+pijama	n
+defecto	n
+corrupto	adj
+ausente	adj
+sensual	adj
+naval	adj
+distante	adj
+lecho	n
+sinceridad	n
+expuesto	adj
+jinete	n
+traslado	n
+camello	n
+húmedo	adj
+taco	n
+cierro	n
+caminata	n
+guardería	n
+daga	n
+adicción	n
+gemela	n|twin|	adj|twin|
+cartero	n
+explosivo	adj|explosive|	n|explosive|der Sprengstoff
+labor	n
+pentágono	n
+matanza	n
+cubiertos	n
+fax	n
+conmoción	n
+atardecer	v|to dusk|	n|dusk, sunset|
+continuamente	adv
+provocado	adj
+jurisdicción	n
+humillante	adj
+sumamente	adv
+verónica	n
+oposición	n
+intruso	adj|intrusive|	n|intruder, busybody|
+wu	n
+maní	n
+masas	n
+sendero	n
+artefacto	n
+cancha	n
+limonada	n
+laberinto	n
+paracaídas	n
+ardilla	n
+horizonte	n
+despegue	n
+representar	v
+cajero	n
+atún	n
+inapropiado	adj
+pobrecito	adj
+abandono	n
+yerno	n
+ingenuo	adj|naive, innocent, candid|naiv, rein	n|naive|
+rol	n
+coñac	n
+pretender	v
+sugerir	v
+armonía	n
+satisfacer	v
+salmón	n
+arteria	n
+despreciable	adj
+escalar	v
+pasarlo	n
+correa	n
+contener	v
+feroz	adj
+contexto	n
+miedos	n
+aparición	n
+casera	n|landlady|	adj|domestic, household, homely|
+racha	n
+distribución	n
+repentino	adj
+rezo	n
+humillación	n
+ensayar	v
+derrotado	adj
+veterinario	adj|veterinary|	n|veterinarian, vet|Tierarzt
+faro	n
+pornografía	n
+semen	n
+chulo	adj|cute, pretty, lovely|	n|pimp|
+aceptable	adj
+nomás	adv
+reconstruir	v
+taxista	n
+tos	n
+dondequiera	adv
+insecto	n
+propaganda	n
+iluminación	n
+vacuna	n
+deshacer	v
+ironía	n
+tregua	n
+subterráneo	adj|underground, subterranean|unterirdisch	n|underground|die U-Bahn
+determinado	adj
+soborno	n
+valer	v
+alba	n
+ame	n
+volcán	n
+consumo	n
+presionar	v
+antídoto	n
+ramera	n
+atraco	n
+ciervo	n
+intervenir	v
+generosidad	n
+hot	adj
+caña	n
+rodaje	n
+empleada	n|employee|Beschäftigte, Angestellte	adj|employed|
+radical	adj|radical|radikal	n|radical|der Rest
+obstante	adj
+papás	n
+comparar	v
+Júpiter	n
+cemento	n
+montaje	n
+suposición	n
+donación	n
+formidable	adj
+leve	adj
+conforme	adj|similar, deserved, content|einverstanden, gemäß	n|agreement|
+estanque	n
+creencia	n
+acudir	v
+amablemente	adv
+bolígrafo	n
+adrenalina	n
+extranjera	n
+alojamiento	n
+forzar	v
+inventario	n
+navegación	n
+okey	n
+panda	n
+contable	n
+española	adj
+interrogar	v
+repentinamente	adv
+eficiente	adj
+seminario	n
+pelirroja	n
+pantalón	n
+celestial	adj
+sonda	n
+secundario	adj
+ingreso	n
+maduro	adj
+afrontar	v
+esclavitud	n
+cesta	n
+adoptar	v
+cuervo	n
+fijamente	adv
+lila	n|lilac|der Flieder, das Lila	adj|purple, lilac, violet|lila
+orientación	n
+Apocalipsis	n
+apocalipsis	n
+duquesa	n
+alucinante	adj
+nombrado	adj
+empuje	n
+recurso	n
+adicional	adj
+turco	n|Turk, Turkish|der Türke, Türkisch	adj|Turkish|türkisch
+cebo	n
+dobles	n
+músculo	n
+contabilidad	n
+redada	n
+oportuno	adj
+jardines	n
+vega	n
+chile	n
+buque	n
+nana	n
+suegra	n
+apuntar	v
+ceder	v
+pintado	n
+hospitalidad	n
+atleta	n
+escritora	n
+poste	n
+acogida	n
+mermelada	n
+injusticia	n
+ficha	n
+reno	n
+gobernar	v
+lema	n
+reducido	adj
+inauguración	n
+muda	adj|dumb, mute, silent|	n|change|die Mauser
+tope	n
+podrido	adj
+mula	n
+variedad	n
+azotea	n
+cóctel	n
+tripas	n
+biología	n
+pillar	v
+luto	n
+agarre	n
+reactor	n
+kilómetro	n
+bonos	n
+spa	n
+martini	n
+visitante	adj|visiting|	n|visitor, tourist|
+newton	n
+laboral	adj
+apestoso	adj
+acera	n
+potente	adj
+bombardeo	n
+borrado	adj
+irrelevante	adj
+guarida	n
+acompañar	v
+tendencia	n
+católico	adj|Catholic, catholic, common|katholisch	n|Catholic|der Katholik
+descifrar	v
+brazalete	n
+profecía	n
+insensible	adj
+extensión	n
+niñez	n
+voluntariamente	adv
+parrilla	n
+jura	n
+pegamento	n
+anochecer	v|to dusk|	n|dusk, nightfall|
+porcentaje	n
+dañar	v
+pálido	adj
+cuido	n
+impuesto	n
+sensibilidad	n
+golfo	n|gulf|die Bucht, der Golf, der Ganove	adj|nasty, dishonest, promiscuous|
+negociación	n
+desacuerdo	n
+modesto	adj
+atajo	n
+recogido	adj
+rapidez	n
+fibra	n
+suciedad	n
+deliberadamente	adv
+plasma	n
+llanto	n
+tarado	adj
+mae	n
+sustituto	n
+soplón	n
+jade	n
+cohen	n
+remolque	n
+adelanto	n
+reclamar	v
+infantería	n
+nuca	n
+aprendiz	n
+trueno	n
+operativo	adj|operative|	n|operation|
+discreto	adj
+anónimo	adj|anonymous|anonym	n||die Anonymität
+molino	n
+alcohólico	adj|alcoholic|	n|alcoholic|der Alkoholiker
+hábil	adj
+borda	n
+suspensión	n
+expulsar	v
+médula	n
+blando	adj
+librería	n
+gustos	n
+trío	n
+violado	adj
+finca	n
+DEA	n
+dea	n
+amigable	adj
+nombrar	v
+blog	n
+asamblea	n
+porche	n
+amuleto	n
+simpatía	n
+actualidad	n
+púrpura	adj|purple|	n|purple|
+bono	n
+cumbre	n|summit, peak, top|der Gipfel, die Spitze	adj|main, primary|
+trama	n
+calefacción	n
+mostaza	n
+psiquiátrico	adj
+barbie	n
+desperdiciar	v
+capitana	n
+ejecutado	adj
+lateral	adj|lateral|	n|lateral|
+humedad	n
+intuición	n
+off	adj
+erección	n
+marcador	adj|marking|	n|scoreboard, marker|
+email	n
+rabino	n
+infectado	adj
+arca	n
+comerciante	n
+utilidad	n
+exilio	n
+inaceptable	adj
+riñones	n
+enmienda	n
+encajar	v
+burdel	n
+pulsera	n
+entrego	n
+doblar	v
+tapadera	n
+variar	v
+tango	n
+maniobra	n
+compensar	v
+morder	v
+inminente	adj
+raja	n
+brillar	v
+mozo	n|lad, servant, youth|der Junge, der Kellner	adj|young, youthful|
+timón	n
+argentina	n
+virginidad	n
+crueldad	n
+ONU	n
+cocodrilo	n
+descuidado	adj
+letrero	n
+trayectoria	n
+gala	n
+lucir	v
+evacuar	v
+pescador	adj|fishing|	n|fisherman, fisher|der Fischer, der Angler
+viajero	adj|travelling|	n|traveller|der Reisende
+bufanda	n
+psicólogo	n
+ladrona	n
+limitado	adj
+empresario	n
+admirable	adj
+acusar	v
+corteza	n
+tenedor	n
+transmitir	v
+online	adj
+correspondencia	n
+allanamiento	n
+sencillamente	adv
+brecha	n
+fruto	n
+vómito	n
+dividir	v
+esqueleto	n
+difícilmente	adv
+antigüedad	n
+joyería	n
+tambor	n
+protagonista	n
+definitivo	adj
+navidades	n
+atar	v
+cereales	n
+proposición	n
+ventilación	n
+destrozar	v
+secuestrador	n
+deriva	n
+campesino	adj|rural|	n|peasant, farmer|der Bauer
+órgano	n
+cobertizo	n
+reemplazo	n
+octavo	adj|eighth|achtel	n|eighth|das Achtel
+faltar	v
+jornada	n
+bocado	n
+tragar	v
+acelerar	v
+canadiense	n|Canadian|der Kanadier	adj|Canadian|
+lunático	adj|lunatic|	n|lunatic|
+glorioso	adj
+irresponsable	adj
+tirada	n|shooting, throw, printing|die Auflage	adj|lying|
+ferrari	n
+inofensivo	adj
+ladrillo	n
+mentalmente	adv
+calmar	v
+manager	n
+funcionario	n
+entrañas	n
+elevado	adj
+traicionar	v
+cabreado	adj
+lavabo	n
+microondas	n
+íntimo	adj
+detector	adj|detecting|	n|detector|Detektor
+cesar	v
+imprudente	adj
+ignorancia	n
+veloz	adj
+distinguir	v
+provincia	n
+gorro	n
+moreno	adj|tan, dark-haired|braun	n|black|
+detectar	v
+banana	n
+tesis	n
+enojo	n
+acelerador	adj|accelerating|	n|accelerator|Beschleuniger, das Gaspedal
+repuesto	n
+biológico	adj
+tablas	n
+organismo	n
+afectar	v
+abismo	n
+prostitución	n
+picado	adj
+ambicioso	adj
+camarote	n
+determinación	n
+bofetada	n
+elevador	adj|lifting|	n|forklift|
+estafador	n
+felizmente	adv
+noción	n
+corazonada	n
+castigar	v
+resolución	n
+activado	adj
+cordón	n
+relajado	adj
+arrastrado	adj
+tolerar	v
+aliviar	v
+pope	n
+racional	adj
+espionaje	n
+electrónica	n|electronics|die Elektronik	adj|electronic|
+homenaje	n
+orgasmo	n
+pro	n|advantage, benefit, pro|Für	adj|pro|
+infernal	adj
+apartado	adj|remote, different, isolated|	n|backroom, booth|das Postfach
+drogadicto	adj||drogensüchtig, drogenabhängig	n||Süchtiger
+temporalmente	adv
+peluche	n
+espectro	n
+sábados	adv
+record	n
+pabellón	n
+avatar	n
+mecánica	n|mechanics, mechanic|die Mechanik	adj|mechanical|
+tropa	n
+abdomen	n
+zoo	n
+banca	n
+retrete	n
+tazón	n
+activar	v
+marine	n
+cuadrado	adj|square|	n|square|das Quadrat
+transición	n
+boxeador	n
+congelador	n
+atentado	n
+batido	adj|shot, beaten|	n|milkshake, batter, smoothie|der Milchshake
+canasta	n
+monumento	n
+antorcha	n
+antena	n
+colaboración	n
+taquilla	n
+seo	n
+insignia	n
+mojada	adj
+banquero	n
+artístico	adj
+dramática	adj
+coser	v
+temperamento	n
+calzones	n
+patán	n
+patata	n
+flaco	adj|skinny, thin|dünn, mager, dürr	n|urine, skinny|
+cuota	n
+secuestrar	v
+procesar	v
+igualdad	n
+saliva	n
+carnaval	n
+rasguño	n
+transmisor	n
+grandote	adj
+ingresar	v
+empeorar	v
+invertido	adj|inverted|umgekehrt	n|endo|
+corro	n
+canciller	n
+revelación	n
+buenísimo	adj
+bota	n
+disturbios	n
+divorciado	adj|divorced|geschieden	n|divorcee|
+noventa	n
+élite	n
+pellejo	n
+trastorno	n
+explorador	adj|exploration|	n|explorer|der Späher
+che	n
+formado	adj
+estribor	n
+operadora	n
+puré	n
+elegida	n
+ejemplar	adj|exemplary|	n|specimen, example, copy|das Exemplar, das Heft
+rodeo	n
+cante	n
+individual	adj
+pertenencias	n
+fuertemente	adv
+noroeste	n
+frustrante	adj
+triángulo	n
+titular	adj|capital|	n|headline, holder|der Inhaber, die Schlagzeile	v|to title|
+catástrofe	n
+plantar	v
+compartido	adj
+amplio	adj
+desgraciada	n
+filmación	n
+discutido	adj
+rastreo	n
+crudo	adj
+cálculo	n
+alambre	n
+subtítulo	n
+suegro	n
+brindar	v
+escalofríos	n
+ingenio	n
+grúa	n
+ganancia	n
+lloro	n
+manipular	v
+percepción	n
+sangrado	n
+supervisión	n
+decoración	n
+saltado	adj
+compuesto	adj
+maligno	adj|malicious, malignant, malevolent|bösartig	n||der Troll
+dato	n
+acantilado	adj|steep, sheer|steil	n|cliff|
+aria	n|aria|die Arie	adj|Aryan|
+mareado	adj
+morena	n|moray|	adj|tan, dark-haired|
+aburrimiento	n
+improbable	adj
+tacto	n
+predicador	adj|preaching|	n|preacher|der Prediger
+presidencial	adj
+audio	n
+epidemia	n
+moción	n
+imitación	n
+solicitar	v
+casual	adj
+aprobar	v
+barca	n
+vainilla	n
+vil	adj
+estrecho	adj|narrow, close, tight|eng, schmal	n|strait, sound|die Straße
+cruzada	n|crusade|der Kreuzzug	adj|crossed|
+anormal	adj
+disputa	n
+manguera	n
+condolencias	n
+cifra	n
+paco	adj|reddish|	n|llama, cop|der Bulle
+sofisticado	adj
+jedi	n
+veterano	adj|veteran|	n|veteran|der Veteran
+manifestación	n
+devoción	n
+mango	n
+gasto	n
+fieles	n
+honrar	v
+extracción	n
+proveedor	n
+eliminación	n
+visible	adj
+transformación	n
+himno	n
+bon	adj
+municipal	adj
+calentar	v
+murciélago	n
+tito	n
+expreso	n|espresso|der Espresso	adj|express|ausdrücklich
+jarra	n
+amistoso	adj
+mordido	adj
+perla	n
+gelatina	n
+bromear	v
+corregir	v
+exagerado	adj
+cagado	adj
+balance	n
+respetado	adj
+zar	n
+usual	adj
+exponer	v
+sensato	adj
+circulación	n
+conquista	n
+hoguera	n
+alquilado	n
+celebridad	n
+diputado	n
+polaco	adj|Polish|polnisch	n|Pole, Polish|Polnisch, der Pole
+negado	adj
+resonancia	n
+socia	n
+severo	adj
+tornado	n
+pizca	n
+concentrado	adj|concentrated|konzentriert	n|concentrate|
+cora	n
+atlántico	adj
+bancarrota	n
+quemada	n|burn, fraud, deceit|	adj|burnt|
+monasterio	n
+válvula	n
+casita	n
+arranque	n
+oral	adj
+labial	adj|lip|	n|lipstick|
+predecir	v
+anzuelo	n
+carnet	n
+rebaño	n
+económico	adj
+mara	n
+alimentación	n
+grieta	n
+reportera	n
+vip	n
+agrado	n
+ponche	n
+movida	adj|eventful, turbulent|	n|move, party|
+escoba	n
+recado	n
+arrojar	v
+pijamas	n
+hipótesis	n
+flora	n
+gemelo	adj|twin|	n|twin, calf|der Zwilling
+apariencias	n
+porción	n
+reportaje	n
+necesitado	adj
+chófer	n
+redención	n
+cosmos	n
+ramo	n
+producido	adj
+útero	n
+mayormente	adv
+trey	n
+apelación	n
+sobras	n
+comprensible	adj
+pino	n
+carrito	n
+índice	n
+micro	n
+aplastar	v
+audaz	adj
+descargar	v
+animado	adj
+norteamericano	adj|American|amerikanisch	n|American|
+metáfora	n
+redonda	n|region, neighbourhood, pasture|	adj|round|
+derrame	n
+espina	n
+frontal	adj
+tramposo	adj|cheating, deceitful|unehrlich	n|cheater, cheat|
+ferry	n
+apasionado	adj
+rendimiento	n
+ajustar	v
+escombros	n
+señalar	v
+tercio	adj|third|	n|third|das Drittel
+bi	adj
+royal	n
+ahogado	n
+legítima	adj
+regazo	n
+preparativos	n
+poción	n
+diálogo	n
+amargo	adj|bitter|herb, bitter	n|bitterness|
+fi	n
+motivación	n
+rap	n
+vaticano	adj
+arrogancia	n
+vencida	n|victory, win|	adj|defeated, beaten, expired|
+acabada	adj|worn-out, finished|	n|cum, spunk, jizz|
+presidencia	n
+curry	n
+Tarzán	n
+tarzán	n
+adicta	n
+implicado	adj
+ganso	adj|stupid|	n|goose, gander|die Gans
+telefónico	adj
+peculiar	adj
+entusiasmado	adj
+distraído	adj
+carreta	n
+mentor	n
+ajuste	n
+consciencia	n
+judas	n
+observador	adj|observant|	n|observer|der Beobachter
+mediana	adj
+abrazar	v
+diseñador	n
+encerrar	v
+alérgico	adj
+pilas	adj
+pasto	n
+calentamiento	n
+holanda	n
+ilegalmente	adv
+tractor	adj|driving|	n|tractor|der Traktor, der Schlepper
+ande	adv
+compensación	n
+víbora	n
+inmenso	adj
+aspirina	n
+previo	adj
+tubería	n
+ordinario	adj
+exploración	n
+sueco	adj|Swedish|schwedisch	n|Swede, Swedish|der Schwede, Schwedisch
+turista	n
+tendido	adj|hanging, lying, wide|	n|cable, wire|
+Satán	n
+satán	n
+arquitectura	n
+jurar	v
+afirmativo	adj
+carpa	n
+intercambiar	v
+perseguido	adj
+tac	n
+superintendente	n
+empate	n
+inspirado	adj
+genético	adj
+mutuo	adj
+lima	n
+reparación	n
+desvío	n
+mezclar	v
+afeitar	v
+conducto	n
+karate	n
+pirámide	n
+morada	n|dwelling, abode|	adj|purple|
+familiarizado	adj
+funeraria	n|undertaking|	adj|funeral|
+mercurio	n
+acta	n
+sexta	n|sixth|	adj|sixth|
+diligencia	n
+creíble	adj
+bronce	n
+gravemente	adv
+editorial	adj|editorial|	n|editorial, publisher|der Verlag
+recurrir	v
+conducido	adj
+disfrazado	adj
+travieso	adj
+trapo	n
+cortés	adj
+barbilla	n
+diplomático	adj|diplomatic|	n|diplomat|der Diplomat
+cancela	n
+agonía	n
+ternera	n
+pálida	adj|pale, pasty|	n|depression|
+huérfano	adj|orphan|	n|orphan|
+strike	n
+klingon	adj|Klingon|	n|Klingon|der Klingone
+bridge	n
+consultar	v
+prototipo	n
+peón	n
+yuri	n
+acampar	v
+exigente	adj
+chupa	n
+justificar	v
+madrastra	n
+autoestima	n
+psicológico	adj
+programación	n
+Zeus	n
+árbitro	n
+interferencia	n
+radiante	adj
+altitud	n
+fiar	v
+erupción	n
+pony	n
+puntual	adj
+sumo	adj|utmost, highest, greatest|	n|sumo|
+brujería	n
+vestirse	n
+impecable	adj
+casillero	n
+aurora	n
+pasatiempo	n
+rastreador	n
+gen	n
+realeza	n
+agotador	adj
+sorprendentemente	adv
+circular	adj|circular|	n|flyer, circular|	v|to circulate|fließen, verkehren
+pesas	n
+pizarra	n
+beta	n
+asociado	adj|associated|	n|associate|
+panza	n
+chistoso	adj|funny|ulkig	n|joker|
+chupar	v
+neutral	adj
+ingenua	adj
+extinción	n
+completado	adj
+repartir	v
+escotilla	n
+bocadillo	n
+trineo	n
+foco	n
+considerable	adj
+comunitario	adj
+circunstancia	n
+encendedor	n
+temblar	v
+Nochebuena	n
+nochebuena	n
+catedral	n
+atrasado	adj
+peluquería	n
+concha	n
+higiénico	adj
+maratón	n
+consultorio	n
+relámpago	n
+esponja	n
+públicamente	adv
+intensidad	n
+mudanza	n
+sangrar	v
+preocupar	v
+tinto	n
+pilar	n|pillar, pier, prop|der Pfeiler, die Säule, die Stütze	v|to pound|
+honra	n
+viola	n
+expansión	n
+reposo	n
+revolucionario	adj|revolutionary|revolutionär	n|revolutionary|der Revolutionär
+estima	n
+codicia	n
+light	adj
+adecuadamente	adv
+convicto	adj|guilty, convicted|	n|convict|
+proponer	v
+bong	n
+decencia	n
+osito	n
+reventar	v
+originalmente	adv
+fragmento	n
+conmovedor	adj
+sobreviviente	adj|surviving|	n|survivor|
+aprendizaje	n
+pinzas	n
+histérica	n
+alférez	n
+carnada	n
+emperatriz	n
+bárbaro	adj|cruel, barbaric, reckless|barbarisch	n|barbarian|der Barbar
+esfera	n
+decenas	n
+abiertamente	adv
+defensiva	n|defensive|die Defensive	adj|defensive|
+profundidades	n
+anestesia	n
+alcaide	n
+arsenal	n
+marcial	adj
+monseñor	n
+enfadar	v
+composición	n
+latido	n
+dilema	n
+acostar	v
+espiar	v
+talentoso	adj
+aguante	n
+vena	n
+revelado	n
+paranoia	n
+manuscrito	adj|handwritten|	n|manuscript|das Manuskript, die Handschrift
+dinosaurio	n
+omega	n
+comodidad	n
+eje	n
+pistolero	n
+compadre	n
+insistir	v
+legión	n
+adivino	n
+solicitado	adj
+vivienda	n
+volador	adj|flying, flighty|	n|flier, rocket|
+sellado	adj
+entendimiento	n
+interrupción	n
+credibilidad	n
+cereal	n
+preliminar	adj
+detonador	n
+puntuación	n
+víspera	n
+amnesia	n
+labio	n
+alejar	v
+lujuria	n
+lancha	n
+ano	n
+vice	n
+mezclado	adj
+fundador	adj|founding|	n|founder|der Gründer
+contribución	n
+agricultura	n
+terco	adj
+romana	n|dress|	adj|Roman|
+tarifa	n
+parroquia	n
+sapo	adj|telltale, loudmouth|	n|toad|die Kröte
+trompeta	n
+enemiga	n
+transportar	v
+donar	v
+incluir	v
+creciente	adj
+golpeo	n
+adoptado	adj
+aplicar	v
+automáticamente	adv
+búfalo	n
+vengar	v
+horca	n
+narrador	n
+intacto	adj
+preservar	v
+Occidente	n
+occidente	n
+trance	n
+acordar	v
+col	n
+recipiente	n|vessel, recipient, container|der Behälter	adj|recipient|
+negación	n
+entretenido	adj
+silbato	n
+sorda	n
+plátano	n
+pitido	n
+instructor	n
+cursi	adj
+cereza	n
+liza	n
+ventilador	n
+ofensivo	adj
+falsificación	n
+conserva	n
+armamento	n
+chin	n
+futbol	n
+libreta	n
+sanguíneo	adj
+látigo	n
+admisión	n
+póker	n
+subtitulado	adj
+cariñoso	adj
+húmeda	adj
+madrina	n
+fabricar	v
+clavado	adj|nailed, identical, spitting|	n|dive|
+doctorado	n
+pureza	n
+entrante	adj
+jacuzzi	n
+agudo	adj
+longitud	n
+corrido	adj
+sabroso	adj
+aprieto	n
+eficaz	adj
+marquesa	n
+rendir	v
+operador	n
+grifo	n
+psíquico	adj
+remordimiento	n
+sultán	n
+anular	v
+ventanilla	n
+carpeta	n
+hundido	adj
+desmayado	adj
+siniestro	adj|sinister, unhappy, evil|unheimlich	n|accident, disaster, wreck|
+excitado	adj
+opio	n
+hidrógeno	n
+tic	n
+significativo	adj
+telescopio	n
+jaque	n
+alterar	v
+frustrado	adj
+amoroso	adj
+flauta	n
+estante	adj|being, permanent, existing|	n|shelf|das Bord, das Regal
+milicia	n
+trasplante	n
+módulo	n
+convencional	adj
+desarmado	adj
+enseñanza	n
+contestador	adj
+rellenar	v
+verdugo	n
+gatita	n
+manteca	n
+curvas	n
+cúpula	n
+veto	n
+póliza	n
+retener	v
+jubilación	n
+mineral	adj|mineral|	n|mineral, ore|Mineral, das Gestein
+fluido	adj|fluid, fluent|glatt, zügig, flüssig	n|fluid|der Strom	adv|fluently|
+estofado	n
+capucha	n
+maternidad	n
+zanahoria	n
+resurrección	n
+avena	n
+nerd	n
+gata	n
+popa	n
+ruidoso	adj
+disgustado	adj
+reforma	n
+recreo	n
+republicano	adj|republican|	n|Republican|der Republikaner
+arder	v
+anomalía	n
+caviar	n
+abordar	v
+chocar	v
+buscador	adj|searching, scouting|	n|seeker|
+celeste	adj|heavenly|blau, himmlisch	n|fan, player, blue|
+matemática	n|mathematics|	adj|mathematical|
+descenso	n
+brote	n
+tributo	n
+arterial	adj
+filtro	n
+denunciar	v
+ace	n
+maquinaria	n
+reglamento	n
+invencible	adj
+complacer	v|to please|zufriedenstellen, verwöhnen, entsprechen	n|concession|
+masivo	adj
+extrañamente	adv
+bikini	n
+fidelidad	n
+nuera	n
+farol	n
+colada	n|laundry, washing|	adj|crazy, crush, smitten|
+alergia	n
+impostor	n
+convoy	n
+equivalente	adj
+arrepentimiento	n
+balística	n
+brújula	n
+creativa	n
+acérquense	adv
+contaminación	n
+scout	n
+irritante	adj
+insolente	adj
+cascos	n
+cobro	n
+musulmán	adj|Muslim|	n|Muslim|Moslem
+acontecimiento	n
+mineros	n
+secta	n
+humillado	adj
+graduado	adj|graduated|	n|graduate|
+neumático	adj|pneumatic|	n|tyre|der Reifen, Autoreifen
+diarrea	n
+acosador	adj|bullying, harassing|	n|bully|der Stalker
+sangriento	adj
+permanentemente	adv
+roble	n
+tonelada	n
+regularmente	adv
+zumbido	n
+mexicana	n|Mexican|Mexikanerin	adj|Mexican|
+bribón	adj|mischievous|	n|rascal, villain|der Schurke, der Halunke
+cólera	n
+magistrado	n
+reconstrucción	n
+vara	n
+discoteca	n
+fastidio	n
+lavadora	n
+sudar	v
+proyección	n
+fresa	n
+atropellado	adj
+mendigo	n
+preste	n
+nuez	n
+penique	n
+confidencialidad	n
+fosa	n
+ecuación	n
+nostalgia	n
+resistente	adj
+apropiadamente	adv
+natación	n
+gong	n
+fabricante	n
+peludo	adj
+cuestionar	v
+décimo	adj|tenth|zehntel	n|tenth|das Zehntel
+cuadrante	n
+centímetro	n
+aprisa	adv
+carpintero	n
+coreano	adj|Korean|koreanisch	n|Korean|Koreanisch, der Koreaner
+estricto	adj
+asma	n
+cartón	n
+rima	n
+pañal	n
+tortilla	n
+Cenicienta	n
+cenicienta	n
+ligar	v
+sexualidad	n
+merced	n
+anticuado	adj
+descartar	v
+impotente	adj
+callejero	n
+jueza	n
+repasar	v
+hacker	n
+despiadado	adj
+delantero	adj|front, forward|	n|forward|der Stürmer
+instrucción	n
+agitado	adj
+brujo	n
+nobleza	n
+coca-cola	n
+metálico	adj
+relato	n
+arrastrar	v
+sujetador	n
+carnicería	n
+retorcido	adj
+nalgas	n
+vocación	n
+papito	n
+estresante	adj
+ajustado	adj
+alce	n
+aposentos	n
+coral	n|coral|	adj|coral, choral|
+diccionario	n
+firmemente	adv
+laguna	n
+mandato	n
+folleto	n
+yeso	n
+senadora	n
+catálogo	n
+sastre	n
+proyectar	v
+marketing	n
+estresado	adj
+empujón	n
+negligencia	n
+compositor	n
+aplastado	adj
+chequeo	n
+diabetes	n
+establecimiento	n
+generar	v
+reportar	v
+recepcionista	n
+pisar	v
+Holandés	n
+holandés	adj|Dutch|	n|Hollander, Dutchman|
+duende	n
+canguro	n
+rosario	n
+vanidad	n
+emisión	n
+estacionado	adj
+liberal	adj|liberal|frei, liberal	n|liberal|
+semental	adj|breeding|	n|stud, jack|der Hengst
+proa	n
+saltos	n
+aluminio	n
+lona	n
+quebrado	adj
+loro	n
+creyente	adj
+tolerancia	n
+mamada	n
+escrituras	n
+agresor	n
+sobrenatural	adj
+corregido	adj
+innecesario	adj
+legendario	adj
+restaurar	v
+balsa	n
+cofre	n
+puntería	n
+aperitivo	n
+fijar	v
+accidental	adj|accidental|nebensächlich, zufällig	n|accidental|
+sorprender	v
+paternidad	n
+inmune	adj
+mutante	adj|mutant|	n|mutant|
+pegue	n
+tacaño	adj|stingy, cheap, mean|geizig, kleinlich	n|miser, cheapskate|der Krämer
+presumir	v
+doméstica	adj|home, domestic, household|	n|maid|
+gin	n
+obligar	v
+dominante	adj
+poseer	v
+parásito	adj|parasitic|	n|parasite|der Parasit, das Ungeziefer, der Schmarotzer
+motín	n
+honorarios	n
+pisa	n
+contratista	n
+matriz	n
+paré	adj
+fascista	adj|fascist|	n|fascist|der Faschist
+estatus	n
+prometedor	adj
+inquieto	adj
+jeans	n
+instalar	v
+recordatorio	adj|reminding|	n|reminder|die Mahnung
+flexible	adj
+destructor	adj|destroying, destructive|	n|destroyer|der Zerstörer
+esquí	n
+dividido	adj
+bronceado	adj|tanned|	n|tan, suntan|
+virtual	adj
+alien	n
+depender	v
+delantal	n
+pianista	n
+cricket	n
+pinto	adj
+choza	n
+bocina	n
+magdalena	n
+altavoz	n
+jaleo	n
+plancha	n
+colaborar	v
+flojo	adj
+renacimiento	n
+infame	adj
+ternura	n
+smart	adj
+capricho	n
+maniobras	n
+rendido	adj
+evaluar	v
+admiración	n
+morado	adj|purple|	n|purple|
+directiva	n|directive|Direktive, der Auftrag	adj|director, directing|
+imán	n
+puja	n
+europeo	adj|European|	n|European|der Europäer
+ratito	n
+canela	n
+caldo	n
+vicio	n
+visa	n
+ejercer	v
+clienta	n
+reflexionar	v
+asiático	adj|Asian|	n|Asian|
+empeño	n
+continuo	adj|continuous, continual, constant|stetig, ständig, ununterbrochen	n|continuum, unity|
+cultivar	v
+seno	n
+relativamente	adv
+consulado	n
+mordida	adj|bitten, weak|	n|bite|das Schmiergeld
+dedicación	n
+presto	adj|swift, quick, ready|	adv|immediately, soon, promptly|
+parche	n
+cultivo	n
+conejito	n
+elegancia	n
+cuelgue	n
+karaoke	n
+estacionar	v
+perezoso	adj|lazy, sluggish|faul	n|sloth|Faultier
+fachada	n
+revivir	v
+planificación	n
+receso	n
+coordinación	n
+locutor	n
+nieves	n
+bourbon	n
+diploma	n
+fiable	adj
+hechicero	n|sorcerer, wizard, magician|Zauberer	adj|enchanting, bewitching|
+bistec	n
+receptor	adj|receiving|	n|catcher, receiver, recipient|der Empfänger
+recuento	n
+matrimonial	adj
+capataz	n
+experimental	adj
+hangar	n
+invadir	v
+africano	adj|African|	n|African|der Afrikaner
+atuendo	n
+alumna	n
+mártir	n
+stripper	n
+inclusive	adv
+costilla	n
+tinieblas	n
+cagada	adj|cowardly|	n|crap|
+tostada	n|toast|der Toast	adj|toasted, tanned, brown|
+inscripción	n
+pulpo	n
+vegetal	adj|plant|	n|vegetable|das Gemüse
+caerse	n
+esmoquin	n
+aliviado	adj
+soviético	adj
+panadería	n
+estabilidad	n
+clasificado	adj
+nervio	n
+bitácora	n
+jarrón	n
+gamma	n
+grueso	adj|thick, fat, wide|dick	n|bulk, width, breadth|
+paralizado	adj
+uña	n
+hindú	adj|Indian, Hindu|	n|Hindu, Indian|
+calcular	v
+exclusivo	adj
+grises	n
+estufa	n
+despejar	v
+bro	n
+obstrucción	n
+cayo	n
+irresistible	adj
+enigma	n
+maravillosamente	adv
+colt	n
+castro	n
+regional	adj
+previa	adj|previous, preliminary|	n|foreplay|
+porro	n
+corral	n
+apuntes	n
+charco	n
+arrepentido	adj
+introducir	v
+noveno	adj|ninth|	n|ninth|
+informal	adj
+boletín	n
+asignación	n
+clic	n
+heterosexual	adj|heterosexual|	n|heterosexual|
+castor	n
+demencia	n
+admitido	adj
+vals	n
+recaudación	n
+traga	adj|nerd|	n|nerd|
+envejecer	v
+implacable	adj
+potencialmente	adv
+sake	n
+co	n
+revancha	n
+auxiliar	adj|auxiliary, support, subsidiary|	n|assistant, attendant, auxiliary|	v|to help, to aid|
+forastero	adj|foreign|fremd	n|stranger, foreigner|der Fremde
+prohibición	n
+maníaco	adj|maniacal, manic|	n|maniac|
+entusiasta	adj|enthusiastic, keen|begeistert, eifrig, enthusiastisch	n|enthusiast|
+reproducción	n
+sabelotodo	n
+drive	n
+aumentado	adj
+sacrificado	adj
+escalofriante	adj
+fogata	n
+abundancia	n
+equipamiento	n
+filo	n
+camerino	n
+umbral	n
+transacción	n
+entrevistar	v
+piña	n
+dinastía	n
+fregadero	n
+ofensa	n
+cisne	n
+superhéroe	n
+porta	n
+escultura	n
+triunfar	v
+algas	n
+zombie	n
+enfermero	n
+vudú	n
+tintorería	n
+esquiar	v
+transformar	v
+arcilla	n
+pingüino	n
+encaje	n
+emitir	v
+prosperidad	n
+inmortalidad	n
+esencialmente	adv
+polar	adj
+lagarto	n
+frustración	n
+telón	n
+aspiradora	n|vacuum, hoover|der Staubsauger	adj|inhaling|
+transbordador	n
+vacante	adj|vacant, empty|	n|vacancy, opening|
+tropical	adj
+rampa	n
+importado	adj
+hundir	v
+ampliar	v
+cucaracha	n
+guiar	v
+albergue	n
+trimestre	n
+distinguido	adj
+imprenta	n
+pecador	adj|sinful|	n|sinner|der Sünder
+parabrisas	n
+hetero	adj|straight, hetero|hetero	n|straight, hetero|
+locamente	adv
+patriota	adj|patriotic|	n|patriot|der Patriot
+marioneta	n
+sanar	v
+resentimiento	n
+abortar	v
+decepcionante	adj
+acertado	adj
+patinar	v
+momia	n
+heno	n
+irracional	adj
+olfato	n
+suspiro	n
+manifiesto	adj|manifest, apparent, clear|offenbar	n|manifesto|das Manifest
+rinde	n
+aterrorizado	adj
+broche	n
+cualidad	n
+carné	n
+turismo	n
+interminable	adj
+cargador	adj|loading, charging|	n|magazine, charger|das Ladegerät, das Magazin
+protestar	v
+farsante	adj|hypocritical, fraudulent|	n|phony, fraud, poser|
+sucesos	n
+chivo	n
+agarro	n
+muslo	n
+baronesa	n
+jarabe	n
+incompetente	adj
+apagón	n
+reducción	n
+alcantarilla	n
+gitano	adj|Gypsy|	n|Gypsy|der Zigeuner
+síntoma	n
+atroz	adj
+contención	n
+drag	n
+aviación	n
+repartidor	n
+tai	n
+gestión	n
+despensa	n
+Caribe	n
+caribe	adj
+bacon	n
+sorbo	n
+faraón	n
+impredecible	adj
+buey	n
+balde	n
+puerco	n
+anti	adj
+servilleta	n
+panorama	n
+astuta	adj
+meditación	n
+aduana	n
+enfrentamiento	n
+genitales	n
+ejecutiva	n|board, executive|	adj|executive|
+vertical	adj
+apurado	adj
+sedante	adj|sedative|	n|sedative|das Beruhigungsmittel
+abordo	n
+reservar	v
+obrero	adj|worker|	n|worker|Arbeiter, der Handwerker
+conservador	adj|conservative|konservativ	n|conservative|
+cansancio	n
+tóxico	adj
+garantizado	adj
+garage	n
+comediante	n
+coach	n
+seducir	v
+divertir	v
+citación	n
+improvisar	v
+problemático	adj
+litro	n
+aguafiestas	n
+soja	n
+hobby	n
+mascar	v
+juerga	n
+uva	n
+mediocre	adj
+gama	n
+medallón	n
+acogedor	adj
+equivocación	n
+soleado	adj
+poseído	adj
+sauna	n
+agarrado	adj
+atacante	adj|attacking|	n|attacker|der Angreifer
+pip	n
+aro	n
+exhausto	adj
+periodismo	n
+manipulación	n
+popularidad	n
+mera	adj
+apretón	n
+desafiar	v
+hippie	n
+mesías	n
+pronunciar	v
+transferir	v
+analista	n
+gruñón	adj|grumpy, grouchy|mürrisch, griesgrämig	n|grouch|
+inseguro	adj
+escupir	v
+indicio	n
+spray	n
+indiferente	adj
+cocinado	n|cooking|	adj|cooked|
+estaca	n
+múltiple	adj
+inmobiliario	adj
+colectivo	adj|collective|kollektiv	n|collective, group, association|der Bus, das Kollektiv
+prestigio	n
+intriga	n
+babor	n
+primitivo	adj
+recinto	n
+enganchado	adj
+mentalidad	n
+enloquecer	v
+ametralladora	n
+flanco	n
+noreste	n
+serial	adj|serial|	n|series, programme|
+pertenecer	v
+enormemente	adv
+patrimonio	n
+inundación	n
+comentar	v
+redacción	n
+succión	n
+pulgada	n
+dolido	adj
+imaginario	adj
+transparente	adj
+iniciado	adj|initiate|	n|initiate|
+plenamente	adv
+chiquilla	n
+carroza	n|hearse, carriage|die Kutsche	adj|old-fashioned|
+reinado	n
+búnker	n
+espiral	adj|spiral|	n|spiral|die Spirale
+soplo	n
+simulación	n
+vinagre	n
+neumonía	n
+rotación	n
+tell	n
+desconectado	adj
+grabadora	n
+ingrediente	n
+animar	v
+electoral	adj
+islam	n
+posesiones	n
+impactante	adj
+castaño	adj|brown|braun	n|chestnut|
+linaje	n
+extorsión	n
+raramente	adv
+gráfico	adj|graphic|bildlich	n|graph|die Grafik
+aventón	n
+tibia	n|tibia|	adj|warm, lukewarm, indifferent|
+arrancado	adj
+pretexto	n
+paralelo	adj
+complot	n
+pegada	adj|sticking, stuck, attached|	n|punch|
+torcido	adj|crooked, twisted, winding|krumm	n|twist, curl|
+nómina	n
+inquilino	n
+expulsión	n
+fusil	n
+intestino	adj|internal|	n|intestine|der Darm, das Eingeweide
+estimulante	adj|stimulating|	n|stimulant|
+nova	n
+esquema	n
+amenazar	v
+faz	n
+totalidad	n
+tranvía	n
+detenida	n
+inquietante	adj
+regalar	v
+center	n
+acertijo	n
+reconfortante	adj
+sartén	n
+rand	n
+cash	n
+bisturí	n
+transportador	adj|transporting|	n|carrier, conveyor|
+costera	n
+snow	n
+insultar	v
+pipí	n
+sucesor	adj|succeeding|	n|successor|der Nachfolger
+verso	adj|versed|	n|verse|der Vers
+portador	n
+encuesta	n
+empapado	adj
+engreído	adj
+meteorito	n
+conducción	n
+lamentar	v
+escorpión	n
+champú	n
+mai	n
+kiki	adv
+delegación	n
+consistente	adj
+cantina	n
+indefenso	adj
+reverencia	n
+razonar	v
+round	n
+ticket	n
+lechuga	n
+excesivo	adj
+ancla	n
+dote	n
+borra	n
+bulto	n
+caldera	n
+costura	n
+rosado	adj
+adquirir	v
+introducción	n
+mustang	n
+mármol	n
+temple	n
+costoso	adj
+winchester	n
+relajante	adj
+demócrata	n
+enfrentado	adj
+esmeralda	n|emerald|der Smaragd	adj|emerald|
+señuelo	n
+huida	n
+llevada	n
+perdición	n
+zen	adj|zen|	n|zen|der Zen
+moralidad	n
+reformatorio	adj|reformatory, reforming|	n|reformatory|
+sacramento	n
+humildad	n
+yegua	n
+pequeñito	adj
+zanja	n
+mayonesa	n
+psiquiatría	n
+plástica	adj|plastic|	n|art|das Plastik
+retrasar	v
+plateado	adj|silver, silvery|	n|silver|
+actualización	n
+subconsciente	adj
+comprensivo	adj
+cazadora	n|huntress|die Jacke	adj|hunting|
+revuelta	n|revolt|Aufruhr, die Revolte, die Unruhe	adj|mixed, scrambled, agitated|
+non	adj
+vegetariano	n|vegetarian|der Vegetarier	adj|vegetarian|vegetarisch
+caluroso	adj
+animación	n
+ganga	n
+niñito	n|toddler|	adj|silly|
+playboy	n
+ascender	v
+tristemente	adv
+ping	n
+intestinos	n
+gordito	adj
+tornillo	n
+rogar	v
+orgía	n
+mordisco	n
+terciopelo	n
+orar	v
+llenado	n
+revolver	v
+cordura	n
+coste	n
+colisión	n
+abusar	v
+suplente	adj|substitute, stand-in|	n|substitute, surrogate, deputy|der Stellvertreter
+pocilga	n
+imprimir	v
+aula	n
+feto	n
+suspender	v
+enfado	n
+copiar	v
+frenar	v
+Saturno	n
+ocasionalmente	adv
+inmoral	adj
+soltado	n
+financiar	v
+sabotaje	n
+carril	n
+romero	n
+borrador	n
+duela	n
+cuchilla	n
+clemencia	n
+comunión	n
+exclusivamente	adv
+sonado	adj
+eclipse	n
+sensei	n
+restricción	n
+comunismo	n
+suizo	adj|Swiss|	n||der Schweizer
+pronóstico	n
+recaudar	v
+almacenamiento	n
+sarcasmo	n
+casualmente	adv
+brevemente	adv
+leopardo	n
+muscular	adj
+filósofo	n
+barbero	n
+embarque	n
+malditamente	adv
+lente	n
+herrero	n
+librar	v
+estándares	n
+invención	n
+colmo	n
+sordos	adj
+cafeína	n
+prenda	n
+latino	adj|Italy|lateinisch	n|Latin, Latino|Romane
+pulmonar	adj
+uranio	n
+dinámica	n|dynamics, dynamic, contest|	adj|dynamic|
+antro	n
+precipicio	n
+usuario	n
+obsequio	n
+aparente	adj
+porcelana	n
+cruda	n|hangover|	adj|raw, crude, harsh|
+rendición	n
+comestibles	n
+arrojado	adj
+descarado	adj
+barman	n
+sonriente	adj
+mapache	n
+tentador	adj
+creatividad	n
+arbusto	n
+teta	n
+estéril	adj
+Colombia	n
+cava	n
+mu	n
+Alzheimer	n
+distribuidor	n
+invite	n
+captar	v
+remo	n
+cínico	adj|cynic, cynical|zynisch	n|cynic|
+chiquita	adj
+frecuentemente	adv
+anfitriona	n
+informática	n
+yogur	n
+cadete	n
+vocabulario	n
+magnético	adj
+coleccionista	n
+chiquillo	n
+racial	adj
+competente	adj
+laptop	n
+escalón	n
+manía	n
+aspirante	adj|aspiring|	n|pretender, wannabe|der Bewerber, der Anwärter
+cascada	n
+asteroide	n
+condescendiente	adj
+contagioso	adj
+violeta	adj|violet|violett	n|violet, purple|das Veilchen
+automática	adj
+pose	n
+civilizado	adj
+cónsul	n
+suceso	n
+diseñar	v
+académico	adj|academic|	n|academic|
+ético	adj
+atravesado	adj
+vaciar	v
+festín	n
+extender	v
+ofrenda	n
+adversario	n
+lasaña	n
+muralla	n
+ártico	adj
+moribundo	adj
+estirar	v
+testarudo	adj
+matadero	n
+publicación	n
+prado	n
+procura	n
+delfín	n
+lágrima	n
+jengibre	n
+funda	n
+taladro	n
+semáforo	n
+ny	n
+Acuario	n
+acuario	n
+sediento	adj
+superviviente	adj|surviving|	n|survivor|der Überlebende
+ultra	adj|extreme|	n|ultra|Ultra
+cardiaco	adj
+tendencias	n
+animadora	n
+traidora	n
+parálisis	n
+subida	n|rise|der Steig, der Anstieg	adj|striking, sky-high|
+mención	n
+destripador	n
+besito	n
+manchado	adj
+rabo	n
+refrescante	adj
+simulacro	n
+lector	adj|reading|	n|reader|Leser
+escarabajo	n
+señorito	n
+camisón	n
+asfixia	n
+criticar	v
+capitolio	n
+hongo	n
+depredador	adj|predatory|	n|predator|der Räuber
+proporcionar	v
+portavoz	n
+socialista	adj|socialist|	n|socialist|
+dardos	n
+confortable	adj
+recital	n
+bronca	n|argument, hassle, dispute|der Ärger, der Krach	adj|harsh, hoarse, raspy|
+sobretodo	n
+aparcar	v
+bombón	n
+formalidad	n
+jaguar	n
+preliminares	n
+recogida	adj|quiet, tranquil, secluded|	n|collection, pickup, picking|die Abfuhr
+entrenadora	n
+pésame	n
+perverso	adj
+tirano	adj|tyrannical|	n|tyrant|der Tyrann, der Diktator
+demandante	n
+resplandor	n
+exquisito	adj
+plantación	n
+estatura	n
+teclado	n
+brutalmente	adv
+lanzador	n
+franqueza	n
+trayecto	n
+aceptación	n
+excitación	n
+ocular	adj|ocular|	n|ocular|
+independientemente	adv
+higiene	n
+acercamiento	n
+ánimos	n
+clon	n
+remover	v
+hipo	n
+dixie	n
+molde	n
+candado	n
+varones	n
+ahogar	v
+divorciada	n
+mariquita	n
+bromista	adj|joking|	n|joker|der Spaßvogel
+políticamente	adv
+beneficencia	n
+retardado	adj|retarded|	n|retard|
+obligatorio	adj
+traviesa	adj|naughty, mischievous, playful|	n|tie|
+soberano	adj|sovereign, royal, real|souverän	n|sovereign|Herrscher, Souverän
+invernadero	n
+frecuente	adj
+anhelo	n
+quicio	n
+ahorro	n
+patente	adj|patent, obvious, clear|	n|patent|das Patent, das Kennzeichen
+hijito	n
+estiércol	n
+desventaja	n
+palmas	n
+mafioso	adj|mafia|	n||der Mafioso
+extravagante	adj
+derramar	v
+edén	n
+ancestral	adj
+heredera	n
+genéticamente	adv
+imitar	v
+mareo	n
+brutalidad	n
+ceniza	n
+octava	n|octave|	adj|eighth|
+guerrera	n|warrior|Kriegerin	adj|warlike|
+cerdito	n
+decisivo	adj
+abatido	adj
+búho	n
+patinaje	n
+acorde	adj|according, matching|einig, entsprechend	n|chord|der Akkord
+calificado	adj
+cliché	n
+escasez	n
+delegado	n
+convicción	n
+memorial	n
+fertilidad	n
+yakuza	n
+duración	n
+aura	n
+apto	adj
+rin	n
+chiflada	adj
+párrafo	n
+coyote	n
+finalizar	v
+táctico	adj
+pi	n
+suspenso	adj|failed|	n|suspense, fail|
+acercar	v
+metrópolis	n
+disgusto	n
+emisora	n|broadcaster|der Sender	adj|emitting|
+bowl	n
+vidente	n|seer, clairvoyant|der Hellseher	adj|seeing|
+vejiga	n
+fez	n
+definir	v
+alcohólica	n
+siervo	n
+directorio	n
+pinche	adv
+penitencia	n
+foro	n
+urgentemente	adv
+vaga	n
+orgánico	adj
+dedicar	v
+deshecho	adj
+cariñosa	adj|loving, kind, tender|	n|prostitute|
+principiante	adj|beginning, novice|	n|beginner, novice|Anfänger, der Neuling
+huerto	n
+indemnización	n
+chili	n
+redondo	adj
+céntimo	adj|hundredth|	n|hundredth, cent|der Cent, der Rappen
+fundido	adj
+anatomía	n
+advertir	v
+destornillador	n
+prender	v
+imperdonable	adj
+sobresaliente	adj
+ketchup	n
+teatral	adj
+posponer	v
+desagüe	n
+tirón	n
+buceo	n
+irlandesa	adj
+obediencia	n
+fracasar	v
+anticipo	n
+alza	n
+calavera	n
+comunicar	v
+remotamente	adv
+charlatán	adj|chatty|	n|chatterbox, charlatan, quack|der Quacksalber, der Scharlatan
+sable	n
+heroico	adj
+reliquia	n
+preocupante	adj
+formalmente	adv
+medieval	adj
+cáscara	n
+aburro	n
+congregación	n
+delicadeza	n
+ruleta	n
+galán	adj|gallant|	n|gallant|
+adulterio	n
+secretamente	adv
+caminado	n
+anuario	n
+limosna	n
+yanqui	adj|Yankee|	n|Yankee|der Ami
+protectora	n|protector|das Tierheim	adj|protective|
+consumir	v
+timo	n
+condenar	v
+cookie	n
+candidata	n
+quejo	n
+mezquita	n
+defunción	n
+torrente	n
+perturbado	adj
+grial	n
+anal	adj
+financiación	n
+caimán	n
+quimioterapia	n
+garra	n
+diabólico	adj
+copiloto	n
+afeitado	n
+radiografía	n
+controlador	adj|controlling|	n|controller, driver|der Schaffner
+devoto	adj|devoted, devout|fromm	n|devotee|
+reservación	n
+pasarela	n
+biopsia	n
+tremendamente	adv
+remate	n
+modificar	v
+apartar	v
+ahorcado	n
+boba	n|fool|	adj|stupid, silly, naive|
+manto	n
+run	n
+intermediario	adj|intermediary|	n|intermediary|
+granuja	n
+melón	n
+torso	n
+gaseosa	adj|gassy|	n|soda, pop|Brause, Limo
+tarro	n
+tesla	n
+racismo	n
+campeona	n
+hormiga	n
+fósforo	n
+lencería	n
+desechos	n
+extendido	adj
+kappa	n
+drenaje	n
+colgante	adj|hanging|	n|pendant|der Anhänger
+penetrar	v
+mazo	n|mallet, hammer, gavel|	adv|lot, tons, heaps|
+page	n
+presenciar	v
+tao	n
+preciado	adj
+macarrones	n
+irregular	adj
+buffet	n
+descubierta	n|patrolling, exploration|	adj|discovered|
+confundir	v
+striptease	n
+chisme	n
+cacahuete	n
+magnitud	n
+defendido	n
+hedor	n
+duramente	adv
+afirmación	n
+idéntico	adj
+noticiero	n
+sincronizado	adj
+retaguardia	n
+satisfactorio	adj
+fang	n
+mosquito	n
+reclutamiento	n
+quemadura	n
+arzobispo	n
+celo	n
+compatible	adj
+egipcio	adj|Egyptian|	n|Egyptian|der Ägypter
+afilado	adj|sharp|scharf	n|cut, sharpening, edge|
+tetera	n
+sensor	n
+delicia	n
+mesera	n
+ovni	n
+carita	n
+israelí	adj|Israeli|	n|Israeli|
+botiquín	n
+venia	n
+sábana	n
+vegetariana	n
+peine	n
+singular	adj|singular, odd|einzig, merkwürdig	n|singular|
+microscopio	n
+transplante	n
+danés	adj|Danish|dänisch	n|Dane, Danish|Dänisch, der Däne
+externo	adj
+saturación	n
+lápida	n
+pilla	n|thief, crook|	adj|clever, cheeky, mean|
+intérprete	n
+amateur	adj|amateur|	n|amateur|der Amateur
+manicura	n
+consultor	adj|consulting|	n|consultant|Berater
+centrado	adj
+lisiado	adj
+semanal	adj
+mari	adj|Mari|	n|Mari|
+curación	n
+sequía	n
+cuerdo	adj
+excavación	n
+osa	n
+monto	n
+mero	adj
+persistente	adj
+denegado	adj
+incisión	n
+reclamo	n
+fumado	adj
+zoom	n
+benjamín	n
+computador	adj
+repleto	adj
+idiotez	n
+indicaciones	n
+profesionalmente	adv
+decreto	n
+retrasada	n
+bachillerato	n
+sacudir	v
+desactivar	v
+torpedo	n
+plegaria	n
+zurdo	adj|left-handed|	n|lefty|
+vello	n
+milenio	n
+recluta	n
+diplomática	adj|diplomatic|	n|diplomacy, diplomat|
+bautizo	n
+réplica	n
+mugre	n
+destreza	n
+lujoso	adj
+comino	n
+interrogación	n
+inmobiliaria	adj
+insulina	n
+entretener	v
+liderar	v
+censura	n
+genuino	adj
+abstinencia	n
+musa	n
+válido	adj
+proxeneta	n
+rocío	n
+decorado	adj|decorated|	n|scenery, set, decoration|
+gruesa	n|gross|	adj|thick, fat, wide|
+peluquero	n
+salado	adj
+anulación	n
+descendiente	n
+mezquino	adj
+décima	n|tenth|	adj|tenth|
+procurador	n
+delirando	adj
+pinchazo	n
+gitana	n|gypsy|die Zigeunerin	adj|Gypsy|
+bufón	n
+descomposición	n
+pradera	n
+marfil	n
+madurez	n
+traducir	v
+blindado	adj
+fundadores	n
+contramaestre	n
+cate	n
+barrido	adj|swept|	n|sweep|
+ombligo	n
+rural	adj
+sanidad	n
+vanguardia	n
+honda	n|sling, slingshot|die Schleuder	adj|deep, profound|
+repetición	n
+presentador	n
+indicar	v
+calcetín	n
+bambú	n
+nata	adj|born|	n|cream|die Sahne
+nupcial	adj
+latina	n|Latina|	adj|Italy|
+poblado	adj|populated|	n|settlement|
+escandaloso	adj
+talón	n
+festejar	v
+cachondo	adj
+vertedero	n
+foso	n
+capitalismo	n
+mucama	n
+portugués	adj|Portuguese|portugiesisch	n|Portuguese|Portugiese, Portugiesisch
+pegajoso	adj
+unicornio	n
+solidaridad	n
+cláusula	n
+maleducado	adj
+implante	n
+ambiental	adj
+híbrido	adj|hybrid|hybrid	n|hybrid|der Bastard
+mujeriego	adj|woman, womanly|	n|womanizer|
+game	n
+flotante	adj
+desempleo	n
+apenado	adj
+azafata	n
+astilla	n
+añadido	n
+abdominal	adj
+apunte	n
+garfio	n
+erótico	adj
+crujiente	adj
+demo	n
+matemático	adj|mathematical|mathematisch	n|mathematician|der Mathematiker
+fénix	n
+hipnosis	n
+Hades	n
+horroroso	adj
+Gun	n
+chat	n
+chiquito	adj
+coronación	n
+rugby	n
+sutura	n
+picada	adj|sour, spoiled, rough|	n|peck|
+limpiador	adj|cleaning|	n|cleaner|
+varita	n
+ojeada	n
+homo	adj
+predecible	adj
+geografía	n
+huérfana	n
+descortés	adj
+cantera	n
+oxidado	adj
+inspirador	adj
+charleston	n
+pascal	n
+pantera	n
+instancia	n
+colmena	n
+codos	n
+iniciación	n
+admirar	v
+augusto	adj
+mediterráneo	adj
+sombrío	adj
+herpes	n
+moho	n
+camuflaje	n
+entrepierna	n
+halagado	adj
+ración	n
+manipulado	adj
+auriculares	n
+asaltar	v
+filtración	n
+avaricia	n
+cafetera	n
+cabezota	adj
+provisional	adj
+durmiente	adj|sleeping|	n|sleeper, tie|
+eficiencia	n
+comadreja	n
+elevar	v
+asno	n
+constructor	adj|constructing|	n|builder|
+crónica	n|chronicle|Chronik	adj|chronic|chronisch
+balanza	n
+calzado	n
+vestimenta	n
+trasladar	v
+despliegue	n
+apuntado	adj
+destacamento	n
+fracción	n
+cono	n
+involucrar	v
+itinerario	n
+hydra	n
+sentenciado	adj
+puramente	adv
+belén	n
+discriminación	n
+parcialmente	adv
+asiática	n|Asian|Asiatin	adj|Asian|
+bombilla	n
+western	n
+educar	v
+patrocinador	n
+dictador	n
+viruela	n
+desviar	v
+designado	n
+bazo	n
+ensueño	n
+miniatura	n
+enfermizo	adj
+tormento	n
+desempeño	n
+bollo	n
+especulación	n
+cuidador	n
+heavy	adj
+particulares	n
+ka	n
+mitología	n
+conteo	n
+sustituir	v
+escalada	n
+apéndice	n
+comprometer	v
+insomnio	n
+cianuro	n
+ansias	n
+boulevard	n
+batir	v
+trivial	adj
+esplendor	n
+programar	v
+tapas	n
+venado	n
+productora	n|producer|	adj|producing|
+explotación	n
+fiera	adj|wild|	n|beast|die Bestie, Berserker, der Stier
+algoritmo	n
+masticar	v
+despertador	n
+tuberculosis	n
+enloquecido	adj
+escapatoria	n
+fabricación	n
+soul	n
+inspeccionar	v
+congo	n
+precedente	adj|previous, preceding|	n|precedent|der Präzedenzfall
+guiso	n
+fastidiado	adj
+iluminado	adj|lit|	n|light, lighting, illumination|
+gel	n
+latir	v
+yen	n
+inmersión	n
+jabalí	n
+ahorita	adv
+cristianismo	n
+destello	n
+evangelio	n
+refuerzo	n
+banquillo	n
+rito	n
+malta	n
+swing	n
+lóbulo	n
+descender	v
+perforación	n
+instantánea	n|snapshot, photo|	adj|instantaneous|
+guarnición	n
+tapar	v
+descaro	n
+doméstico	adj
+gurú	n
+entidad	n
+capó	n
+jeringa	n
+cártel	n
+androide	n
+borrachera	n
+aspirar	v
+razonamiento	n
+necio	adj|stubborn, stupid, ignorant|	n|fool|der Narr, das Tor
+apelar	v
+memorable	adj
+urna	n
+coquetear	v
+habitualmente	adv
+novena	n|ninth|	adj|ninth|
+disparate	n
+plató	n
+aneurisma	n
+jubilado	adj|retired|	n|pensioner|
+clientela	n
+viable	adj
+angelito	n
+memo	n|idiot|	adj|silly, stupid|
+dúo	n
+corporativo	adj
+llorón	n|crybaby|	adj|whiny, sniveling, weeping|
+misericordioso	adj
+fa	n
+proteína	n
+sellar	v
+contundente	adj
+jalea	n
+intoxicación	n
+abad	n
+elenco	n
+horriblemente	adv
+canoa	n
+deshonra	n
+mensual	adj
+ambulante	adj
+hinchado	adj|swollen, inflamed, arrogant|	n|inflation|
+prematuro	adj
+moro	n|Moor, Moroccan, Arab|	adj|Moroccan|
+contusión	n
+fontanero	n
+tostado	adj|toasted, brown, tanned|	n|toasting, tan|
+jerez	n
+molecular	adj
+estática	n|static|	adj|static|
+desmayo	n
+renovar	v
+fugaz	adj
+fatiga	n
+carguero	n
+citado	adj
+sucursal	adj|branch|	n|branch, section|die Filiale
+callo	n
+impulsivo	adj
+imponer	v
+cerrojo	n
+componente	n|component, member|das Bauteil, der Bestandteil, die Komponente	adj|component|
+compartimento	n
+inventor	n
+sodio	n
+adquisición	n
+quebrar	v
+tiranía	n
+platillo	n
+cenicero	n
+complacido	adj
+hostilidad	n
+relevo	n
+desertor	n|deserter|der Deserteur	adj|deserting|
+trepar	v
+prodigio	n
+exótico	adj
+gigantesco	adj
+diminuto	adj
+amiguita	n
+preciosidad	n
+queme	n
+torturar	v
+logo	n
+excéntrico	adj
+circulo	n
+títere	n
+nativo	adj
+cerda	n|sow|die Sau	adj|dirty|
+descuido	n
+optimismo	n
+psicótico	adj
+rector	adj|governing, directing|	n|rector|
+malaria	n
+ciudadana	n
+enteramente	adv
+desordenado	adj
+bacteria	n
+dona	n
+fastidiar	v
+debut	n
+saga	n
+superestrella	n
+odioso	adj
+holograma	n
+elite	n
+edades	n
+distinción	n
+heredado	adj
+plomero	n
+biografía	n
+loción	n
+lux	n
+notario	n
+medusa	n
+recrear	v
+paleta	n|popsicle, palette|die Palette	adj|uncouth, ignorant, tasteless|
+gueto	n
+característica	n|characteristic, feature|das Merkmal, das Kennzeichen	adj|typical, characteristic|
+barrer	v
+mouse	n
+alfabeto	n|alphabet|das Alphabet, das Abc	adj|literate|
+traumatismo	n
+pepino	n
+procesado	adj
+mentón	n
+conjetura	n
+superstición	n
+inversa	n
+viral	adj
+sahib	n
+leucemia	n
+alucinación	n
+traductor	adj|translating, translator|	n|translator|der Übersetzer
+borroso	adj
+platino	n
+huiste	n
+inmaduro	adj
+litera	n
+editora	n
+amargado	adj
+jerga	n
+seleccionado	adj
+rígido	adj
+cactus	n
+disculpar	v
+jardinería	n
+cremallera	n
+portón	n
+callejera	n
+esposado	adj|handcuffed|	n|newlywed|
+informático	adj
+simio	n
+inclinación	n
+pastelito	n
+capellán	n
+sobornar	v
+bautismo	n
+gradualmente	adv
+magnifico	adj
+surgir	v
+arrastre	n
+chequear	v
+multimillonario	n
+reemplazado	adj
+exactitud	n
+ruda	n|rue|	adj|rude, rough, crude|
+degenerado	adj|degenerate|	n|degenerate|
+antemano	n
+metanfetamina	n
+tracción	n
+trinidad	n
+adquirido	adj
+conjuro	n
+masajista	n
+azufre	n
+catering	n
+cobardía	n
+australiano	adj|Australian|	n|Australian|der Australier
+citar	v
+nodriza	n
+seriedad	n
+sudeste	n
+indecente	adj
+oasis	n
+chorradas	n
+pedófilo	n
+espinal	adj
+adaptación	n
+expiatorio	adj
+venenoso	adj
+ahogo	n
+contaminado	adj
+dimisión	n
+confidente	n
+barbaridad	n
+yuki	adj|Yuki|	n|Yuki|
+incapacidad	n
+cresta	n
+homosexualidad	n
+cabaret	n
+cumplimiento	n
+pantanos	n
+preferencia	n
+yogurt	n
+desconectar	v
+indispensable	adj
+intravenosa	adj|intravenous|	n|intravenous, IV|
+exagerar	v
+incrustar	v
+sublime	adj
+anarquía	n
+temible	adj
+solemne	adj
+africana	adj
+admiradora	n
+adolescencia	n
+mercancías	n
+fragancia	n
+supervisar	v
+histeria	n
+fotografiar	v
+adorar	v
+equipado	adj
+tórax	n
+pelvis	n
+guitarrista	n
+astucia	n
+reproductor	adj|reproductive|	n|player|der Player
+lomo	n
+vitamina	n
+limite	n
+intersección	n
+prime	n
+diesel	n
+empatía	n
+proporción	n
+delirio	n
+indiferencia	n
+amorío	n
+vibración	n
+renovación	n
+dharma	n
+premeditado	adj
+intrigante	adj
+promover	v
+aterrado	adj
+inflamación	n
+aislar	v
+sudadera	n
+atropello	n
+sádico	adj|sadistic|	n|sadist|der Sadist
+acelerado	adj
+pera	n
+componer	v
+pinza	n
+vigor	n
+bunker	n
+palco	n
+colon	n
+lao	adj|Lao|	n|Lao|
+cutter	n
+maniquí	n
+distraer	v
+play	n
+dron	n
+dentadura	n
+diva	n
+arreglada	n
+aerolínea	n
+competitivo	adj
+modestia	n
+burrito	n
+barranco	n
+sucesión	n
+vagar	v
+desviado	adj
+hackear	v
+exigir	v
+reclutar	v
+trip	n
+calamar	n
+expandir	v
+tocador	n
+hepatitis	n
+excavar	v
+monstruoso	adj
+salvada	n
+párroco	n
+guinea	n
+hallazgo	n
+átomo	n
+cráter	n
+OTAN	n
+minoría	n
+calificación	n
+opresión	n
+machete	n
+bisabuelo	n
+mutación	n
+bobadas	n
+envenenar	v
+incógnito	adj
+codicioso	adj
+bizcocho	n
+abundante	adj
+imitador	adj|imitating|	n|copycat, wannabe, impersonator|
+suroeste	n
+bateador	n
+Blancanieves	n
+densidad	n
+atorado	adj
+calcio	n
+cerámica	n
+panadero	n
+egoísmo	n
+alfiler	n
+billón	n
+injustamente	adv
+torbellino	n
+clavar	v
+crianza	n
+instantáneamente	adv
+minero	adj|mining|	n|miner|der Kumpel, der Bergmann, der Knappe
+caracol	n
+dominó	n
+silvestre	adj
+camping	n
+mail	n
+brigadier	n
+malgastar	v
+rivera	n
+secadora	n|dryer|der Trockner	adj|drying, dryer|
+detenidamente	adv
+magnate	n
+sanatorio	n
+lobby	n
+rigor	n
+reja	n
+decepcionar	v
+camionero	n
+sabueso	n
+estimada	adj
+encadenado	adj
+verbal	adj|verbal|	n|verbal|
+titán	n
+temblor	n
+hebreo	adj|Hebrew|hebräisch	n|Hebrew|Hebräisch, der Hebräer
+frigorífico	adj|refrigerated|	n|refrigerator|
+casanova	n
+valija	n
+regalito	n
+dependiente	adj|dependent|abhängig	n|clerk|der Verkäufer
+correccional	adj
+tripa	n
+TeX	n
+sometido	adj
+superioridad	n
+vencedor	adj|winning, conquering, defeating|	n|winner, victor|Sieger
+diariamente	adv
+toto	n
+intolerable	adj
+hipotéticamente	adv
+mecha	n
+guantera	n
+evasión	n
+bambi	n
+belga	adj|Belgian|	n|Belgian|der Belgier
+Holocausto	n
+holocausto	n
+sinfonía	n
+decorar	v
+serenidad	n
+ancha	adj
+nitrógeno	n
+provocación	n
+dictadura	n
+bat	n
+tofu	n
+propulsión	n
+puñalada	n
+estadía	n
+detallado	adj
+desperdiciado	adj
+reflexión	n
+bengala	n
+mercenario	adj|hired|	n|mercenary|der Söldner
+gnomo	n
+oliva	n
+simular	v
+garza	n
+alcaldesa	n
+favorable	adj
+cooperativa	n|cooperative|	adj|cooperative|
+elaborado	adj
+referente	adj|referring|	n|idol, inspiration|
+flotar	v
+colesterol	n
+pajar	n
+apache	n
+perjurio	n
+imparcial	adj
+pezón	n
+gubernamental	adj
+majo	adj
+inolvidable	adj
+inhumano	adj
+impreso	adj|printed|	n|printout|der Druck
+hormigón	n
+devastador	adj
+continental	adj
+primitiva	adj
+desempleado	adj|unemployed|	n|unemployed|Arbeitsloser
+balazo	n
+sustento	n
+furgón	n
+deportista	n
+exorcismo	n
+antojo	n
+apreciado	adj
+compás	n
+flaca	n|girlfriend|	adj|skinny, thin, slim|
+nominado	adj|nominated|	n|nominee|
+disponer	v
+concejo	n
+buitre	n
+rodante	adj
+trucha	n
+liebre	n
+ligado	n
+úlcera	n
+irritable	adj
+casta	n
+deslumbrante	adj
+reconsiderar	v
+activista	adj|activist|	n|activist|
+grandullón	adj
+bol	n
+purgatorio	n
+casting	n
+cochero	n
+sobrecarga	n
+fascinado	adj
+conmovido	adj
+mesero	n
+agitar	v
+foca	n
+suertudo	adj|lucky|	n||der Glückspilz
+transfusión	n
+heladera	n
+enfriar	v
+restauración	n
+cupido	n
+ecuador	n
+oráculo	n
+textura	n
+casilla	n
+erudito	adj|learned|	n|scholar|der Gelehrte
+comprobación	n
+amargura	n
+administrar	v
+intelecto	n
+afirmar	v
+competidor	adj|competing|	n|competitor|der Konkurrent
+brusco	adj
+clínico	adj|clinical|klinisch	n|physician|
+coalición	n
+soñador	adj|dreaming|	n|dreamer|der Träumer
+impresora	n
+viudo	adj|widowed, dowager|verwitwet	n|widower, widow|
+incremento	n
+Vulcano	n
+obediente	adj
+vertebral	adj
+adorno	n
+pelirrojo	adj|redheaded|	n|redhead|
+obstinado	adj
+perturbador	adj|disturbing, unsettling|	n|troublemaker|
+guion	n
+travesía	n
+rabioso	adj
+malestar	n
+involuntario	adj
+revolucionaria	n
+inmóvil	adj
+aproximación	n
+vasto	adj
+saborear	v
+alternativo	adj
+paramédico	n
+cowboy	n
+sujetar	v
+interacción	n
+prójimo	n
+living	n
+Génesis	n
+génesis	n
+eslabón	n
+budista	adj|Buddhist|	n|Buddhist|
+auditorio	n
+recomendar	v
+intermedio	adj|intermediate|	n|intermission|
+traumático	adj
+deshonesto	adj
+curro	n|job, work|	adj|handsome|
+inicialmente	adv
+prefecto	n
+funcional	adj
+diplomacia	n
+sífilis	n
+desconcertante	adj
+penoso	adj
+travesuras	n
+susceptible	adj
+espagueti	n
+reforzar	v
+scooter	n
+pergamino	n
+farmacéutico	adj|pharmaceutical|	n|pharmacist|der Apotheker
+espectador	n
+inmigrante	adj|immigrant|	n|immigrant|
+errante	adj
+bocazas	n
+retórica	n
+pintalabios	n
+vicario	n
+fango	n
+ale	n
+cisco	n
+épico	adj
+heces	n
+aras	n
+contratiempo	n
+clasificación	n
+iceberg	n
+sabotear	v
+melocotón	n
+póster	n
+box	n
+discípulo	n
+posar	v
+genocidio	n
+jefatura	n
+hábitat	n
+encubrir	v
+destacado	adj
+confrontación	n
+indefinidamente	adv
+maternal	adj
+incertidumbre	n
+farmacéutica	n|pharmacist|	adj|pharmaceutical|
+consola	n
+guionista	n
+asombro	n
+gángster	n
+suavidad	n
+reencarnación	n
+anotación	n
+repetidamente	adv
+cripta	n
+cósmico	adj
+arpía	n
+potasio	n
+gobernante	adj|ruling|	n|ruler, leader|Herrscher
+genialidad	n
+anonimato	n
+vagamente	adv
+suposiciones	n
+jirafa	n
+ogro	n
+caballito	n
+hit	n
+ordenada	adj
+elfo	n
+envolver	v
+irreal	adj
+rebote	n
+sueno	n
+constancia	n
+agitación	n
+integral	adj|whole, integral, brown|	n|integral|
+licenciado	adj|licensed|	n|bachelor|der Rechtsanwalt
+opinar	v
+gringo	n|American|der Ami, Gringo	adj|American|
+baterista	n
+valido	adj|believed, valued, favored|	n|valued, favored|
+demandado	n
+desapercibido	adj
+hazaña	n
+parcela	n
+encierro	n
+bombardero	adj|bombing|	n|bomber|der Bomber
+soportado	adj
+dardo	n
+sereno	adj|serene, calm|gelassen, gefasst, heiter	n|elements, dew|
+sandía	n
+tramo	n
+remar	v
+senda	n
+hocico	n
+capitalista	adj|capitalist|	n|capitalist|
+socialmente	adv
+vibra	n
+puma	n
+entrometido	adj|nosy, intrusive|	n|busybody|Störenfried
+burocracia	n
+demolición	n
+regente	n
+freír	v
+puntaje	n
+silenciosamente	adv
+concepción	n
+tiza	n
+temporizador	n
+espantapájaros	n
+célebre	adj
+inversor	n
+feminista	adj|feminist|	n|feminist|Feministin
+cochera	n
+absorber	v
+aportar	v
+calentador	n|boiler, heater|	adj|warming, heating|
+sarcástico	adj
+kan	n
+fúnebre	adj
+pintada	n
+hipocresía	n
+decadencia	n
+urbano	adj
+agregado	n
+gratuito	adj
+grillo	n
+adelantar	v
+acecho	n
+nasal	adj|nasal|	n|nasal|
+extraoficialmente	adv
+impermeable	adj|waterproof|abstoßend	n|raincoat|
+ladra	n
+descontento	adj|unhappy|	n|discontent|die Unzufriedenheit, Unmut
+perrera	n
+polen	n
+vendedora	n
+alardear	v
+mojar	v
+impertinente	adj
+videojuego	n
+intimidar	v
+zelda	n
+sustituta	n
+mortalidad	n
+frita	adj|fried|	n|glaze|
+consumido	adj
+viagra	n
+combinar	v
+sociópata	n
+abusado	adj
+concebir	v
+satelital	adj
+épica	adj
+virtualmente	adv
+inquisición	n
+deletrear	v
+bermudas	n
+radiador	n
+notificación	n
+desacato	n
+incienso	n
+avalancha	n
+jeque	n
+elemental	adj|elemental|grundlegend	n|elemental|
+óxido	n
+pedacito	n
+psicosis	n
+diversidad	n
+pancho	adj
+major	n
+concesión	n
+lama	n
+percibo	n
+indudablemente	adv
+inesperadamente	adv
+fabricado	adj
+protestante	adj|Protestant|	n|Protestant|
+concentrar	v
+violentamente	adv
+pastelería	n
+portaaviones	n
+campanilla	n
+esquivar	v
+pubertad	n
+silbido	n
+mujerzuela	n
+andén	n
+bacalao	n
+vaina	n
+esquizofrenia	n
+incentivo	n
+clip	n
+diámetro	n
+modificado	adj
+lino	n
+incendiar	v
+ferretería	n
+guardabosques	n
+vértigo	n
+ámbar	adj|amber|	n|amber|der Bernstein
+próstata	n
+turbo	adj|turbo|	n|turbo|
+publicista	n
+agitada	adj
+encubrimiento	n
+corresponsal	n
+sidra	n
+espécimen	n
+toledo	n
+monada	n
+marciano	adj|odd, Martian, bizarre|	n|Martian, alien, extraterrestrial|Marsianer
+asesoramiento	n
+tempestad	n
+glamour	n
+olímpico	adj|total, Olympic, utter|	n|Olympian|
+ubicar	v
+escapada	n|escape|	adj|runaway|
+fértil	adj
+placentero	adj
+arrecife	n
+preñada	n
+intrusión	n
+lienzo	n
+ginecólogo	n
+zarpar	v
+iluminar	v
+enana	n
+influir	v
+colonial	adj
+desván	n
+vajilla	n
+canario	adj|of, Spain|	n|canary, Spain|der Kanarienvogel
+altercado	n
+tostadora	n
+candidatura	n
+estela	n
+estragos	n
+pesimista	adj|pessimistic|pessimistisch	n|pessimist|Pessimist
+incrementar	v
+ofenda	n
+confort	n
+face	n
+inválido	adj
+domo	n
+cubano	adj
+partícula	n
+leona	n
+festivo	adj|festive|gehoben	n|holiday|
+cesto	n
+dique	n
+moralmente	adv
+vocal	n|vowel|	adj|vocal|
+jugoso	adj
+fundamento	n
+guarra	n|pig|	adj|filthy, dirty|
+espontáneo	adj
+fulana	n
+pudín	n
+contraste	n
+metano	n
+cocido	adj|cooked, sore|gar, gekocht	n|stew|der Eintopf
+santificado	adj
+abadía	n
+detonación	n
+desodorante	n
+relevancia	n
+gratificante	adj
+stand	n
+fiasco	n
+humildemente	adv
+defectuoso	adj
+ceguera	n
+cabecera	n
+procesión	n
+estallido	n
+levantamiento	n
+paladar	n
+chorro	n
+curiosamente	adv
+ría	n
+caseta	n
+escaneo	n
+guillotina	n
+deducir	v
+envejecido	adj
+irónicamente	adv
+energética	adj
+terrorífico	adj
+vandalismo	n
+intencionalmente	adv
+nebulosa	n
+hinchazón	n
+conveniencia	n
+motivado	adj
+secar	v
+bombardear	v
+intensamente	adv
+cirujana	n
+embustero	adj|lying|	n|liar, deceiver, fraud|der Lügner
+infraestructura	n
+bucle	n
+liquidar	v
+paranormal	adj
+afición	n
+tardo	adj
+milagroso	adj
+ceño	n
+orador	n
+sacudida	n|shock, jolt|	adj|determined, resolute|
+severamente	adv
+impedido	adj
+coincidir	v
+paradoja	n
+predicción	n
+manantial	n|spring|der Born	adj|emanating|
+exterminar	v
+joyero	n
+tranquilizante	adj|soothing, relaxing|	n|tranquilizer|
+voladora	adj
+ilustre	adj
+weber	n
+especializado	adj
+gráficos	n
+rinoceronte	n
+ruiseñor	n
+busto	n
+clandestino	adj
+solemnemente	adv
+SMS	n
+sms	n
+anticipación	n
+metralla	n
+refinado	adj
+compartimiento	n
+cuadrilla	n
+inclinado	adj
+alcoba	n
+babilonia	n
+respetuoso	adj
+pija	n|snob|	adj|snobby, posh|
+gentileza	n
+relativo	adj
+temerario	adj|reckless, foolhardy, rash|leichtsinnig	n|daredevil|
+electricista	n
+listillo	n
+indigno	adj
+aprovechado	adj
+aventurero	adj|adventurous|	n|adventurer|der Abenteurer
+obsesivo	adj
+obsceno	adj
+maestría	n
+pin	n
+compasivo	adj
+abrumador	adj
+aceleración	n
+escote	n
+boludo	adj|stupid, lazy, wealthy|	n|dude, mate, bro|
+jugadora	n
+cavidad	n
+repulsivo	adj
+penetración	n
+bancario	n
+prescripción	n
+asfalto	n
+revuelto	adj
+emparedado	n
+imparable	adj
+potro	n
+infidelidad	n
+temido	adj
+educativo	adj
+ajeno	adj
+guiado	adj
+moco	n
+túnica	n
+artritis	n
+gigantesca	adj
+cacharro	n
+aparentar	v
+trinchera	n
+elogio	n
+tardanza	n
+podre	n
+xi	n
+infalible	adj
+helio	n
+cómic	n
+cantinero	n
+beisbol	n
+cosméticos	n
+rouge	n
+precipitado	adj
+puñal	n
+conversión	n
+investigadora	n
+hermosura	n
+caverna	n
+místico	adj|mystical|	n|mystic|
+surfear	v
+acuático	adj
+inexplicable	adj
+inframundo	n
+ágil	adj
+fideicomiso	n
+dotado	adj
+realización	n
+divorciar	v
+polaca	n
+granito	n
+quark	n
+gramo	n
+talismán	n
+antelación	n
+centinela	n
+combinado	adj|combined|	n|cocktail|
+hematoma	n
+segmento	n
+embrague	n
+sim	n
+pelado	adj|hairless, peeled, bald|	n|child|der Knopf
+resentido	adj
+presumido	adj|conceited, arrogant|arrogant, eingebildet	n|show-off|der Angeber
+halo	n
+antaño	adv|formerly|einst	n|yore|
+seductor	adj|seductive|verführerisch	n|seducer|
+jaqueca	n
+narcisista	adj|narcissistic|	n|narcissist|
+abuelito	n
+lidia	n
+contrabandista	n
+reconciliación	n
+cochecito	n
+llamativo	adj
+toxina	n
+pegajosa	adj
+desastroso	adj
+sarpullido	n
+senior	n
+poético	adj
+consumidor	n
+situado	adj
+nublado	adj
+trastornado	adj
+soprano	n
+bulldog	n
+doblado	adj
+jockey	n
+problemita	n
+rehacer	v
+asombrado	adj
+susurro	n
+amnistía	n
+bucear	v
+tutora	n
+cartucho	n
+prohibir	v
+gallinero	n
+recitar	v
+ideología	n
+prudencia	n
+franquicia	n
+complicación	n
+gremio	n
+indicador	adj|indicating, signaling|	n|indicator|die Anzeige
+inquietud	n
+infracción	n
+abertura	n
+loto	n
+problemática	adj|problem, problematic, troublesome|	n|problematic|
+visuales	adj
+electo	adj
+estímulo	n
+renal	adj
+añicos	n
+literal	adj
+ultrasonido	n
+rotura	n
+funk	n
+ráfaga	n
+gore	n|gore, splatter|	adj|gore, splatter|
+histérico	adj
+indigente	adj|needy|	n|pauper|
+coágulo	n
+firmeza	n
+craneal	adj
+vicioso	adj
+conquistador	adj|winning, conquering|	n|conqueror|der Eroberer
+troll	n
+abrumado	adj
+detonar	v
+dióxido	n
+travesura	n
+quarterback	n
+teóricamente	adv
+camarón	n
+maldecir	v
+MIT	n
+epinefrina	n
+chimpancé	n
+bautista	n|baptist|Täufer	adj|retarded, retard|
+irrespetuoso	adj
+banjo	n
+telefonear	v
+lubricante	n
+pique	n
+pretendiente	adj|aspiring|	n|suitor, pretender, applicant|
+aseo	n
+Corán	n
+cloaca	n
+gerencia	n
+caparazón	n
+duplicado	adj|duplicate|	n|duplicate|das Duplikat
+florecer	v
+emotivo	adj
+esgrima	n
+barricada	n
+península	n
+tacón	n
+calva	adj|bald, bare|	n|clearing|die Glatze
+heredar	v
+recolectar	v
+rentable	adj
+lanzadera	n
+atasco	n
+devuelta	n
+lapicera	n
+óptica	n|optics, perspective|Optik	adj|optical, optic|
+fulano	n
+incursión	n
+empleador	n
+popó	n
+hinchada	adj|swollen, inflamed, arrogant|	n|supporters|
+nombramiento	n
+facilitar	v
+estética	n
+pío	n|chirp, cheep|	adj|pious|
+escaparate	n
+rene	n
+chorlito	n
+interceptar	v
+descafeinado	n
+colateral	adj
+prótesis	n
+incondicional	adj
+porra	n
+incompetencia	n
+excremento	n
+próximamente	adv
+enmascarado	adj
+recreación	n
+fije	adj
+mariscos	n
+desafiante	adj|defiant, challenging|	n|challenge|
+procesamiento	n
+baraja	n
+vinculado	adj
+geometría	n
+tenebroso	adj
+indignante	adj
+hablador	adj|talkative|	n|talker, speaker|
+váter	n
+cobrado	adj
+Comuna	n
+comuna	n
+pacíficamente	adv
+derramado	adj
+fregar	v
+cableado	n
+vendaje	n
+computación	n
+denso	adj
+halagador	adj
+muchedumbre	n
+falsificar	v
+rubí	n
+monarca	n
+derrumbe	n
+misteriosamente	adv
+fascinación	n
+rain	n
+nado	n
+aguantado	adj
+empresarial	adj
+yuan	n
+peligrosamente	adv
+Neptuno	n
+mujercita	n
+testosterona	n
+configuración	n
+touchdown	n
+supermán	n
+democrático	adj
+insuficiencia	n
+zeta	n
+enchufe	n
+vestidor	n
+cerilla	n
+enciclopedia	n
+guardarropa	n
+aguardiente	n
+atlas	n
+break	n
+proyector	n
+canso	adj
+camarógrafo	n
+guiño	n
+sureste	n
+inflación	n
+visado	n
+colosal	adj
+insultante	adj
+yin	n
+fausto	adj
+debidamente	adv
+jurada	n
+meditar	v
+crepúsculo	n
+repollo	n
+merienda	n
+derrocar	v
+distribuir	v
+verificación	n
+corrida	n|bullfight, run, sprint|der Lauf, das Rennen, Stierkampf	adj|decent, good, generous|
+maniático	n|maniac|	adj|crazy, cranky, fussy|
+escéptico	adj|skeptical|skeptisch	n|skeptic|der Skeptiker
+psicóloga	n
+absolución	n
+prior	n
+aorta	n
+esforzado	adj
+recortar	v
+party	n
+suplicar	v
+aturdido	adj
+tijera	n
+perjudicial	adj
+autodestrucción	n
+aya	n
+platón	n
+admirado	adj
+nacionalidad	n
+desconfianza	n
+rivalidad	n
+friki	adj|freaky, nerdy|	n|freak, geek, nerd|der Freak
+historiador	n
+digerir	v
+condominio	n
+tibio	adj
+proctor	n
+estantería	n
+pediatra	n
+tanga	n
+estirado	adj|snooty, stretched, stuck-up|herablassend	n|stretch|
+limbo	n
+pretencioso	adj
+vengador	n
+indirecta	n
+accesible	adj
+creces	n
+desembarco	n
+interesar	v
+cebra	n
+holgazán	adj|loafing|faul	n|loafer, lazybones, slacker|
+saldar	v
+lacayo	n
+mercadería	n
+delincuencia	n
+unánime	adj
+blasfemia	n
+anticipado	adj
+ventura	n
+discapacidad	n
+abominación	n
+elle	n
+cascabel	n
+derramamiento	n
+devastado	adj
+mueble	n
+fascismo	n
+proyectil	n
+plutonio	n
+avería	n
+observatorio	n
+hard	adj
+peregrino	adj|traveling, foreign, wandering|	n|pilgrim|der Pilger
+horizontal	adj
+alineación	n
+cabronazo	n
+tapón	n
+lavanda	n
+administrativo	adj
+bañado	n
+acosar	v
+monarquía	n
+cacao	n
+instrumental	adj
+arquero	n
+complicidad	n
+lloriquear	v
+extraordinariamente	adv
+ecografía	n
+cupón	n
+controversia	n
+trailer	n
+miau	n
+rebeca	n
+mangos	n
+papelera	n
+pizzería	n
+déficit	n
+porvenir	n
+sembrar	v
+manojo	n
+respirador	n
+brasileño	adj|Brazilian|	n|Brazilian|der Brasilianer
+campesina	n
+doctrina	n
+columpio	n
+poni	n
+senil	adj
+renegado	n
+porte	n
+cojín	n
+difamación	n
+seducción	n
+despacito	adv
+veterinaria	adj|veterinary|	n|veterinarian|
+melancolía	n
+providencia	n
+naufragio	n
+liviano	adj|light|	n|lung|
+desenterrar	v
+cortejo	n
+mora	n
+coreana	n|Korean|	adj|Korean|
+sioux	adj|Sioux|	n|Sioux|
+retrospectiva	n
+pinchado	adj|punctured|	n|stab|
+tap	n
+influyente	adj
+mánager	n
+chusma	n
+estéreo	adj|stereo|	n|stereo|
+sorteo	n
+ocasional	adj
+reproducir	v
+demorar	v
+descendencia	n
+ro	n
+estrellado	adj
+proximidad	n
+burger	n
+shorts	n
+predicar	v
+crazy	adj
+definido	adj
+luminoso	adj
+promotor	adj|promoting|	n|promoter|
+seguidor	n
+saltamontes	n
+castellano	n
+arsénico	n
+gozo	n
+intencional	adj
+penicilina	n
+obrera	n
+empeñado	adj
+sociable	adj
+cachemira	n
+herederos	n
+ministra	n
+próspero	adj
+alarmante	adj
+pandillero	n
+palabrotas	n
+rascacielos	n
+armería	n
+igualar	v
+delatar	v
+cetro	n
+palermo	adj
+momentito	n
+ubicado	adj
+cesárea	n
+batear	v
+colecta	n
+rufián	n
+engordar	v
+indicación	n
+prejuicio	n
+patriotismo	n
+instantáneo	adj
+dimitir	v
+mística	n|mystic|	adj|mystical|
+reembolso	n
+jerarquía	n
+especia	n
+hemisferio	n
+cuadrada	adj
+indulgente	adj
+castidad	n
+residuo	n
+coherente	adj
+insolencia	n
+glaciar	n
+oleada	n
+polígrafo	n
+bañador	n
+oporto	n
+caño	n
+spring	n
+calambre	n
+culata	n
+cuarteto	n
+expectativa	n
+carisma	n
+alteración	n
+preventiva	adj
+loft	n
+apasionante	adj
+colado	adj
+recámara	n
+impaciencia	n
+loquero	n
+rizado	adj|curly|	n|curls, curly|
+alegremente	adv
+lavadero	n
+monopolio	n
+cabellera	n
+positivamente	adv
+reversa	n
+peaje	n
+dominación	n
+capuchino	n
+erótica	n|eroticism, erotica|	adj|erotic|
+horrendo	adj
+safari	n
+ensuciar	v
+alejamiento	n
+lucio	n|pike|der Hecht	adj|bright|
+adoptivo	adj
+matador	n
+productivo	adj
+cilindro	n
+embrujado	adj
+comodoro	n
+concursante	adj|competing|	n|contestant|
+transcripción	n
+estuche	n
+nominación	n
+embajadora	n
+pulsar	v
+clóset	n
+pecera	n
+navío	n
+improvisación	n
+cornudo	adj|horned, deceived|	n|cuckold|der Elch
+link	n
+devolución	n
+descansado	adj
+infinitamente	adv
+resucitado	n
+sanitario	adj|sanitary|	n|toilet|
+manitas	n
+ramen	n
+perspicaz	adj
+plus	n
+exageración	n
+rebanada	n
+andante	adj|walking|	n|walker|
+corcho	n
+boli	n
+liquidación	n
+bypass	n
+énfasis	n
+tau	n
+recorte	n
+aplaudir	v
+inspirar	v
+sureño	adj
+ladrar	v
+dudoso	adj
+fluir	v
+gozar	v
+indulto	n
+manualmente	adv
+llanta	n
+asa	n
+ultimátum	n
+escaso	adj
+estimación	n
+sor	n
+crash	n
+impotencia	n
+participante	adj|participating|	n|participant|
+cuco	n|cuckoo, bogeyman|der Kuckuck	adj|cunning, clever, cute|
+húngaro	adj|Hungarian|ungarisch	n|Hungarian, Rom, Gypsy|Ungarisch
+murmullo	n
+Goliat	n
+goliat	n
+peña	n
+señalado	adj
+compostura	n
+antibalas	adj
+bug	n
+batida	n|beating, raid, search|die Razzia	adj|shot|
+ordenanza	n
+bajada	n|descent, drop|der Abgang, der Abstieg	adj|peasant, rustic|
+gradas	n
+palomo	n
+superiora	adj
+trizas	n
+agrícola	adj
+aliada	n
+carretilla	n
+cajita	n
+gaviota	n
+frambuesa	n
+ortografía	n
+madurado	adj
+idealista	adj|idealistic|	n|idealist|der Idealist
+eficacia	n
+ciudadanía	n
+represión	n
+orquídea	n
+refugiado	adj
+madriguera	n
+mamón	adj|sucking|	n|papaya, cocksucker, sucker|der Säufer, das Muttersöhnchen
+insistente	adj
+leñador	n
+ámbito	n
+violinista	n
+bip	n
+inventos	n
+ilimitado	adj
+franja	n
+siniestra	adj
+suspense	n
+progresar	v
+inevitablemente	adv
+felicitar	v
+primario	adj
+voltaje	n
+capacitado	adj
+preferible	adj|preferable|	adv|preferably|
+misionero	adj|of|	n|missionary|Missionar
+quirúrgico	adj
+imponente	adj
+debatir	v
+simbólico	adj
+pit	n
+viga	n
+diferenciar	v
+audacia	n
+porrista	n
+muela	n
+hurto	n
+tsunami	n
+tejer	v
+adoración	n
+residencial	adj
+borrón	n
+luche	n
+misha	n
+coñazo	n
+formato	n
+científicamente	adv
+intimidante	adj
+desechable	adj
+centeno	n|rye|Roggen	adj|hundredth|
+catéter	n
+blackjack	n
+vaginal	adj
+coreografía	n
+adaptado	adj
+putada	n
+status	n
+cautela	n
+samba	n
+concluyente	adj
+patología	n
+bondadoso	adj
+sobriedad	n
+repercusiones	n
+chuleta	n
+estrangular	v
+tapado	adj
+rapidito	n
+asistenta	n
+anteayer	adv
+hernia	n
+quejar	v
+fusible	n
+aeródromo	n
+abono	n
+justificación	n
+retro	adj
+tajada	n
+reptil	adj|reptilian|	n|reptile|das Reptil
+caligrafía	n
+brandi	n
+husmear	v
+pionero	adj|pioneering|	n|pioneer|der Pionier
+arrasar	v
+anarquista	n
+evadir	v
+astronomía	n
+hachís	n
+mástil	n
+lejía	n
+sintonía	n
+detección	n
+cepa	n
+mechero	n
+socialismo	n
+iraní	adj|Iranian|	n|Iranian|der Iraner
+barbería	n
+cineasta	n
+cómica	n|comedian|	adj|funny, comedic, comical|
+chamán	n
+circunstancial	adj
+comunicador	n
+impensable	adj
+extradición	n
+enamorar	v
+biberón	n
+cuneta	n
+disminuido	adj
+proporcionado	adj
+conjeturas	n
+anécdota	n
+tecnológico	adj
+rasgo	n
+refrán	n
+fumador	adj|smoking|	n|smoker|Raucher
+diestro	adj|right-handed, right, right-hand|geschickt, gewandt	n|bullfighter, righty|
+fijación	n
+relax	n
+intimidación	n
+pedal	n
+escobar	v
+gang	n
+diálisis	n
+vibrador	n
+simultáneamente	adv
+sketch	n
+institutriz	n
+visibilidad	n
+reabrir	v
+papilla	n
+trampolín	n
+complejidad	n
+considerablemente	adv
+erróneo	adj
+aerosol	n
+titanio	n
+cajera	n
+ceja	n
+diseñadora	n
+albedrío	n
+diluvio	n
+agresividad	n
+gráfica	n|graph, graphic|	adj|graphic|
+solterona	n
+errado	adj
+fanfarrón	n
+hazmerreír	n
+chic	adj|chic|schick, flott	n|chic|
+heroísmo	n
+eslogan	n
+paño	n
+delirante	adj
+ignición	n
+emisario	n
+amish	adj|Amish|	n|Amish|
+anulado	adj
+alcoholismo	n
+hélice	n
+presagio	n
+tinte	n
+respetuosamente	adv
+cannabis	n
+camp	n
+yeti	n
+carnal	adj
+tablón	n
+víveres	n
+escocesa	adj
+claxon	n
+still	n
+atletismo	n
+tropezar	v
+Versalles	n
+vasija	n
+pagano	adj|pagan|	n|pagan|die Heide
+conservación	n
+goteo	n
+indestructible	adj
+cubículo	n
+cojonudo	adj
+alegato	n
+aleatorio	adj
+lego	adj|lay, ignorant|	n|layman|Laie
+clavícula	n
+prendido	adj
+persa	adj|Persian|	n|Persian|der Perser
+vietnamita	adj|Vietnamese|vietnamesisch	n|Vietnamese|Vietnamesisch
+agricultor	adj|agricultural|	n|farmer|der Bauer
+vegetación	n
+neural	adj
+hámster	n
+graduados	n
+brócoli	n
+trasto	n
+todoterreno	adj|off-road|	n|ATV|der Geländewagen
+gorrión	n
+rapto	n
+lastre	n
+ardor	n
+clérigo	n
+chucho	n
+anguila	n
+cómodamente	adv
+enredado	adj
+acierto	n
+primordial	adj
+manipulador	adj|manipulative|	n|manipulator|
+embarcar	v
+benefactor	n
+embarcación	n
+cabrona	n
+lanzada	adj
+bipolar	adj
+travesti	n
+restringido	adj
+limitar	v
+antimateria	n
+horóscopo	n
+verja	n
+activación	n
+patrullar	v
+budín	n
+cháchara	n
+desilusión	n
+legislación	n
+silbar	v
+fallido	adj
+automovilístico	adj
+rejilla	n
+orificio	n
+temeroso	adj
+derretido	adj|melted, lovesick|	n|concrete|
+abominable	adj
+recobrar	v
+trazar	v
+silba	n
+analogía	n
+vasco	adj|Basque|	n|Basque|
+apareamiento	n
+almacenar	v
+ingrato	adj|thankless, ungrateful|	n|ingrate|
+éter	n
+revuelo	n
+fertilizante	n
+estilista	n
+novelista	n
+gluten	n
+deducción	n
+astillero	n
+convocar	v
+gobernadora	n|governor|	adj|governing|
+trastos	n
+ping-pong	n
+plural	adj|plural, multiple|	n|plural|der Plural, Mehrzahl
+inservible	adj
+panecillo	n
+planchar	v
+restablecer	v
+impenetrable	adj
+meteoro	n
+gramática	n
+enfocado	adj
+sari	n
+hambruna	n
+chivato	n
+locomotora	n
+god	adj
+escurridizo	adj
+abanico	n
+destacar	v
+sostenido	adj
+proverbio	n
+cualificado	adj
+desolado	adj
+lucro	n
+hipódromo	n
+básquetbol	n
+meticuloso	adj
+acariciar	v
+incierto	adj
+portar	v
+rapero	adj|rap|	n|rapper|
+inhalador	n
+prevención	n
+ostra	n
+quijote	n
+insensato	adj
+gonorrea	n
+perjudicar	v
+saldo	n
+pal	n
+variación	n
+álgebra	n
+justificado	adj
+stock	n
+gánster	n
+lechero	adj|milky, dairy|	n|milkman|Milchmann
+presuntuoso	adj
+desagradecido	adj
+aplazamiento	n
+nadador	n
+medina	n
+averiado	adj
+restante	adj|remaining|übrig	n|remnant|
+salina	adj
+cloro	n
+disturbio	n
+municipio	n
+líquida	n
+colorido	adj|colored, coloured|bunt	n|color, coloring|
+seleccionar	v
+indignación	n
+escarlata	n|scarlet|	adj|scarlet|
+ansia	n
+bastar	v
+atracar	v
+gaza	n
+sésamo	n
+radiología	n
+masturbación	n
+aptitud	n
+asaltante	n
+reclamación	n
+osado	adj
+tino	n
+pickles	n
+incompleto	adj
+zapatero	adj|tough, undercooked|zäh	n|shoemaker, cobbler|der Schuster
+expensas	n
+desactivado	adj
+compuesta	adj|compound, composite|	n|composite|
+acordeón	n
+inundado	adj
+estratégico	adj
+follón	adj|lazy|	n|dud|
+ciegamente	adv
+actualizar	v
+avestruz	n
+púbico	adj
+negociador	n
+rosquilla	n
+entretanto	adv|meanwhile|inzwischen, mittlerweile, derweil	n|meantime|
+hardware	n
+parachoques	n
+primarias	n
+kill	n
+sumar	v
+asedio	n
+secretaría	n
+visón	n
+spot	n
+intocable	adj|untouchable|	n|untouchable|
+sexi	adj
+fingido	adj
+brother	n
+bizarro	adj
+concubina	n
+impune	adj
+estatuto	n
+ciruela	n
+repisa	n
+kelvin	n
+calculadora	n|calculator|der Rechner, Taschenrechner	adj|calculating|
+bache	n
+nirvana	n
+asimilar	v
+ateo	adj|atheist|	n|atheist|der Atheist, die Heide
+sudoeste	n
+ocaso	n
+especular	adj
+mantel	n
+oval	adj
+chalado	adj|crazy|	n|nut|
+numerito	n
+oruga	n
+maleza	n
+cuestionario	n
+monedero	n
+metete	adj
+excesivamente	adv
+esmalte	n
+primicia	n
+migraña	n
+tallo	n
+caricatura	n
+pelotudo	adj|stupid, naive, idiotic|bescheuert	n|idiot, dumbass, rube|
+inseguridad	n
+amparo	n
+imperativo	adj|imperative|	n|imperative|
+voltear	v
+suela	n
+pilotar	v
+conductora	n
+nicotina	n
+pedestal	n
+imprescindible	adj
+óscar	n
+alocado	adj
+grandulón	adj
+prometidos	n
+literario	adj
+spaghetti	n
+estadística	n
+damasco	n
+primogénito	adj|firstborn|	n|firstborn|
+golpiza	n
+robusto	adj
+Hera	n
+eludir	v
+consentido	adj
+desilusionado	adj
+médium	n
+caucho	n
+mordedura	n
+gamberro	adj
+arpa	n
+fósil	n
+dureza	n
+calmante	adj|relaxing, soothing|	n|painkiller, tranquilizer, sedative|
+fémur	n
+cuántico	adj
+reventado	adj
+torcida	n|wick|	adj|twisted, winding, crooked|
+pincel	n
+planificar	v
+trámites	n
+distintivo	adj|distinctive|ausgeprägt	n|badge|
+Odín	n
+pasajera	n
+sancho	n
+picadura	n
+resplandeciente	adj
+escuadra	n
+insaciable	adj
+pasadizo	n
+put	n
+nulo	adj
+reciclaje	n
+coqueteo	n
+penitenciaría	n
+respiratorio	adj
+pack	n
+néctar	n
+memorizar	v
+escroto	n
+incomparable	adj
+viñedo	n
+ventricular	adj
+evolucionar	v
+gachas	n
+alertar	v
+detergente	adj|detergent|	n|detergent|
+ahumado	adj
+filtrado	n
+hold	n
+aviador	n
+pícaro	adj|cunning, malicious|	n|rogue, rascal|der Racker, der Schelm, der Gauner
+apio	n
+secador	adj|drying, dryer|	n|dryer|
+fricción	n
+emblema	n
+malla	n
+alquitrán	n
+monólogo	n
+infante	n
+confinamiento	n
+estafar	v
+cordial	adj
+bisexual	adj|bisexual|	n|bisexual|
+suplemento	n
+gasa	n
+inimaginable	adj
+persuasión	n
+subestimado	adj
+intrigado	adj
+procedente	adj
+sórdido	adj
+dulcemente	adv
+desatar	v
+patito	n
+llanura	n
+noruego	adj|Norwegian|norwegisch	n|Norwegian|der Norweger, Norwegisch
+pleito	n
+listado	n|listing, list|	adj|listed, enlisted, striped|gestreift
+bitcoin	n
+hilarante	adj
+vikingo	adj
+trompa	n
+prestamista	n
+contradicción	n
+UE	n
+importación	n
+patólogo	n
+contraer	v
+epilepsia	n
+continuidad	n
+conservado	adj
+psicológicamente	adv
+boliche	n
+generosamente	adv
+constelación	n
+auge	n
+desarmar	v
+convertible	adj|convertible|	n|convertible|Cabrio
+faja	n
+musculoso	adj
+postor	n
+hipopótamo	n
+silueta	n
+afro	n
+combustión	n
+arlo	n
+solista	n
+corrupta	adj
+jumbo	adj|jumbo|	n|jumbo|
+meado	n
+tolerante	adj
+ronca	adj
+risotto	n
+requerido	adj
+constitucional	adj
+dorsal	adj|dorsal|	n|ridge|
+estruendo	n
+comendador	n
+encrucijada	n
+ampliamente	adv
+ampolla	n
+twist	n
+termómetro	n
+esparcir	v
+cold	n
+gema	n
+discapacitado	adj
+repertorio	n
+polilla	n
+Anticristo	n
+anticristo	n
+inadmisible	adj
+afeminado	adj
+grilletes	n
+interfaz	n
+dinámico	adj
+mestizo	adj|half-breed|	n|half-breed|
+conservatorio	n
+agotamiento	n
+sabiamente	adv
+mercader	n
+plantilla	n
+chal	n
+pulir	v
+dialecto	n
+lacrosse	n
+cáliz	n
+lavaplatos	n
+enjambre	n
+apoderado	n|guardian|	adj|empowered|
+venida	n
+adrede	adj
+recesión	n
+malísimo	adj
+chapa	n
+treta	n
+torero	n
+boceto	n
+rarito	adj
+carcelero	adj|jail, prison|	n|jailer, warden|
+eufemismo	n
+rally	n
+estimular	v
+burdeos	adj|burgundy|	n|burgundy|
+cerebrito	n
+alijo	n
+sexista	adj|sexist|sexistisch	n|sexist|
+custodio	n
+medicinal	adj
+moderación	n
+bañar	v
+manuela	n
+nato	adj
+montura	n
+remitente	n
+acosado	adj
+Pilates	n
+pilates	n
+llavero	n
+riesgoso	adj
+insuficiente	adj
+transcurso	n
+cisterna	n
+editar	v
+bicarbonato	n
+factible	adj
+envoltorio	n
+conyugal	adj
+dependencia	n
+compresión	n
+mundialmente	adv
+guapísimo	adj
+interestatal	adj
+asentamiento	n
+amarrado	n
+sien	n
+intervalo	n
+disimular	v
+cuadrilátero	n
+secado	n
+mural	adj|mural|	n|mural|
+acumulado	adj
+electromagnético	adj
+enfocar	v
+argumentar	v
+descompuesto	adj
+aflicción	n
+maqueta	n
+desobedecer	v
+ladera	n
+falto	adj
+metabolismo	n
+checa	adj
+gentuza	n
+pediatría	n
+negociable	adj
+cantor	adj|singing|	n|singer|
+reluciente	adj
+sha	n
+cuenco	n
+santiamén	n
+hojalata	n
+arce	n
+arrebatado	adj
+penthouse	n
+clemente	adj
+kimono	n
+velatorio	n
+extracto	n
+riña	n
+intromisión	n
+grotesco	adj
+carburador	n
+desembarcar	v
+prosperar	v
+alentador	adj
+tráiler	n
+cerco	n
+sintético	adj
+coronado	adj
+calidez	n
+moño	n
+consenso	n
+ermitaño	n
+desconcertado	adj
+aloja	n
+after	n
+hechicera	n|sorceress, enchantress|	adj|enchanting, bewitching|
+individualmente	adv
+incomprensible	adj
+tender	v
+estorbo	n
+rugido	n
+chalet	n
+cauteloso	adj
+res	n
+atlético	adj
+domiciliario	adj
+completada	adj
+victorioso	adj
+inadecuado	adj
+fisura	n
+pileta	n
+terrenal	adj
+colaborador	n
+espadachín	n
+malhumorado	adj
+diafragma	n
+sita	adj
+silenciador	n
+palmada	n
+interactuar	v
+deseable	adj
+económicamente	adv
+carótida	n
+armónica	n
+durazno	n
+acomodar	v
+valorar	v
+detestable	adj
+carrusel	n
+florista	n
+elaborar	v
+fresno	n
+lácteos	n
+embarcadero	n
+blunt	n
+patrullero	n
+Odisea	n
+odisea	n
+autora	n
+deterioro	n
+corneta	n
+migajas	n
+verbo	n
+raqueta	n
+galante	adj
+egipcia	adj
+fusilamiento	n
+hostal	n
+mandarín	adj|mandarin|	n|Mandarin|der Mandarin
+imprudencia	n
+medidor	adj|measuring|	n|jigger, meter|
+vector	n
+irritado	adj
+integración	n
+nudista	adj|nudist|	n|nudist|
+ascensión	n
+sumergido	adj
+estimulación	n
+barcaza	n
+emprender	v
+mediano	adj
+tatuado	adj
+estampida	n
+paté	n
+innovación	n
+toga	n
+sen	n
+desnudez	n
+inconcebible	adj
+recolección	n
+lucrativo	adj
+tocadiscos	n
+suprimir	v|to suppress|	n|Delete, delete|
+turbulencia	n
+conejita	n
+desmayar	v
+grupal	adj
+apresurado	adj
+ce	n
+calmo	adj
+picadillo	n
+Nochevieja	n
+raso	n|satin, open, wild|	adj|flat, level|
+forro	n
+facciones	n
+beige	adj|tawny, beige|beige	n|beige|
+bibliotecario	n
+azote	n
+orgullosamente	adv
+futbolista	n
+ballesta	n
+cabelludo	adj
+camaleón	n
+baboso	adj
+ultravioleta	adj
+rareza	n
+bordado	adj|embroidered|	adv|perfectly|	n|embroidery|
+cogida	adj|taken|	n|harvest, taking, tag|
+arnés	n
+velero	n
+esposito	n
+pe	n
+cosechar	v
+capo	n
+exterminador	n
+matutino	adj
+recaída	n
+albañil	n
+sosa	n|soda|	adj|dull|
+subsidio	n
+fotógrafa	n
+tirantes	n
+toxicología	n
+bateo	n
+diabético	adj
+milagrosamente	adv
+conservadora	n
+chakra	n
+iraquí	adj|Iraqi|	n|Iraqi|
+roque	n
+picas	n
+galope	n
+bíblico	adj
+esperarse	adj
+marítimo	adj
+limpiamente	adv
+ofrecimiento	n
+romanticismo	n
+elixir	n
+decorados	n
+bebedor	adj|drinking|	n|drinker|der Säufer
+distorsión	n
+buzo	n
+estrangulador	adj|strangling|	n|strangler, choke|
+rebajas	n
+talle	n
+anime	n
+avergonzar	v
+jazmín	n
+huerta	n
+meca	n
+elevación	n
+donut	n
+mechón	n
+aquelarre	n
+descapotable	n
+manila	n
+innecesariamente	adv
+rutinario	adj
+concretamente	adv
+gravitacional	adj
+vulnerabilidad	n
+chantajear	v
+piñata	n
+leches	adv
+casquillo	n
+frotar	v
+roce	n
+hindi	n
+retrovisor	n
+destructivo	adj
+afligido	adj
+suicidar	v
+elocuente	adj
+térmica	n|thermal|	adj|thermal|
+invocar	v
+kosher	adj
+cabezón	adj
+pollito	n
+duplicar	v
+deportivas	n
+desviación	n
+trébol	n
+cortocircuito	n
+compulsivo	adj
+persuasivo	adj
+talco	n
+cochino	n|pervert|das Schwein	adj|dirty|
+burgués	adj|bourgeois|spießig	n|bourgeois|der Bürger
+parir	v
+desplazamiento	n
+grillos	n
+podio	n
+lagartija	n
+remolino	n
+saquear	v
+auricular	adj|ear, hearing|	n|earpiece, earphones|der Kopfhörer
+visionario	adj|visionary|	n|visionary|der Träumer
+maltrato	n
+telepatía	n
+verdura	n
+turba	n|mob, peat|das Moor	adj|turbo|
+indigestión	n
+clítoris	n
+brownie	n
+block	n
+vórtice	n
+consentir	v
+shake	n
+coordinar	v
+improviso	adj
+hermanastro	n
+hereje	adj|heretic|	n|heretic|der Ketzer
+extenso	adj
+resumir	v
+horripilante	adj
+reanimación	n
+mimado	adj
+icono	n
+turbio	adj
+mortero	n
+vigilia	n
+petrolera	adj
+presunto	adj
+clímax	n
+conmocionado	adj
+pasivo	adj|passive|tatenlos	n|bottom|
+arrebato	n
+Atenea	n
+quebrada	n|gorge, ravine|Klamm	adj|broke, broken, bankrupt|
+hospicio	n
+sarampión	n
+pool	n
+embriaguez	n
+ayuno	adj|fasting|	n|fast, fasting|das Fasten
+habladurías	n
+cautiverio	n
+parlante	n|speaker|der Lautsprecher	adj|speaking, talkative|
+samaritano	adj|Samaritan|	n|Samaritan|der Samariter
+almeja	n
+faena	n
+caber	v
+rodear	v
+reiniciar	v
+malicia	n
+pay	n
+servidumbre	n
+maltratado	adj
+gilipollez	n
+acertar	v
+silicona	n
+autenticidad	n
+binoculares	n
+paisano	n
+oyente	adj|hearing|	n|listener|
+congelación	n
+chequera	n
+páncreas	n
+morro	n
+hamaca	n
+suavizar	v
+fallecida	n
+cancelación	n
+dichoso	adj
+dalia	n
+cu	n
+anemia	n
+arado	n
+anexo	adj|attached, enclosed|	n|annex|Anbau, die Beilage
+cronómetro	n
+sigilosamente	adv
+descalzo	adj
+desorientado	adj
+musgo	n
+neutralizar	v
+angélica	n
+incontrolable	adj
+taburete	n
+complicar	v
+injerto	n
+seña	n
+glucosa	n
+ortodoxo	adj
+aeronave	n
+hiperespacio	n
+arqueología	n
+clavada	n|rip-off, pin|	adj|nailed, identical, spitting|
+apacible	adj
+excluido	adj
+sustancial	adj
+turca	n|Turk, Turkish|	adj|Turkish|
+alegrar	v
+regar	v
+indígena	adj|indigenous|heimisch	n|native|der Ureinwohner
+forestal	adj
+vitalidad	n
+cerro	n
+desnudista	n
+costes	n
+adversidad	n
+debilucho	adj|weak|	n|weakling, wimp|
+improvisado	adj
+preferiblemente	adv
+resbaladizo	adj
+insubordinación	n
+fraile	n
+gourmet	adj
+crucificado	adj
+euforia	n
+crucigrama	n
+someter	v
+momo	n
+candelabro	n
+inoportuno	adj
+diagrama	n
+suegros	n
+fetiche	n
+benéfico	adj
+geisha	n
+convenientemente	adv
+barandilla	n
+planetario	adj|planetary|	n|planetarium|Planetarium
+comestible	adj|edible|essbar	n|food, groceries|
+mobiliario	adj|furniture|	n|furniture|
+salvadora	n
+bendecir	v
+predecesor	n
+soso	adj
+imprevisto	adj|unexpected, unforeseen|	n|contingency|
+guerrilla	n
+pepinillo	n
+negligente	adj
+serbio	adj|Serbian|	n|Serbian, Serb|
+millar	n
+angustiado	adj
+supernova	n
+milk	n
+fielmente	adv
+desistir	v
+informativo	adj|informative|informativ	n|newscast, news|
+tieso	adj|stiff, rigid, stubborn|steif	n|stiff, hard-on, boner|
+incurable	adj
+innovador	adj
+pereza	n
+apostador	n
+empujo	n
+erradicar	v
+yerba	n
+goya	n
+desempacar	v
+tobogán	n
+skate	n
+compinche	n
+prominente	adj
+estereotipo	n
+peleador	adj
+bel	n
+liar	v
+licenciatura	n
+open	n
+hebilla	n
+placenta	n
+traba	n
+repaso	n
+intermitente	adj|intermittent|	n|indicator, blinker|der Blinker
+desinfectante	adj|disinfectant|	n|disinfectant|der Kammerjäger
+cajuela	n
+mandamiento	n
+retroceso	n
+amenazante	adj
+tocada	n
+estadísticamente	adv
+sedán	n
+arándano	n
+topado	adj
+glaseado	n
+pueblito	n
+atómico	adj
+génova	n
+riego	n
+estomacal	adj
+lapso	n
+álamo	n
+avispa	n
+mitin	n
+requisito	adj|required|	n|requirement, condition|die Voraussetzung
+cortesana	n
+manchar	v
+aleta	n
+variable	adj|variable|	n|variable|Variable
+softball	n
+libreto	n
+sanguijuela	n
+apendicitis	n
+desterrado	adj
+ingle	n
+toser	v
+secuela	n
+surfista	n
+acampada	n
+sakura	n
+chorizo	n
+mormón	adj|Mormon|	n|Mormon|
+alegar	v
+traicionero	adj
+pinchar	v
+stress	n
+meteorológico	adj
+inmunológico	adj
+resfrío	n
+republicana	n
+ratoncito	n
+enmendar	v
+fobia	n
+amplificador	n
+sirope	n
+alzar	v
+indulgencia	n
+malcriado	adj|spoiled, misbehaving|	n|brat|
+calamidad	n
+tónica	n|tonic|	adj|tonic|
+saltador	n
+dejada	adj
+sobrenombre	n
+arrugado	adj
+lumbar	adj
+paleto	adj|uncouth, ignorant, tasteless|	n|hick|der Hinterwäldler
+géminis	adj
+descabellado	adj
+hiedra	n
+premonición	n
+divinidad	n
+escudero	n
+ciclista	n|cyclist, biker|Radfahrer	adj|cycling|
+celebrado	adj
+coordinador	adj|coordinating|	n|coordinator|
+repetido	adj
+asta	n
+desecho	n
+contracción	n
+cucharada	n
+perturbar	v
+sombrilla	n
+bucal	adj
+flamenco	adj|Flemish, flamenco|dünn, dreist, frech	n|flamingo, flamenco, Fleming|der Flamingo
+fundamentalmente	adv
+confinado	adj
+pavimento	n
+enredo	n
+bolo	n
+silo	n
+fallecimiento	n
+Pierrot	n
+baliza	n
+dolorido	adj
+acorazado	adj|armored, armoured, ironclad|	n|battleship|das Schlachtschiff
+rosada	n|frost|	adj|pink|
+intolerante	adj
+electro	n
+rotundamente	adv
+represa	n
+ocio	n
+fauna	n
+tabú	adj|taboo|	n|taboo|das Tabu
+teórico	adj|theoretical|theoretisch	n|theorist|
+abstracto	adj
+sinagoga	n
+purga	n
+trágicamente	adv
+precinto	n
+mariano	adj
+movilidad	n
+robótica	n|robotics|	adj|robotic|
+tentativa	n
+lingotes	n
+embolia	n
+derrama	n
+acumulación	n
+pus	n
+mazmorra	n
+desliz	n
+respaldar	v
+nitrato	n
+catastrófico	adj
+básquet	n
+samurái	n
+botar	v
+eunuco	n
+colmillo	n
+intestinal	adj
+exiliado	adj
+calamares	n
+diantres	adv
+vascular	adj
+disfunción	n
+financieramente	adv
+reelección	n
+vagabunda	n
+saudita	adj|Saudi|	n|Saudi|
+Pegaso	n
+concesionario	adj|dealing|	n|dealer, dealership|
+Coliseo	n
+coliseo	n
+semejanza	n
+deleite	n
+meramente	adv
+umbilical	adj
+áspero	adj
+ente	n
+tenaz	adj
+alcatraz	n
+rienda	n
+escultor	n
+humillar	v
+cervecería	n
+organizador	n
+genoma	n
+balneario	adj|spa|	n|spa|das Bad
+marcapasos	n
+mágicamente	adv
+colapsar	v
+dictado	n
+zapatilla	n
+tejón	n
+restaurado	adj
+corpus	n
+cloroformo	n
+Kremlin	n
+kremlin	n
+incomodidad	n
+impedimento	n
+folk	n
+artillero	adj
+confesionario	n
+uni	n
+cocktail	n
+caníbal	n
+clava	n
+snob	n
+dócil	adj
+manija	n
+parpadeo	n
+existente	adj
+abracadabra	n
+burlar	v
+sacerdotisa	n
+doblemente	adv
+cifrado	adj
+chocante	adj
+lupa	n
+embarazado	adj
+júnior	n
+invaluable	adj
+inmensamente	adv
+colegiala	n|schoolgirl|	adj|collegiate|
+Plutón	n
+single	n
+perilla	n
+menopausia	n
+boutique	n
+finalizado	adj
+absorbido	adj
+puñetero	adj
+carnero	n
+mejicano	adj||mexikanisch	n||der Mexikaner
+resort	n
+ileso	adj
+compuerta	n
+palito	n
+némesis	n
+alquimista	n
+virilidad	n
+debilitado	adj
+vizconde	n
+radial	adj
+avaro	adj|greedy, mean, stingy|	n|miser|
+lira	n
+bey	n
+obesidad	n
+impulsado	adj
+tailandés	adj|Thai|	n|Thai|
+cerrajero	n
+dojo	n
+alquimia	n
+aye	n
+gentilmente	adv
+arqueólogo	n
+profundizar	v
+moretón	n
+latte	n
+pescuezo	n
+confiscado	adj
+piratería	n
+gupta	adj|Gupta|	n|Gupta|
+desgaste	n
+rábano	n
+perplejo	adj
+saberse	adj
+chihuahua	n
+estabilizar	v
+implicación	n
+vengativo	adj
+regeneración	n
+pelusa	n
+paternal	adj
+devastación	n
+ovarios	n
+chantajista	n
+descargado	n
+agradar	v
+parodia	n
+dominical	adj
+retención	n
+beneficioso	adj
+ternero	n
+cambiante	adj
+sicario	n
+antepasado	n
+caótico	adj
+proveniente	adj
+bao	n
+punción	n
+engañoso	adj
+crucifijo	n
+singularidad	n
+prolongar	v
+rayado	adj
+quisquilloso	adj
+gabardina	n
+depravado	adj
+corsé	n
+nutrición	n
+acortar	v
+fastidioso	adj
+falsamente	adv
+manzanilla	n
+hechizado	adj
+susurrar	v
+refinería	n
+inventada	n
+pintoresco	adj
+confederación	n
+curandero	n
+horda	n
+juliana	n
+séquito	n
+desconsiderado	adj
+bisabuela	n
+accesorio	adj|accessory, secondary, additional|nebensächlich	n|accessory|Zubehör, der Einsatz, die Zutat
+dictar	v
+atrocidad	n
+prever	v
+supersticioso	adj
+surrealista	adj
+neurológico	adj
+versículo	n
+extraoficial	adj
+autorizar	v
+posteriormente	adv
+indeciso	adj
+refrigeración	n
+largar	v
+meningitis	n
+perversión	n
+óptico	adj
+chupado	adj
+desdichado	adj
+deliberado	adj
+incesto	n
+páramo	n
+comprimido	n
+yonqui	n
+inestabilidad	n
+contraataque	n
+neón	n
+pulga	n
+filtrar	v
+jam	n
+vereda	n
+cyborg	n
+presentable	adj
+golfa	n|slut, tramp|die Hure	adj|nasty, dishonest, promiscuous|
+relacionar	v
+deslizamiento	n
+dormilón	adj|sleepy|	n|sleepyhead, sleeper|die Schlafmütze
+corrompido	adj
+latitud	n
+calumnia	n
+bazar	n
+espejismo	n
+sofocante	adj
+telégrafo	n
+traficar	v
+tesorero	n
+depositar	v
+abusivo	adj
+miedoso	adj|fearful, timid|	n|scaredy-cat, coward|
+sudoroso	adj
+garrote	n
+cloud	n
+puntualidad	n
+lavavajillas	n
+zodiaco	n
+pertinente	adj
+aplicado	adj
+lógicamente	adv
+documentado	adj
+juntado	adj
+alejo	adj
+apestar	v
+portafolio	n
+arrendamiento	n
+valientemente	adv
+minimizar	v
+egocéntrico	adj
+corroborar	v
+oxidada	adj
+neblina	n
+degradación	n
+disparador	n
+represalia	n
+carrete	n
+canino	adj
+disolver	v
+montículo	n
+atrevimiento	n
+tedioso	adj
+relajación	n
+fetal	adj
+estructural	adj
+procesador	n|processor|der Prozessor	adj|processing|
+intolerancia	n
+manutención	n
+exportación	n
+palillo	n
+guacamole	n
+inmundo	adj
+escalpelo	n
+zas	n
+velar	v
+auditoría	n
+óptimo	adj
+inflexible	adj
+cuestionable	adj
+enderezar	v
+pasante	n
+pronunciado	adj
+desleal	adj
+látex	n
+herradura	n
+reescribir	v
+acústica	n|acoustics|	adj|acoustic|
+atropellar	v
+mirón	adj|nosy|	n|voyeur, busybody|der Spanner
+dandy	n
+aristócrata	n
+contestadora	adj
+difusión	n
+hipotermia	n
+roedor	adj|gnawing|	n|rodent|Nager
+sudado	adj
+divulgar	v
+nice	adj
+yugular	adj|jugular|	n|jugular|
+astillas	n
+salami	n
+drástico	adj
+abusador	n
+sensatez	n
+pudin	n
+comerciar	v
+utopía	n
+influenciar	v
+arañazo	n
+redactar	v
+aversión	n
+sinónimo	adj
+intrépido	adj
+veta	n
+apogeo	n
+laceración	n
+hombría	n
+lacrimógeno	adj
+equilibrar	v
+fundición	n
+rebotar	v
+migración	n
+pimiento	n
+acidez	n
+touché	adj
+recluso	adj|imprisoned|	n|prisoner|
+catre	n
+justiciero	adj|righteous|	n|vigilante|
+chelín	n
+tráquea	n
+hijastra	n
+varonil	adj
+herejía	n
+chacal	n
+aflojar	v
+tableta	n
+rebaja	n
+enrollado	adj|cool|	n|cool|
+arduo	adj
+dibujante	adj|drawing, sketching|	n|drawer|
+ruin	adj
+ski	n
+magnesio	n
+asar	v
+apego	n
+bombear	v
+florero	n
+licuadora	n
+ribera	n
+culpado	adj
+trans	adj
+tuerto	adj|one-eyed|	n|injury, offense|
+tradicionalmente	adv
+pai	n
+clarinete	n
+forrado	adj
+subvención	n
+gladiador	n
+pomada	n
+puck	n
+falsificador	n
+jadeo	n
+hincha	n
+topless	adj
+excepcionalmente	adv
+soplete	n
+exterminio	n
+sonámbulo	n
+pardo	adj|brown, dun, dull|	n|dun, leopard|
+Éxodo	n
+éxodo	n
+sacrilegio	n
+molécula	n
+mutilado	adj
+chardonnay	n
+precavido	adj
+talentosos	n
+digestión	n
+continuado	adj
+telenovela	n
+yugo	n
+levadura	n
+reprogramar	v
+narcotraficante	n
+decorador	n
+bowling	n
+jorobado	n
+degradante	adj
+tutela	n
+trocito	n
+encarnación	n
+lombriz	n
+ostia	n
+viril	adj
+navegante	n
+logística	n
+mani	n
+tónico	adj
+volátil	adj
+narrativa	n
+extraviado	adv
+joroba	n
+neurocirujano	n
+idear	v
+tranquilizador	adj
+cavernícola	adj|caveman|	n|caveman|
+voleibol	n
+carpintería	n
+pacifista	adj|pacifist|	n|pacifist|
+desquiciado	adj
+esquimal	n|Eskimo|der Eskimo	adj|Eskimo|
+redactor	n
+actualizado	adj
+borgoña	n
+esquizofrénico	adj|schizophrenic|schizophren	n|schizophrenic|
+argentino	adj|silver, silvery, Argentinian|	n|Argentinian|
+aniquilación	n
+terminator	n
+cíclope	n
+espanto	n
+tecla	n
+modificación	n
+lolita	n
+tugurio	n
+cari	n
+tribuna	n
+ranura	n
+transexual	adj|transsexual|	n|transsexual|
+salvamento	n
+caminante	adj|traveling|	n|walker, traveler|
+proseguir	v
+envejecimiento	n
+UCLA	n
+flan	n
+moraleja	n
+timidez	n
+encriptado	adj
+osadía	n
+marisco	n
+vitrina	n
+pecar	v
+comúnmente	adv
+perseverancia	n
+promocionar	v
+petrolero	adj
+enganchar	v
+cuenca	n
+infusión	n
+vanidoso	adj
+costear	v
+credo	n
+financiamiento	n
+ampliación	n
+despecho	n
+campestre	adj
+arcángel	n
+presumiblemente	adv
+grasiento	adj
+teñido	adj
+galón	n
+tiberio	n
+dopamina	n
+melena	n
+previsión	n
+barraca	n
+sepultura	n
+deficiencia	n
+edema	n
+pecadora	n
+desperdicios	n
+pibe	n
+razonablemente	adv
+vibrante	adj|vibrant, vibrating|	n|vibrant|
+ozono	n
+halago	n
+radioactivo	adj
+cortador	adj|cutting|	n|cutter|
+membrana	n
+esclerosis	n
+abastecimiento	n
+aleación	n
+duce	n
+aniquilar	v
+tranquilizar	v
+small	adj
+sacudido	adj
+matinal	adj
+ciudadela	n
+informativa	adj
+clandestinidad	n
+thorn	n
+encarcelamiento	n
+rumano	adj|Romanian|rumänisch	n|Romanian|Rumänisch
+atraso	n
+perfeccionar	v
+testículo	n
+Lupus	n
+lupus	n
+siembra	n
+monumental	adj
+furtivo	adj|stealthy|heimlich	n|poacher|
+preescolar	adj
+tapiz	n
+panfleto	n
+desmontar	v
+memorándum	n
+ecosistema	n
+excrementos	n
+quid	n
+informador	n
+inflamable	adj
+desintoxicación	n
+pinball	n
+despreocupado	adj
+comodín	adj|generic|	n|joker|der Joker
+consolador	adj|comforting, consoling|	n|dildo|der Dildo
+desalojo	n
+felicitación	n
+balboa	n
+costurera	n
+relatividad	n
+decoro	n
+encarar	v
+franela	n
+funky	adj|funky|	n|funky|
+portera	n
+socializar	v
+cornisa	n
+perejil	n
+suscripción	n
+coito	n
+saqueo	n
+mambo	n
+tiara	n
+convenio	n
+trazado	n
+gigoló	n
+gruñido	n
+estancado	adj
+facción	n
+interino	adj
+hormigueo	n
+desatado	adj
+chillar	v
+piadoso	adj
+ketamina	n
+vigía	n
+requerir	v
+premisa	n
+machacar	v
+adaptar	v
+malteada	n
+reforzado	adj
+bajista	adj|falling, downward|	n|bear|
+balada	n
+bálsamo	n
+squash	n
+envase	n
+fichado	adj
+crematorio	n
+press	n
+autonomía	n
+constructora	n
+garbo	n
+remolacha	n
+abogacía	n
+intencionadamente	adv
+calificar	v
+tifus	n
+bellísimo	adj
+enemistad	n
+mall	n
+alfil	n
+peregrinación	n
+sabático	adj|sabbatical|	n|sabbatical|
+tenor	n
+bioquímica	n
+malabares	n
+payasadas	n
+tapete	n
+ciénaga	n
+arpón	n
+termo	n
+motosierra	n
+bonus	n
+merengue	n
+expendedora	n
+comporte	n
+seudónimo	adj||pseudonym	n|pseudonym|das Pseudonym
+hijastro	n
+erizo	n
+ultraje	n
+campanario	adj|bell|	n|steeple|Glockenturm
+escandalosa	adj
+fracturado	adj
+ahogamiento	n
+chupito	n
+puf	n
+liso	adj
+llano	adj|even, flat, plain|eben, platt	n|plain|
+smash	n
+femoral	adj
+arenque	n
+cebada	n
+infectar	v
+cedo	adv
+fotográfico	adj
+onza	n
+titulado	adj|titled|	n||der Akademiker, Geselle
+valet	n
+crónico	adj
+prismáticos	n
+simetría	n
+tenue	adj
+sauce	n
+deforme	adj
+disminución	n
+precoz	adj
+discordia	n
+forajido	adj|outlawed|	n|outlaw|
+simplicidad	n
+clero	n
+bruscamente	adv
+enamoramiento	n
+ascendente	adj
+fundado	adj
+pasantía	n
+tallado	n
+cubana	n|Cuban|	adj|Cuban|
+indescriptible	adj
+audífonos	n
+islámico	adj
+sabina	n
+letrina	n
+babosa	adj|slimy, dribbling, drooling|	n|slug|die Schnecke
+caucásico	adj|Caucasian|	n|Caucasian|
+picazón	n
+albergar	v
+bandada	n
+naturalidad	n
+perpetrador	n
+programador	n
+históricamente	adv
+tempo	n
+morsa	n
+plática	n
+partidario	n
+confiscar	v
+ensangrentado	adj
+atontado	adj
+trueque	n
+monóxido	n
+cosido	n
+servicial	adj
+maquinista	n
+degradado	n
+corazoncito	n
+espeso	adj
+zoquete	n
+indirectamente	adv
+nevar	v
+despistado	adj
+solsticio	n
+valorado	adj
+coleccionar	v
+calentito	adj
+cacerola	n
+decadente	adj
+descalza	adj
+activamente	adv
+deficiente	adj
+mantis	n
+mimo	n
+partitura	n
+judo	n
+nominada	n|nominee|	adj|nominated|
+oportunista	adj|opportunistic|	n|opportunist|
+gemido	n
+estandarte	n
+engranaje	n
+llorona	n|crybaby|	adj|sniveling, weeping, whiny|
+progresista	adj|progressive|	n|progressive|
+monstruosidad	n
+insistencia	n
+desertar	v
+tentar	v
+desfiladero	n
+parloteo	n
+coacción	n
+renombre	n
+Eros	n
+eros	n
+esclusa	n
+desplegar	v
+arcoíris	n
+esguince	n
+sumisión	n
+grava	n
+mausoleo	n
+ropero	adj|clothes, clothing|	n|wardrobe, closet|der Kleiderschrank
+bayoneta	n
+reposar	v
+trust	n
+frenesí	n
+ficticio	adj
+reanudar	v
+cazo	n
+frijol	n
+pródigo	adj
+apasionadamente	adv
+dodo	n
+expresamente	adv
+incapacitado	adj
+angular	adj
+reverso	n
+galletita	n
+incriminar	v
+hormonal	adj
+revelador	adj|telling, revealing|	n|developer|
+cabecilla	n
+demoníaco	adj
+maloliente	adj
+infelicidad	n
+morboso	adj
+decididamente	adv
+lanzallamas	n
+meseta	n
+retina	n
+quiosco	n
+cautivo	adj|captive|	n|captive|
+paredón	n
+torniquete	n
+deshidratación	n
+atropina	n
+indagar	v
+descontrolado	adj
+guasón	adj|dull, boring, funny|	n|joker|der Spaßvogel
+valeroso	adj
+platicar	v
+gruñona	n
+aconsejar	v
+descaradamente	adv
+envoltura	n
+minería	n
+grosería	n
+melancólico	adj
+cutre	adj
+depresivo	adj
+acné	n
+tifón	n
+tea	n
+corderito	n
+cinismo	n
+demoler	v
+carlota	n
+sobrepeso	n
+frialdad	n
+rentar	v
+cascarrabias	n|crank, grouch|	adj|grumpy, grouchy, cranky|
+regulación	n
+júbilo	n
+acumular	v
+pirado	adj
+pirómano	n
+fajo	n
+recarga	n
+inyectar	v
+tendero	n
+logia	n
+antropología	n
+amador	adj|loving|	n|lover|
+insinuar	v
+ruedo	n
+chopper	n
+mamacita	n
+ratonera	n
+autocontrol	n
+tampón	n
+pulido	adj
+tosca	n|tuff, tartar|	adj|crude, uncouth, rough|
+inflable	adj
+conspirar	v
+disección	n
+glándula	n
+aguijón	n
+bolsita	n
+pendejadas	n
+fundar	v
+chorrada	n
+alojado	n
+soberbia	n|arrogance|der Hochmut	adj|haughty, arrogant, angry|
+banner	n
+autobiografía	n
+evacuado	adj
+típicamente	adv
+rectitud	n
+pajita	n
+rifa	n
+bungalow	n
+acosadora	n
+soto	n
+contratación	n
+gimnasta	n
+posteridad	n
+gordinflón	adj|chubby|	n|fatso, chubby|der Fettsack
+peluquera	n
+turbante	n
+reprimir	v
+insólito	adj
+utilería	n
+macizo	adj|solid, massive, large|	n|mass, solid|
+terrateniente	n
+refrescar	v
+fiambre	n
+humeante	adj
+reencuentro	n
+estrenar	v
+tiemblo	n
+banal	adj
+soya	n
+notaría	n
+realismo	n
+candente	adj
+empuñadura	n
+aconsejado	adj
+escanear	v
+equilibrado	adj
+desobediencia	n
+ate	n
+inconscientemente	adv
+labrador	n
+demorado	adj
+fervor	n
+desinteresado	adj
+integrado	adj
+zarpa	n
+lidocaína	n
+mesada	n
+salvajemente	adv
+ejecutor	adj|executing|	n|executor, administrator|
+patriótico	adj
+sondeo	n
+encriptación	n
+hormona	n
+calaña	n
+monitorear	v
+harén	n
+contrarrestar	v
+flexibilidad	n
+patillas	n
+fray	n
+estirada	adj
+ceremonial	adj
+salino	adj
+presentadora	n
+neurólogo	n
+pacotilla	n
+locación	n
+pichón	n
+infamia	n
+ungüento	n
+sigilo	n
+desgarrado	adj
+implicar	v
+lúcido	adj
+guita	n
+crujido	n
+combatiente	adj|fighting|	n|fighter, ruff|Kämpfer
+fábula	n
+australiana	n|Australian|	adj|Australian|
+encinta	adj
+rancio	adj
+canalizar	v
+deserción	n
+contagio	n
+vinilo	n
+honradez	n
+caracter	n
+objetar	v
+bocón	adj|bragging|	n|blabbermouth|
+bet	n
+transparencia	n
+espantar	v
+penetrante	adj
+irrefutable	adj
+cañería	n
+patriarca	n
+torpeza	n
+antiguamente	adv
+periscopio	n
+repelente	adj|repulsive, repellent|abstoßend	n|repellent|
+parpadear	v
+arda	n
+recurrente	adj
+desequilibrio	n
+sayonara	n
+reflejar	v
+mimada	adj
+graffiti	n
+rasca	adj|common, vulgar|	n|drunkenness|
+compa	n
+duradero	adj
+regulador	adj|regulatory|	n|regulator|
+colcha	n
+maniobrar	v
+torácico	adj
+magazine	n
+metadona	n
+íntimamente	adv
+avistamiento	n
+nominar	v
+aserradero	n
+diablillo	n
+exmujer	n
+papal	adj
+autismo	n
+practicante	n
+honorario	adj|honorary|	n|fee, honorary|die Gage
+inmaculada	adj
+aristocracia	n
+talibán	adj|Taliban|	n|Taliban|
+sandeces	n
+patineta	n
+virtuoso	adj|virtuous|tugendhaft	n|virtuoso|
+mascarilla	n
+ganada	n|profit, gain, earnings|	adj|earned, beaten, gained|
+devorar	v
+humanitario	adj
+invasor	adj|invasive|	n|invader|
+antebrazo	n
+obsoleto	adj
+falsedad	n
+moza	n
+accionista	n
+arrancada	n|snatch|	adj|penniless, impoverished|
+corpiño	n
+excusado	n
+sinsentido	n
+tumbar	v
+pudding	n
+tajo	n
+indiscreción	n
+cigüeña	n
+quimera	n
+faisán	n
+cortafuegos	n
+discutible	adj
+eta	n
+dotes	n
+consumado	adj
+retracto	n
+remodelación	n
+premeditación	n
+mantra	n
+latente	adj
+desconfiado	adj
+encantamiento	n
+salpicadura	n
+antipático	adj
+agridulce	adj
+plomería	n
+hacedor	n
+mejoría	n
+jurídico	adj
+convulsión	n
+stick	n
+ahorcar	v
+consorcio	n
+propiamente	adv
+propenso	adj
+enfurecido	adj
+negrito	n
+espontáneamente	adv
+aporte	n
+tigresa	n
+bonificación	n
+estornudo	n
+matrona	n
+inquebrantable	adj
+astral	adj
+hito	n
+reformado	adj
+antisocial	adj
+neurosis	n
+desfilar	v
+forjado	n|slab|	adj|forged|
+minúsculo	adj
+embrión	n
+incorregible	adj
+óvulo	n
+pupila	n
+reformar	v
+soberanía	n
+incendiario	adj|incendiary, inflammatory|	n|arsonist, incendiary|der Brandstifter
+aderezo	n
+engendro	n
+inaudito	adj
+nitroglicerina	n
+quiebre	n
+clasificar	v
+guarro	n|pig|	adj|filthy, dirty|
+aplazar	v
+bit	n
+gruta	n
+burguesía	n
+triangular	adj|triangular|	v|to triangulate|
+horquilla	n
+liberador	n
+fregona	n
+tontito	adj
+pomposo	adj
+benigno	adj
+pacientemente	adv
+valoración	n
+maniaco	n|maniac|	adj|maniacal|
+vesícula	n
+tory	n
+entendible	adj
+navegador	adj|navigating|	n|navigator, browser|
+cucú	n
+generado	adj
+rumba	n
+nacho	n
+bombo	n
+prolongado	adj
+fía	n
+artesano	n
+consolar	v
+ramiro	n
+traspaso	n
+lluvioso	adj
+mortalmente	adv
+budismo	n
+rebeldía	n
+paracaidismo	n
+temperamental	adj
+carismático	adj
+moderado	adj
+infiltración	n
+mediador	n
+pechuga	n
+gilda	n
+standing	n
+membresía	n
+manivela	n
+madero	n
+plantear	v
+batea	n
+apurar	v
+braga	n
+limo	n
+damisela	n
+reponer	v
+try	n
+hormiguero	n|anthill|	adj|ant|
+machote	n
+manco	adj|one-armed, maimed, defective|	n|one-armed|
+claustrofobia	n
+listón	n
+rededor	n
+berenjena	n
+muérdago	n
+exploradora	n
+tripulante	n
+recibidor	n
+frescura	n
+ordeñar	v
+pitufo	n
+saliente	adj|outgoing, main, projecting|	n|ledge, projection|die Kante
+garito	n
+efectuar	v
+acupuntura	n
+contraatacar	v
+botánico	adj|botanical|	n|botanist|
+serenata	n
+radicalmente	adv
+marmota	n
+astrónomo	n
+catalizador	n
+malicioso	adj
+resina	n
+presunción	n
+visor	n
+polizón	n
+puaj	n
+coqueta	n
+prefectura	n
+subsuelo	n
+remediar	v
+embrollo	n
+melodrama	n
+hurón	n
+paralítico	adj
+hipnotizado	adj
+macabro	adj
+erróneamente	adv
+documentar	v
+deportado	n
+boa	n
+vasectomía	n
+hombrecillo	n
+retribución	n
+marginado	adj|ostracized, outcast|	n|outsider, outcast|
+teología	n
+pulmonía	n
+reinar	v
+consorte	n
+resguardo	n
+innegable	adj
+sami	n|Sami|	adj|Sami|
+plausible	adj
+vertido	n
+correría	n
+magnetismo	n
+astro	n
+felpudo	n
+caballeroso	adj
+litio	n
+comillas	n
+súplica	n
+underground	n
+empaquetar	v
+reo	n
+microchip	n
+abordaje	n
+exitosamente	adv
+delicadamente	adv
+saboteador	n
+desgarro	n
+simulador	adj|simulated|	n|simulator|
+inaugural	adj
+soldadito	n
+reprimido	adj
+lepra	n
+majestuoso	adj
+boya	n
+intemperie	n
+contingencia	n
+perjudicado	n
+estribillo	n
+artesanía	n
+reprimenda	n
+dolorosamente	adv
+regaliz	n
+estratega	n
+kimchi	n
+llamamiento	n
+latón	n
+emir	n
+abarca	n
+afección	n
+falsificado	adj
+boina	n
+alacena	n
+adición	n
+alucinar	v
+extintor	n
+vejestorio	n
+bragueta	n
+mercante	adj|merchant|	n|merchant|
+purificación	n
+encarcelar	v
+arruga	n
+ridículamente	adv
+forjar	v
+mota	n
+hurgar	v
+defraudar	v
+imprevisible	adj
+insertar	v
+irreversible	adj
+deportación	n
+pedicura	n
+mamífero	n
+indispuesto	adj
+pajarita	n
+fealdad	n
+lúgubre	adj
+meada	n
+piercing	n
+raptor	n
+terrícola	adj|Terran, terrestrial|	n|Earthling|der Erdling
+fisiología	n
+innato	adj
+jueguito	n
+parrillada	n
+chasis	n
+checo	adj|Czech|tschechisch	n|Czech|Tschechisch
+actas	n
+agachado	adj
+combo	n
