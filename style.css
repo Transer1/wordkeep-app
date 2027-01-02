@@ -110,3 +110,4 @@ dialog.sheet { width: 100%; max-width: 640px; max-height: 92dvh; margin: auto au
 .added { opacity: .65; font-weight: 400; font-size: .7em; } .noted { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 8px; } .noted > .stack { grid-column: 1 / -1; padding-left: 16px; }
 
 .mix span { display: flex; justify-content: space-between; } .mix input { width: 100%; padding: 0; accent-color: var(--accent); }
+.guide summary { font-weight: 600; cursor: pointer; } .guide p { margin: 12px 0 0; }
